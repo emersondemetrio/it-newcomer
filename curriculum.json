@@ -1,0 +1,11 @@
+{
+  "modules": [
+    {
+      "id": "0",
+      "title": "Antes de começar",
+      "lang": "pt-BR",
+      "path": "lessons/00-before-you-start",
+      "lessons": ["01-another-course", "02-your-degree", "03-how-this-works", "04-tech-english"]
+    }
+  ]
+}
