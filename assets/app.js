@@ -56,10 +56,10 @@ function showMap(t) {
   modules.forEach((mod, n) => {
     const mine = missions.filter(m => m.mod === mod);
     const li = el('li', { className: mine.every(m => done.has(m.id)) ? 'full' : '' },
-      el('h2', { textContent: mod.title[mod.only || shown] }),
-      el('p', { textContent: mod.goal[mod.only || shown] }),
+      el('h2', { textContent: mod.title[shown] }),
+      el('p', { textContent: mod.goal[shown] }),
       el('ul', {}, ...mine.map(m => el('li', {}, el('a', { href: '#' + m.id },
-        el('span', { textContent: m.title[mod.only || shown] }),
+        el('span', { textContent: m.title[shown] }),
         done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
     li.dataset.n = n;
     list.append(li);
@@ -67,7 +67,7 @@ function showMap(t) {
   $('main').replaceChildren(
     el('h1', { textContent: t.title }),
     el('p', { className: 'lead', textContent: next ? t.lead : t.allDone }),
-    next ? button(`${done.size ? t.resume : t.start}: ${next.title[next.mod.only || shown]}`, () => { location.hash = (next.keys.some(k => done.has(lessonId(k))) || (read(PLACE) || '').startsWith(next.id + '/')) && resumeAt(next) || next.id; }, 'go') : '',
+    next ? button(`${done.size ? t.resume : t.start}: ${next.title[shown]}`, () => { location.hash = (next.keys.some(k => done.has(lessonId(k))) || (read(PLACE) || '').startsWith(next.id + '/')) && resumeAt(next) || next.id; }, 'go') : '',
     list);
 }
 
@@ -155,14 +155,13 @@ async function render() {
   const [folder, file, n, page] = location.hash.slice(1).split('/');
   const i = missions.findIndex(m => m.id === `${folder}/${file}`);
   const m = missions[i];
-  const only = m && m.mod.only;
-  const lang = only || chosen || 'en';
+  const lang = chosen || 'en';
   const t = TEXT[lang];
   const inLesson = m && n >= 1 && n <= m.keys.length;
   let text = null;
   if (m && !inLesson) {
     try {
-      const r = await fetch(`${m.mod.path}/${m.file}${lang === 'pt' && !only ? '.pt' : ''}.md`, { cache: 'no-cache' });
+      const r = await fetch(`${m.mod.path}/${m.file}${lang === 'pt' ? '.pt' : ''}.md`, { cache: 'no-cache' });
       if (r.ok) text = await r.text();
     } catch {}
   }
@@ -171,7 +170,6 @@ async function render() {
   document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
   $('lang').textContent = t.other;
   $('lang').setAttribute('aria-label', t.otherName);
-  $('lang').hidden = !!only;
   $('nav').replaceChildren();
   if (!m) showMap(t);
   else if (inLesson) { await showLesson(m, +n, +page || 1, t, lang, mine); if (mine !== turn) return; }

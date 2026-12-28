@@ -1,20 +1,20 @@
-# Como isso aqui funciona
+# How this works
 
-São quatro etapas:
+There are four steps:
 
-1. **Voltar:** Python, Git e SQL
-2. **Entrar:** o primeiro emprego em TI
-3. **Virar dev:** projetos maiores, já trabalhando
-4. **Ir pra fora:** depois de alguns anos de experiência
+1. **Come back:** Python, Git and SQL
+2. **Get in:** your first IT job
+3. **Become a dev:** bigger projects, while you work
+4. **Go global:** after a few years of experience
 
-Cada missão tem uma tarefa e uma mensagem pra colar na sua IA. Se já sabe, pula.
+Each mission has a task and a message to paste into your AI. If you know it, skip it.
 
-Se travar:
+If you get stuck:
 
-1. Lê de novo.
-2. Pergunta pra IA: "me explica isso como se eu nunca tivesse visto".
-3. Pergunta pra quem te mandou o link.
+1. Read it again.
+2. Ask your AI: "explain this as if I had never seen it".
+3. Ask the person who sent you the link.
 
-## Faz agora
+## Do this now
 
-Cria um alarme no celular, todo dia, num horário com 15 minutos livres. Nome: "uma missão".
+Set a daily alarm on your phone, at a time when you have 15 free minutes. Name it "one mission".

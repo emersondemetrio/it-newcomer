@@ -6,7 +6,7 @@ A path back into IT, for people who studied it once and stopped.
 
 | Step | Goal |
 | --- | --- |
-| 0. Before you start | Four short reads, in Portuguese |
+| 0. Before you start | Four short reads |
 | 1. Come back | Python, Git and SQL basics |
 | 2. Get in | APIs, Linux, security, a support lab and job applications |
 | 3. Become a dev | Better code, a complete system, the web and a real user |

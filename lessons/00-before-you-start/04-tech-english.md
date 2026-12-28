@@ -1,24 +1,24 @@
-# Inglês de TI sem pânico
+# Tech English without panic
 
-As próximas missões são em inglês. O botão **PT** traduz.
+The site opens in English. The **PT** button translates it.
 
-Estas palavras aparecem todo dia:
+You will see these words every day:
 
-- **file**: arquivo
-- **folder**: pasta
-- **run**: rodar
-- **build**: montar
-- **error**: erro
-- **failed**: falhou
-- **missing**: faltando
+- **file**: a document, a photo, a program
+- **folder**: a place for files
+- **run**: start a program
+- **build**: put the parts of a program together
+- **error**: something went wrong
+- **failed**: it did not work
+- **missing**: it should be there, and it is not
 
-## Faz agora
+## Do this now
 
-Lê esta mensagem de erro:
+Read this error message:
 
 > File not found. Check the file name and try again.
 
-1. O que aconteceu?
-2. O que você faz agora?
+1. What happened?
+2. What do you do now?
 
-Cola a mensagem no Gemini, pergunta a mesma coisa e compara com a sua resposta.
+Paste the message into your AI, ask the same questions and compare the answers.

@@ -1,15 +1,15 @@
-# Preciso fazer outro curso?
+# Do I need another course?
 
-Outra faculdade, não. Pra conseguir vaga, falta projeto pra mostrar, e projeto você faz praticando.
+Skip a second degree. To get a job you need projects to show, and you get them by practicing.
 
-- **Curso curto:** faz quando for usar na mesma semana.
-- **Curso que promete emprego:** foge.
-- **Universidade pública:** é de graça e abre vaga de estágio, mas leva anos. Decide depois.
+- **Short course:** take it when you will use it the same week.
+- **Course that promises a job:** stay away.
+- **Public university:** it is free and opens internships, but it takes years. Decide later.
 
-## Faz agora
+## Do this now
 
-Manda pra você no WhatsApp:
+Send this to yourself on WhatsApp:
 
-> Eu quero voltar pra TI porque...
+> I want to go back to IT because...
 
-Uma linha.
+One line.

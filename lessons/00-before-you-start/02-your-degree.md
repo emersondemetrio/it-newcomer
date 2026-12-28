@@ -1,14 +1,14 @@
-# O que seu diploma já te dá
+# What your degree gives you
 
-ADS é curso superior. Costuma servir pras vagas que pedem "superior completo em TI".
+ADS, the two or three year systems course, is a college degree in Brazil. It is usually accepted in jobs that ask for a degree in IT.
 
-Falta mostrar o que você sabe fazer. As próximas missões são pra isso.
+Now you need to show what you can do. The next missions are for that.
 
-Sem diploma, faz as mesmas missões e procura vagas que não pedem.
+If you have no degree, do the same missions and look for jobs that do not ask for one.
 
-## Faz agora
+## Do this now
 
-Procura no LinkedIn uma vaga de "suporte de sistemas". Anota:
+Find one "systems support" job on LinkedIn. Write down:
 
-1. Pede curso superior?
-2. Qual palavra você não conhece?
+1. Does it ask for a degree?
+2. Which word is new to you?

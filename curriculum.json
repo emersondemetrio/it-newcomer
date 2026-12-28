@@ -4,7 +4,6 @@
       "title": { "en": "Before you start", "pt": "Antes de começar" },
       "goal": { "en": "Four short reads.", "pt": "Quatro leituras curtas." },
       "path": "lessons/00-before-you-start",
-      "only": "pt",
       "lessons": [
         {
           "file": "01-another-course",
