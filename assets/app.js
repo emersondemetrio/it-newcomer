@@ -123,7 +123,7 @@ async function showLesson(m, n, page, t, lang, mine) {
   const key = m.keys[n - 1];
   let text = null;
   try {
-    const r = await fetch(`course/${lang}/${key}.md`);
+    const r = await fetch(`course/${lang}/${key}.md`, { cache: 'no-cache' });
     if (r.ok) text = await r.text();
   } catch {}
   if (mine !== turn) return;
@@ -162,7 +162,7 @@ async function render() {
   let text = null;
   if (m && !inLesson) {
     try {
-      const r = await fetch(`${m.mod.path}/${m.file}${lang === 'pt' && !only ? '.pt' : ''}.md`);
+      const r = await fetch(`${m.mod.path}/${m.file}${lang === 'pt' && !only ? '.pt' : ''}.md`, { cache: 'no-cache' });
       if (r.ok) text = await r.text();
     } catch {}
   }
@@ -198,7 +198,7 @@ async function render() {
 
 $('lang').onclick = () => { chosen = shown === 'pt' ? 'en' : 'pt'; write(LANG, chosen); render(); };
 
-Promise.all(['curriculum.json', 'course/index.json'].map(f => fetch(f).then(r => r.json()))).then(([c, index]) => {
+Promise.all(['curriculum.json', 'course/index.json'].map(f => fetch(f, { cache: 'no-cache' }).then(r => r.json()))).then(([c, index]) => {
   course = index;
   modules = c.modules;
   missions = modules.flatMap(mod => mod.lessons.map(l => ({

@@ -22,6 +22,8 @@ python3 -m http.server 8000
 
 Open http://localhost:8000. There is no build step.
 
+After a change in `assets/app.js` or `assets/style.css`, raise the `?v=` number in `index.html`, so browsers load the new file.
+
 ## Update the lessons
 
 The files in `course/` are a copy. Edit the lessons in the Python course, then run:
