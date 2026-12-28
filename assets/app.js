@@ -5,7 +5,7 @@ const TEXT = {
     lead: 'Relembra a base, consegue o primeiro emprego, vira dev e trabalha pra fora.',
     start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões.',
     ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita',
-    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', jobs: 'Vagas', explore: 'Explorar', exploreLead: 'Três trilhas extras. Entra quando quiser.', first: 'Antes',
+    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', jobs: 'Vagas', explore: 'Explorar', exploreLead: 'Trilhas extras. Entra quando quiser.', first: 'Antes',
     lesson: (n, all) => `Aula ${n} de ${all}`,
     copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
@@ -16,7 +16,7 @@ const TEXT = {
     lead: 'Get the basics back, get your first job, become a dev and work abroad.',
     start: 'Start', resume: 'Continue', allDone: 'You did every mission.',
     ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done',
-    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', jobs: 'Jobs', explore: 'Explore', exploreLead: 'Three extra tracks. Open them when you want.', first: 'First',
+    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', jobs: 'Jobs', explore: 'Explore', exploreLead: 'Extra tracks. Open them when you want.', first: 'First',
     lesson: (n, all) => `Lesson ${n} of ${all}`,
     copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'

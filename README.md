@@ -14,6 +14,8 @@ A path back into IT, for people who studied it once and stopped.
 | Explore: AI | Prompts, code with AI, model API, RAG, agents, evals |
 | Explore: Data | Spreadsheets, cleaning, SQL, pandas, charts, dashboard |
 | Explore: Automation | n8n, webhooks, failures, AI in a flow, final project |
+| Explore: AI tools | Chats, coding agents, app builders, design, media, local models, MCP |
+| Explore: Money in tech | Tokens, plans, AI cost, payments, Stripe, subscriptions, hosting, pay |
 
 Each mission has a goal, an example from work, a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
@@ -45,6 +47,10 @@ Set `"extra": true` in a module to show it under Explore, outside the main path.
 The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 
 Progress is saved in the reader's browser by folder and file name, so renaming a file resets it for that mission.
+
+## Keep it current
+
+The AI tools and Money tracks name products and plans. They were checked in December 2026. Review them every few months.
 
 ## Credits
 

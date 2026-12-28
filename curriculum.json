@@ -130,6 +130,40 @@
         { "file": "with-ai", "title": { "en": "Automation with AI", "pt": "Automação com IA" } },
         { "file": "final-project", "title": { "en": "Final project: orders on autopilot", "pt": "Projeto final: pedidos no automático" } }
       ]
+    },
+    {
+      "title": { "en": "AI tools", "pt": "Ferramentas de IA" },
+      "goal": { "en": "What each one is and when to use it.", "pt": "O que é cada uma e quando usar." },
+      "jobs": { "en": "any job that uses AI", "pt": "qualquer vaga que use IA" },
+      "path": "lessons/ai-tools",
+      "extra": true,
+      "lessons": [
+        { "file": "chats", "title": { "en": "ChatGPT, Claude, Gemini and friends", "pt": "ChatGPT, Claude, Gemini e companhia" } },
+        { "file": "coding", "title": { "en": "Claude Code, Codex, Copilot: AI that codes", "pt": "Claude Code, Codex, Copilot: IA que programa" } },
+        { "file": "app-builders", "title": { "en": "Lovable, v0, Bolt: an app from a sentence", "pt": "Lovable, v0, Bolt: um app a partir de uma frase" } },
+        { "file": "design", "title": { "en": "Claude Design, Stitch, Figma: screens with AI", "pt": "Claude Design, Stitch, Figma: telas com IA" } },
+        { "file": "study", "title": { "en": "Study with Gemini Notebook", "pt": "Estude com o Gemini Notebook" } },
+        { "file": "media", "title": { "en": "Image, video and voice", "pt": "Imagem, vídeo e voz" } },
+        { "file": "local", "title": { "en": "AI on your own computer", "pt": "IA no seu computador" } },
+        { "file": "mcp", "title": { "en": "MCP and connectors", "pt": "MCP e conectores" } }
+      ]
+    },
+    {
+      "title": { "en": "Money in tech", "pt": "Dinheiro em TI" },
+      "goal": { "en": "Tokens, credits, payments, Stripe and salary.", "pt": "Tokens, créditos, pagamentos, Stripe e salário." },
+      "jobs": { "en": "support, developer, product, finance", "pt": "suporte, dev, produto, financeiro" },
+      "path": "lessons/money",
+      "extra": true,
+      "lessons": [
+        { "file": "tokens", "title": { "en": "Tokens", "pt": "Tokens" } },
+        { "file": "plans", "title": { "en": "Plans, credits and API", "pt": "Planos, créditos e API" } },
+        { "file": "ai-cost", "title": { "en": "How much will this AI cost?", "pt": "Quanto essa IA vai custar?" } },
+        { "file": "payments", "title": { "en": "What happens when you pay online", "pt": "O que acontece quando você paga online" } },
+        { "file": "stripe", "title": { "en": "Stripe: charge someone from your code", "pt": "Stripe: cobre alguém pelo seu código" } },
+        { "file": "subscriptions", "title": { "en": "How software companies make money", "pt": "Como empresa de software ganha dinheiro" } },
+        { "file": "hosting", "title": { "en": "What it costs to keep a site online", "pt": "Quanto custa manter um site no ar" } },
+        { "file": "get-paid", "title": { "en": "How you get paid in tech", "pt": "Como você recebe na área de TI" } }
+      ]
     }
   ]
 }
