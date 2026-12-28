@@ -1,87 +1,129 @@
-const KEY = 'it-newcomer-done';
 const TEXT = {
-  'pt-BR': {
-    count: (n, t) => `${n} de ${t}`, done: 'Fiz, próxima lição', last: 'Fiz, terminei', next: 'Próxima lição', back: 'Voltar uma lição',
-    end: '# Capítulo zero, feito.\n\nVocê tem um motivo, um horário e já encarou uma mensagem de erro em inglês. É um começo de verdade.\n\nO próximo capítulo explica o que é IA, afinal. **Ele ainda está sendo escrito.**\n\n## Faz agora\n\nManda pra quem te passou este link: "terminei o zero". E conta qual parte foi confusa.',
+  pt: {
+    other: 'EN', otherName: 'Read in English',
+    title: 'De volta pra TI, uma missão por vez',
+    lead: 'Quatro etapas: relembrar a base, conseguir o primeiro emprego, virar dev e, com experiência, trabalhar pra fora.',
+    start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões. Agora é continuar aplicando e construindo.',
+    ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita', map: 'Voltar pro mapa',
+    copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
   },
   en: {
-    count: (n, t) => `${n} of ${t}`, done: 'Done, next lesson', last: 'Done, I finished', next: 'Next lesson', back: 'Previous lesson',
-    end: '# You finished.\n\nThe next chapter is still being written.',
+    other: 'PT', otherName: 'Ler em português',
+    title: 'Back into IT, one mission at a time',
+    lead: 'Four steps: get the basics back, get your first job, become a dev and, with experience, work for other countries.',
+    start: 'Start', resume: 'Continue', allDone: 'You did every mission. Now keep applying and building.',
+    ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done', map: 'Back to the map',
+    copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'
   }
 };
 const $ = id => document.getElementById(id);
-let lessons = [];
-let done = new Set();
-try { done = new Set(JSON.parse(localStorage.getItem(KEY)) || []); } catch {}
+const read = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+const write = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...done])); } catch {} };
-const firstOpen = () => { const i = lessons.findIndex(l => !done.has(l.id)); return i < 0 ? lessons.length : i; };
+const DONE = 'it-newcomer-missions';
+const LANG = 'it-newcomer-lang';
+const done = new Set(read(DONE) || []);
+let modules = [];
+let missions = [];
+let chosen = read(LANG); // null until the reader picks a language
+let shown = 'pt';
 
-// Everything from an h2 to the next one becomes a section; the first is the task.
-function show(markdown) {
-  const main = $('lesson');
+const mark = (id, yes) => { yes ? done.add(id) : done.delete(id); write(DONE, [...done]); };
+const button = (label, onclick, className = '') => el('button', { type: 'button', textContent: label, onclick, className });
+
+function showMap(t) {
+  const next = missions.find(m => !done.has(m.id));
+  const list = el('ol', { className: 'path' });
+  modules.forEach((mod, n) => {
+    const mine = missions.filter(m => m.mod === mod);
+    const li = el('li', { className: mine.every(m => done.has(m.id)) ? 'full' : '' },
+      el('h2', { textContent: mod.title[shown] }),
+      el('p', { textContent: mod.goal[shown] }),
+      el('ul', {}, ...mine.map(m => el('li', {}, el('a', { href: '#' + m.id },
+        el('span', { textContent: m.title[shown] }),
+        done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
+    li.dataset.n = n;
+    list.append(li);
+  });
+  $('main').replaceChildren(
+    el('h1', { textContent: t.title }),
+    el('p', { className: 'lead', textContent: next ? t.lead : t.allDone }),
+    next ? button(`${done.size ? t.resume : t.start}: ${next.title[shown]}`, () => { location.hash = next.id; }, 'go') : '',
+    list);
+}
+
+// Each h2 opens a section: the first is the task, and one with a code block gets a copy button.
+function showMarkdown(markdown, t) {
+  const main = $('main');
   main.innerHTML = marked.parse(markdown);
   main.querySelectorAll('h2').forEach((h, i) => {
-    const s = document.createElement('section');
-    if (i === 0) s.className = 'do';
+    const s = el('section', { className: i === 0 ? 'do' : '' });
     h.before(s);
     let n = h;
     while (n && (n === h || n.nodeName !== 'H2')) { const after = n.nextSibling; s.append(n); n = after; }
+    const pre = s.querySelector('pre');
+    if (pre) {
+      s.classList.add('prompt');
+      const b = button(t.copy, async () => {
+        try { await navigator.clipboard.writeText(pre.textContent.trim()); b.textContent = t.copied; }
+        catch { b.textContent = t.noCopy; }
+        setTimeout(() => { b.textContent = t.copy; }, 2000);
+      });
+      pre.after(b);
+    }
   });
+  main.querySelectorAll('a').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
 }
-
-function button(label, onClick, quiet) {
-  const b = document.createElement('button');
-  b.textContent = label;
-  if (quiet) b.className = 'quiet';
-  b.onclick = onClick;
-  $('nav').append(b);
-}
-
-const go = i => { location.hash = i >= lessons.length ? 'end' : lessons[i].id; };
 
 let turn = 0;
 async function render() {
   const mine = ++turn;
-  const open = firstOpen();
-  const hash = location.hash.slice(1);
-  let i = hash === 'end' ? lessons.length : lessons.findIndex(l => l.id === hash);
-  if (i < 0 || i > open) i = open; // later lessons stay closed
-  const lesson = lessons[i];
-  const mod = (lesson || lessons.at(-1)).module;
-  const t = TEXT[mod.lang];
-  const siblings = lessons.filter(l => l.module === mod);
-  let text = t.end;
-  if (lesson) {
+  const i = missions.findIndex(m => m.id === location.hash.slice(1));
+  const m = missions[i];
+  const only = m && m.mod.only;
+  // The map and chapter zero open in Portuguese, the missions in English.
+  const lang = only || chosen || (m ? 'en' : 'pt');
+  const t = TEXT[lang];
+  let text = null;
+  if (m) {
     try {
-      const r = await fetch(`${mod.path}/${lesson.file}.md`);
-      if (!r.ok) throw new Error(r.status);
-      text = await r.text();
-    } catch { text = null; }
+      const r = await fetch(`${m.mod.path}/${m.file}${lang === 'pt' && !only ? '.pt' : ''}.md`);
+      if (r.ok) text = await r.text();
+    } catch {}
   }
   if (mine !== turn) return;
-  document.documentElement.lang = mod.lang;
+  shown = lang;
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+  $('lang').textContent = t.other;
+  $('lang').setAttribute('aria-label', t.otherName);
+  $('lang').hidden = !!only;
   $('nav').replaceChildren();
-  show(text ?? t.fail);
-  $('count').textContent = lesson ? t.count(siblings.indexOf(lesson) + 1, siblings.length) : '';
-  $('steps').replaceChildren(...siblings.map(l => {
-    const s = document.createElement('i');
-    if (done.has(l.id)) s.className = 'on';
-    return s;
-  }));
-  if (lesson && text !== null) {
-    const label = done.has(lesson.id) ? t.next : i === lessons.length - 1 ? t.last : t.done;
-    button(label, () => { done.add(lesson.id); save(); go(i + 1); });
+  if (!m) showMap(t);
+  else {
+    showMarkdown(text ?? t.fail, t);
+    $('main').prepend(el('p', { className: 'where', textContent: m.mod.title[lang] }));
+    const after = missions[i + 1];
+    const go = () => { location.hash = after ? after.id : ''; };
+    if (text !== null) {
+      if (done.has(m.id)) {
+        if (after) $('nav').append(button(t.next, go));
+        $('nav').append(button(t.undo, () => { mark(m.id, false); render(); }, 'quiet'));
+      } else $('nav').append(button(after ? t.done : t.last, () => { mark(m.id, true); go(); }));
+    }
+    $('nav').append(button(t.map, () => { location.hash = ''; }, 'quiet'));
   }
-  if (i > 0) button(t.back, () => go(i - 1), true);
   scrollTo(0, 0);
-  $('lesson').focus({ preventScroll: true });
+  $('main').focus({ preventScroll: true });
 }
 
+$('lang').onclick = () => { chosen = shown === 'pt' ? 'en' : 'pt'; write(LANG, chosen); render(); };
+
 fetch('curriculum.json').then(r => r.json()).then(c => {
-  lessons = c.modules.flatMap(m => m.lessons.map((file, i) => ({ id: `${m.id}-${i + 1}`, file, module: m })));
+  modules = c.modules;
+  missions = modules.flatMap(mod => mod.lessons.map(l => ({ ...l, mod, id: `${mod.path.split('/').pop()}/${l.file}` })));
   addEventListener('hashchange', render);
-  render();
-}).catch(() => show(TEXT['pt-BR'].fail));
+  return render();
+}).catch(() => showMarkdown(TEXT.pt.fail, TEXT.pt));

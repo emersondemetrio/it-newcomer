@@ -1,14 +1,17 @@
 # Como isso aqui funciona
 
-Cada lição tem sempre as mesmas três partes:
+O caminho tem quatro etapas, uma depois da outra:
 
-1. **Uma ideia**, explicada sem enrolação
-2. **Uma coisa pra fazer**, na hora
-3. **O que fica**, em uma ou duas frases
+1. **Voltar**: relembrar a base
+2. **Entrar**: conseguir o primeiro emprego em TI
+3. **Virar dev**: programar de verdade
+4. **Ir pra fora**: inglês, experiência e vagas internacionais
 
-Só aparece uma lição por vez. A próxima abre quando você termina a atual.
+Dá pra chegar longe, mas não dá pra pular direto pra última. O tempo de cada etapa depende do seu ritmo.
 
-**A parte do "faz agora" é a que importa.** Ler dá a sensação de aprender. Fazer é aprender. Se um dia só der tempo de uma das duas, faz.
+Cada missão diz **o que fazer**, traz uma mensagem pronta pra colar na sua IA e mostra **quando terminou**. Está tudo aberto. Já sabe uma parte? Pula. Ficou na dúvida? Volta no mapa e toca em **Continuar**.
+
+**A parte de fazer é a que importa.** Ler dá a sensação de aprender. Fazer é aprender. Se um dia só der tempo de uma das duas, faz.
 
 Travou? Faz nesta ordem:
 
@@ -20,7 +23,7 @@ Travar não é sinal de que você não leva jeito. Quem trabalha com isso trava 
 
 ## Faz agora
 
-Escolhe um horário em que você costuma ter 15 minutos livres. Cria um **alarme no celular** pra esse horário, com o nome "uma lição".
+Escolhe um horário em que você costuma ter 15 minutos livres. Cria um **alarme no celular** pra esse horário, com o nome "uma missão".
 
 ## O que fica
 

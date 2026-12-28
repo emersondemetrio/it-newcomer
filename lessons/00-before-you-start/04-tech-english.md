@@ -1,6 +1,6 @@
 # Inglês de TI sem pânico
 
-Daqui pra frente, as lições são em inglês. Calma, tem um motivo.
+Daqui pra frente, as missões são em inglês. Calma: tem um botão **PT** no topo pra quando você travar. Mas tenta em inglês primeiro.
 
 As ferramentas, as mensagens de erro e as melhores respostas da internet estão em inglês. Mas o inglês de TI é **pequeno e repetitivo**. As mesmas palavras aparecem o tempo todo:
 

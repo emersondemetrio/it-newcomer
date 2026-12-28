@@ -1,8 +1,18 @@
 # IT Newcomer
 
-A step-by-step path into IT, or back into it. One short lesson at a time, readable on a phone.
+**Open the site: https://emerson.run/it-newcomer/**
 
-Every lesson has one idea, one thing to do, and one takeaway. The next lesson opens when the current one is done.
+A path back into IT, for people who studied it once and stopped.
+
+| Step | Goal |
+| --- | --- |
+| 0. Before you start | Four short reads, in Portuguese |
+| 1. Come back | Python, Git and SQL basics |
+| 2. Get in | APIs, Linux, security, a support lab and job applications |
+| 3. Become a dev | Better code, a complete system, the web and a real user |
+| 4. Go global | Spoken English and international jobs |
+
+Every mission says what to do, gives a message to paste into an AI assistant, and says when it is done. Everything is open, and nothing is locked. The programming lessons come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
 ## Run it locally
 
@@ -12,31 +22,14 @@ python3 -m http.server 8000
 
 Open http://localhost:8000. There is no build step.
 
-## Add a lesson
+## Add a mission
 
-1. Create a Markdown file in the module's folder under `lessons/`.
-2. Add its file name, without `.md`, to `curriculum.json`.
+1. Create `name.md` (English) and `name.pt.md` (Portuguese) in the step's folder under `lessons/`.
+2. Add it to `curriculum.json`, with a title in both languages.
 
-The first `##` heading in a lesson is shown as the highlighted task. Set a module's `lang` to `pt-BR` or `en` to choose the language of the buttons.
+The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 
-Add new lessons at the end of a module: progress is saved by position, in the reader's browser.
-
-## Curriculum
-
-| Module | Language | Status |
-| --- | --- | --- |
-| 0. Before you start | Portuguese | Ready |
-| 1. What AI actually is | English | Planned |
-| 2. What changed in 5 years | English | Planned |
-| 3. Your computer, again | English | Planned |
-| 4. How software works | English | Planned |
-| 5. Thinking in steps | English | Planned |
-| 6. Build something | English | Planned |
-| 7. Pick a path | English | Planned |
-
-## Publish
-
-In the repository settings, open **Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
+Progress is saved in the reader's browser by folder and file name, so renaming a file resets it for that mission.
 
 ## Credits
 
