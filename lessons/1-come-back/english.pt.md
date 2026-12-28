@@ -1,14 +1,14 @@
 # Dez minutos de inglês por dia
 
-O inglês demora mais que qualquer outra coisa aqui. Por isso ele começa agora, e nunca para de verdade.
+Dez minutos por dia, durante todas as outras missões.
 
 ## Faz isso
 
-Escolhe uma por dia, só 10 minutos:
+Escolhe uma por dia:
 
-- Lê uma lição deste site em inglês antes de tocar em **PT**.
-- Assiste a um vídeo curto de tecnologia com legenda em inglês.
-- Escreve 3 frases sobre o que você estudou hoje.
+- Lê uma missão em inglês antes de tocar em **PT**.
+- Vê um vídeo curto de tecnologia com legenda em inglês.
+- Escreve 3 frases sobre o que estudou e cola a mensagem abaixo.
 
 ## Cola isso
 
@@ -21,4 +21,4 @@ e me dê 3 palavras úteis de TI. Depois faça uma pergunta simples em inglês.
 
 ## Terminou quando
 
-Você fez 10 vezes. Depois, continua enquanto faz as próximas etapas.
+Você fez em 10 dias. Continua.

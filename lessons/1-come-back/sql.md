@@ -1,14 +1,14 @@
 # Data and SQL
 
-Almost every system keeps its data in a database. SQL is how you ask it questions. Many entry-level jobs ask for it, so give this one extra time.
+SQL is how you ask a database for data. Junior support jobs often ask for it.
 
-**Already know it?** Find the 3 customers who spent the most, using two tables. If you can do it alone, skip this one.
+**Skip it if** you can find the 3 customers who spent the most, using two tables.
 
 ## Do this
 
-1. Do the lessons: tap **Start the lessons** below.
-2. Learn two more things with your AI teacher: **JOIN**, which connects tables, and **GROUP BY**, which groups rows to count or add them.
-3. Answer 10 questions about a small shop, using the message below.
+1. Tap **Start the lessons**.
+2. Ask your AI teacher to explain **JOIN**, which connects tables, and **GROUP BY**, which groups rows to count or add them.
+3. Paste the message below and answer the 10 questions.
 
 ## Paste this
 
@@ -22,4 +22,4 @@ Ask one at a time. I write the SQL, you check it. Do not write it for me.
 
 ## Done when
 
-The 10 questions and your answers are in a GitHub repository.
+The 10 questions and your answers are on GitHub.

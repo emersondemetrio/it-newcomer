@@ -1,15 +1,15 @@
 # Git and GitHub
 
-Git saves the history of your work. GitHub shows it to other people. Your GitHub is where a company can see that you really do things.
+Git saves the history of your code. GitHub publishes it. Companies may look at your GitHub before they call you.
 
-**Already know it?** Create a repository, make a change in a branch and open a pull request. If that was easy, skip this one.
+**Skip it if** you can create a branch and open a pull request.
 
 ## Do this
 
-1. Do the lessons: tap **Start the lessons** below.
+1. Tap **Start the lessons**.
 2. Put your notebook project on GitHub.
-3. Write a short README: what it does and how to run it.
-4. Make one improvement in a **branch** and open a **pull request**. A pull request asks to add your change to the main project.
+3. Write a README: what it does and how to run it.
+4. Change something in a **branch**, a parallel copy of the project. Open a **pull request** to add the change to the main copy.
 
 ## Paste this
 
@@ -21,4 +21,4 @@ for me to tell you what happened.
 
 ## Done when
 
-Your project is public, has a README, and has one merged pull request.
+Your project is public, with a README and one merged pull request.

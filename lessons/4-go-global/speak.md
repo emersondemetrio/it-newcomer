@@ -1,12 +1,12 @@
 # Speak, even badly
 
-Reading English gets you through the work. Speaking gets you through the interview. You need to be clear, not perfect.
+International interviews are in spoken English.
 
 ## Do this
 
-1. Use the voice mode of your AI for 10 minutes, 3 times a week.
-2. Record yourself explaining one project in 2 minutes. Listen. Record again.
-3. When it feels less scary, talk to real people: a teacher, a language exchange, a tech community.
+1. Practice with the voice mode of your AI: 10 minutes, 3 times a week.
+2. Record yourself explaining a project in 2 minutes. Listen and record again.
+3. Talk to a real person every week: a teacher, a language exchange, a tech community.
 
 ## Paste this
 

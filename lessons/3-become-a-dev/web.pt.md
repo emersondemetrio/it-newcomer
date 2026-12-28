@@ -1,11 +1,11 @@
 # Coloque algo no ar
 
-Um link vale mais que uma descrição. Qualquer pessoa abre, até quem recruta, pelo celular.
+Faz uma página pessoal e coloca o link no currículo.
 
 ## Faz isso
 
-1. Aprende o básico de **HTML** (conteúdo), **CSS** (aparência) e **JavaScript** (comportamento). Usa a mensagem abaixo.
-2. Faz uma página pessoal: quem é você, 3 projetos, contato.
+1. Aprende **HTML** (conteúdo), **CSS** (aparência) e **JavaScript** (comportamento) com a mensagem abaixo.
+2. Monta uma página com quem é você, 3 projetos e contato.
 3. Publica de graça com o **GitHub Pages**.
 
 ## Cola isso

@@ -1,12 +1,13 @@
 # Escreva código melhor
 
-Código que funciona é o começo. Em um time, outras pessoas precisam entender e mudar esse código sem quebrar nada.
+Aprende a separar código em arquivos, tratar erros e escrever testes.
 
 ## Faz isso
 
-1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
-2. Volta no seu primeiro projeto. Separa em arquivos e adiciona 5 testes.
-3. Abre um pull request com as mudanças.
+1. Toca em **Começar as aulas**.
+2. Separa seu projeto do caderno em arquivos.
+3. Escreve 5 testes pra ele.
+4. Abre um pull request e cola a mensagem abaixo, com seu código.
 
 ## Cola isso
 
@@ -18,4 +19,4 @@ Não reescreva meu código. Pergunte como eu consertaria.
 
 ## Terminou quando
 
-Os testes passam e você tem um pouco de vergonha da versão antiga. Isso é progresso.
+Os 5 testes passam e o pull request foi aceito.

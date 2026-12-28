@@ -1,13 +1,13 @@
 # Resolva um problema real
 
-Projeto de curso mostra que você estudou. Projeto que alguém usa mostra que você sabe trabalhar.
+Automatiza uma tarefa chata de alguém.
 
 ## Faz isso
 
-1. Acha uma pessoa com uma tarefa chata e repetida. Alguém da família, uma lojinha, alguém do trabalho.
-2. Observa como ela faz. Pergunta antes de escrever código.
-3. Constrói a menor coisa que ajude. Um script já basta.
-4. Deixa a pessoa usar por uma semana. Conserta o que der errado.
+1. Acha uma pessoa com uma tarefa repetida: família, uma lojinha, alguém do trabalho.
+2. Vê como ela faz e pergunta.
+3. Constrói a menor coisa que ajude. Um script basta.
+4. Deixa ela usar por uma semana. Conserta o que quebrar.
 
 No trabalho, pede permissão antes de usar dados da empresa.
 
@@ -22,4 +22,4 @@ Diga o que pode dar errado. Eu escrevo o código.
 
 ## Terminou quando
 
-Alguém usou por uma semana. Anota o que mudou: tempo economizado, erros evitados.
+Ela usou por uma semana, e você anotou quanto tempo economizou.

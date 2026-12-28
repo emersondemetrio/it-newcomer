@@ -1,17 +1,14 @@
 # Look for work abroad
 
-This step comes after some years of real work. International companies rarely train beginners from another country, so experience is your ticket.
-
-It is a long road, not a closed one. You can work remotely from Brazil, or move with a visa.
+Start this after a few years of work. Most international jobs ask for experience. You can work remotely from Brazil or move with a visa.
 
 ## Do this
 
-1. Rewrite your CV and LinkedIn in English. Focus on results: what got better because of you.
-2. Save 10 job ads you would love to have. Write down what they all ask for.
-3. Compare that list with what you do today. Learn the missing part at your current job, if you can.
-4. When you have most of it, apply. Rejection is part of it, so ask for feedback every time.
-
-Before you sign a contract from another country, talk to an accountant about taxes.
+1. Rewrite your CV and LinkedIn in English. Write results: what got better because of you.
+2. Save 10 job ads you want and paste the message below.
+3. Learn the 2 missing skills, at your current job if you can.
+4. Apply. Ask for feedback after each rejection.
+5. Talk to an accountant about taxes before you sign.
 
 ## Paste this
 
@@ -24,4 +21,4 @@ help me most in the next 6 months.
 
 ## Done when
 
-You know your 2 missing skills, and you have a plan to learn them.
+You learned the 2 skills and sent 20 applications.

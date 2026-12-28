@@ -1,15 +1,12 @@
 # Monte seu professor de IA
 
-Você vai usar IA em todas as etapas. Mas, se ela fizer o trabalho por você, você não aprende nada. Então, antes de tudo, transforma ela em professora.
+Você vai usar essa conversa em todas as missões.
 
 ## Faz isso
 
-1. Abre o Gemini, ou a IA que você preferir.
-2. Começa uma conversa nova, com o nome "Meu professor de TI".
-3. Cola a mensagem abaixo.
-4. Responde às perguntas com sinceridade.
-
-Volta nessa mesma conversa sempre que for estudar.
+1. Abre o Gemini, ou outra IA.
+2. Começa uma conversa com o nome "Meu professor de TI".
+3. Cola a mensagem abaixo e responde às perguntas.
 
 ## Cola isso
 
@@ -27,4 +24,4 @@ Comece fazendo 5 perguntas, uma de cada vez, para descobrir meu nível.
 
 ## Terminou quando
 
-Ela perguntou, você respondeu e ela disse por onde começar.
+Ela disse por onde você começa.

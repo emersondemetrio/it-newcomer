@@ -1,15 +1,15 @@
 # Git e GitHub
 
-O Git guarda o histórico do seu trabalho. O GitHub mostra esse trabalho pra outras pessoas. É lá que uma empresa vê que você faz as coisas de verdade.
+O Git guarda o histórico do seu código. O GitHub publica. Empresa pode olhar seu GitHub antes de te chamar.
 
-**Já sabe?** Cria um repositório, faz uma mudança em uma branch e abre um pull request. Se foi fácil, pula esta.
+**Pula se** você consegue criar uma branch e abrir um pull request.
 
 ## Faz isso
 
-1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
+1. Toca em **Começar as aulas**.
 2. Coloca seu projeto do caderno no GitHub.
-3. Escreve um README curto: o que ele faz e como rodar.
-4. Faz uma melhoria em uma **branch** (uma cópia paralela do projeto) e abre um **pull request**, que é o pedido pra juntar sua mudança ao projeto principal.
+3. Escreve um README: o que ele faz e como rodar.
+4. Muda alguma coisa numa **branch**, uma cópia paralela do projeto. Abre um **pull request** pra juntar a mudança na cópia principal.
 
 ## Cola isso
 
@@ -21,4 +21,4 @@ eu contar o que aconteceu.
 
 ## Terminou quando
 
-Seu projeto está público, tem um README e um pull request aceito.
+Seu projeto está público, com README e um pull request aceito.

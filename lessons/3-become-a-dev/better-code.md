@@ -1,12 +1,13 @@
 # Write better code
 
-Code that works is the start. In a team, other people must understand it and change it without breaking it.
+Learn to split code into files, handle errors and write tests.
 
 ## Do this
 
-1. Do the lessons: tap **Start the lessons** below.
-2. Go back to your first project. Split it into files, and add 5 tests.
-3. Open a pull request with the changes.
+1. Tap **Start the lessons**.
+2. Split your notebook project into files.
+3. Write 5 tests for it.
+4. Open a pull request and paste the message below, with your code.
 
 ## Paste this
 
@@ -18,4 +19,4 @@ Do not rewrite my code. Ask me how I would fix it.
 
 ## Done when
 
-The tests pass, and you are a little ashamed of the old version. That is progress.
+The 5 tests pass and the pull request is merged.

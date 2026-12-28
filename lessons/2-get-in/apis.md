@@ -1,13 +1,14 @@
 # APIs: how systems talk
 
-An API is a door that one system opens for another. When an app shows the weather, it asked an API. In a support job, you often need to find out which side failed.
+Systems exchange data through APIs. In support, you find out which side failed.
 
 ## Do this
 
-1. Do the lessons: tap **Start the lessons** below.
-2. Install **Postman**, a free tool to call APIs without writing code.
-3. Call this address in it: `https://brasilapi.com.br/api/cep/v2/88010400`
-4. Now break it. Change the number, then change the path. Write down the status code each time.
+1. Tap **Start the lessons**.
+2. Install **Postman**. It calls APIs without code.
+3. Call `https://brasilapi.com.br/api/cep/v2/88010400`
+4. Change the number. Then change the path. Write down the status code each time.
+5. Paste the message below and solve the 5 cases.
 
 ## Paste this
 
@@ -20,4 +21,4 @@ fault it is: the client or the server. Give hints, not answers.
 
 ## Done when
 
-You solved the 5, and you can explain 200, 400, 401, 404 and 500 in your own words.
+You solved the 5 cases and can explain 200, 400, 401, 404 and 500.

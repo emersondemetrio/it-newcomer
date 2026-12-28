@@ -1,12 +1,12 @@
 # Construa um sistema completo
 
-Agora tudo se junta em um programa só: arquivos, banco de dados, web e IA.
+Constrói um sistema pra um ateliê de cerâmica, com banco de dados, página web e IA. Umas 20 horas.
 
 ## Faz isso
 
-1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo. Primeiro, como usar IA dentro de um programa.
-2. Depois, nas mesmas aulas, constrói o projeto final, passo a passo. São umas 20 horas.
-3. No fim, adiciona **uma função que não está nas aulas**. Ideia sua, código seu.
+1. Toca em **Começar as aulas**. As primeiras ensinam a chamar uma IA de dentro de um programa.
+2. Constrói o projeto, passo a passo.
+3. Adiciona uma função sua.
 
 ## Cola isso
 
@@ -18,4 +18,4 @@ Depois me ajude a dividir em passos. Eu escrevo o código.
 
 ## Terminou quando
 
-O projeto está no GitHub com a sua função, e outra pessoa conseguiria rodar só com o seu README.
+O projeto está no GitHub, e outra pessoa consegue rodar com o seu README.

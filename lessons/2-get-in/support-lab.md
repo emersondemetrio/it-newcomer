@@ -1,13 +1,13 @@
 # The support lab
 
-This is the most important mission of this step. You will do the job before you have the job: read a ticket, investigate, find the cause and explain it.
+You get a broken system and 8 customer tickets. This is the daily work of a support analyst.
 
 ## Do this
 
-1. Create the broken system with the message below.
-2. Solve 8 tickets, one at a time. Use SQL, logs and API calls.
-3. For each one, write a short report: **problem, cause, solution, how to avoid it**.
-4. Put the 8 reports on GitHub. Say clearly that it is a practice lab.
+1. Paste the message below and run the system on your computer.
+2. Solve the 8 tickets with SQL, logs and API calls.
+3. For each one, write: **problem, cause, solution, how to avoid it**.
+4. Put the 8 reports on GitHub, with the title "Practice lab".
 
 ## Paste this
 
@@ -23,4 +23,4 @@ Only confirm the cause after I explain it with evidence.
 
 ## Done when
 
-You have 8 reports, and you can tell the story of one of them in 2 minutes.
+The 8 reports are on GitHub, and you can tell one of the cases in 2 minutes.

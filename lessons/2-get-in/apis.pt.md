@@ -1,13 +1,14 @@
 # APIs: como os sistemas conversam
 
-Uma API é uma porta que um sistema abre pra outro. Quando um app mostra a previsão do tempo, ele perguntou pra uma API. No suporte, muitas vezes você precisa descobrir qual lado falhou.
+Sistemas trocam dados por APIs. No suporte, você descobre qual lado falhou.
 
 ## Faz isso
 
-1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
-2. Instala o **Postman**, uma ferramenta gratuita pra chamar APIs sem escrever código.
-3. Chama este endereço nele: `https://brasilapi.com.br/api/cep/v2/88010400`
-4. Agora quebra. Muda o número, depois muda o caminho. Anota o código de status de cada vez.
+1. Toca em **Começar as aulas**.
+2. Instala o **Postman**. Ele chama APIs sem código.
+3. Chama `https://brasilapi.com.br/api/cep/v2/88010400`
+4. Muda o número. Depois muda o caminho. Anota o código de status de cada vez.
+5. Cola a mensagem abaixo e resolve os 5 casos.
 
 ## Cola isso
 
@@ -20,4 +21,4 @@ e de quem é a culpa: do cliente ou do servidor. Dê dicas, não respostas.
 
 ## Terminou quando
 
-Você resolveu as 5 e consegue explicar 200, 400, 401, 404 e 500 com suas palavras.
+Você resolveu os 5 casos e consegue explicar 200, 400, 401, 404 e 500.

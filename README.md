@@ -12,7 +12,7 @@ A path back into IT, for people who studied it once and stopped.
 | 3. Become a dev | Better code, a complete system, the web and a real user |
 | 4. Go global | Spoken English and international jobs |
 
-Every mission says what to do, gives a message to paste into an AI assistant, and says when it is done. Everything is open, and nothing is locked. The programming lessons are read here, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
+Each mission has a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
 ## Run it locally
 

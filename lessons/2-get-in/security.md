@@ -1,13 +1,14 @@
 # Basic security
 
-One leaked password can cost a company a lot. You do not need to be a specialist, but you cannot be the weak point.
+Protect your accounts and learn the most famous database attack.
 
 ## Do this
 
-1. Turn on two-step login for your email and your GitHub.
-2. Use a password manager. One different password for each account.
-3. Check your GitHub projects. Is there any password or key in the code? If yes, cancel that key and create a new one. Deleting the line is not enough, because Git keeps the history.
-4. Never paste customer data or passwords into an AI chat.
+1. Turn on two-step login for your email and GitHub.
+2. Install a password manager. Use one password per account.
+3. Look for passwords and keys in your GitHub projects. If you find one, cancel it and create a new one. Git keeps deleted lines in the history.
+4. Keep passwords and customer data out of AI chats.
+5. Paste the message below.
 
 ## Paste this
 
@@ -19,4 +20,4 @@ what could go wrong. Then help me fix it.
 
 ## Done when
 
-Your accounts are protected, and you can explain SQL injection to a friend.
+Two-step login is on, and you can explain SQL injection to a friend.

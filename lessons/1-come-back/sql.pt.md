@@ -1,14 +1,14 @@
 # Dados e SQL
 
-Quase todo sistema guarda seus dados em um banco de dados. SQL é o jeito de fazer perguntas pra ele. Muitas vagas de entrada pedem, então dá um tempo a mais pra esta.
+SQL é como você pede dados pra um banco de dados. Vaga de suporte júnior costuma pedir.
 
-**Já sabe?** Descobre os 3 clientes que mais gastaram, usando duas tabelas. Se conseguir sem ajuda, pula esta.
+**Pula se** você consegue achar os 3 clientes que mais gastaram, usando duas tabelas.
 
 ## Faz isso
 
-1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
-2. Aprende mais duas coisas com seu professor de IA: **JOIN**, que liga tabelas, e **GROUP BY**, que agrupa linhas pra contar ou somar.
-3. Responde 10 perguntas sobre uma lojinha, usando a mensagem abaixo.
+1. Toca em **Começar as aulas**.
+2. Pede pro seu professor de IA explicar **JOIN**, que liga tabelas, e **GROUP BY**, que agrupa linhas pra contar ou somar.
+3. Cola a mensagem abaixo e responde às 10 perguntas.
 
 ## Cola isso
 
@@ -22,4 +22,4 @@ Faça uma por vez. Eu escrevo o SQL e você confere. Não escreva por mim.
 
 ## Terminou quando
 
-As 10 perguntas e as suas respostas estão em um repositório no GitHub.
+As 10 perguntas e as suas respostas estão no GitHub.

@@ -2,8 +2,8 @@ const TEXT = {
   pt: {
     other: 'EN', otherName: 'Read in English',
     title: 'De volta pra TI, uma missão por vez',
-    lead: 'Quatro etapas: relembrar a base, conseguir o primeiro emprego, virar dev e, com experiência, trabalhar pra fora.',
-    start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões. Agora é continuar aplicando e construindo.',
+    lead: 'Relembra a base, consegue o primeiro emprego, vira dev e trabalha pra fora.',
+    start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões.',
     ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita', map: 'Voltar pro mapa',
     startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', leave: 'Sair, meu lugar fica salvo',
     lesson: (n, all, title) => `Aula ${n} de ${all}: ${title}`,
@@ -13,8 +13,8 @@ const TEXT = {
   en: {
     other: 'PT', otherName: 'Ler em português',
     title: 'Back into IT, one mission at a time',
-    lead: 'Four steps: get the basics back, get your first job, become a dev and, with experience, work for other countries.',
-    start: 'Start', resume: 'Continue', allDone: 'You did every mission. Now keep applying and building.',
+    lead: 'Get the basics back, get your first job, become a dev and work abroad.',
+    start: 'Start', resume: 'Continue', allDone: 'You did every mission.',
     ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done', map: 'Back to the map',
     startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', leave: 'Leave, my place is saved',
     lesson: (n, all, title) => `Lesson ${n} of ${all}: ${title}`,
@@ -56,10 +56,10 @@ function showMap(t) {
   modules.forEach((mod, n) => {
     const mine = missions.filter(m => m.mod === mod);
     const li = el('li', { className: mine.every(m => done.has(m.id)) ? 'full' : '' },
-      el('h2', { textContent: mod.title[shown] }),
-      el('p', { textContent: mod.goal[shown] }),
+      el('h2', { textContent: mod.title[mod.only || shown] }),
+      el('p', { textContent: mod.goal[mod.only || shown] }),
       el('ul', {}, ...mine.map(m => el('li', {}, el('a', { href: '#' + m.id },
-        el('span', { textContent: m.title[shown] }),
+        el('span', { textContent: m.title[mod.only || shown] }),
         done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
     li.dataset.n = n;
     list.append(li);
@@ -67,7 +67,7 @@ function showMap(t) {
   $('main').replaceChildren(
     el('h1', { textContent: t.title }),
     el('p', { className: 'lead', textContent: next ? t.lead : t.allDone }),
-    next ? button(`${done.size ? t.resume : t.start}: ${next.title[shown]}`, () => { location.hash = (next.keys.some(k => done.has(lessonId(k))) || (read(PLACE) || '').startsWith(next.id + '/')) && resumeAt(next) || next.id; }, 'go') : '',
+    next ? button(`${done.size ? t.resume : t.start}: ${next.title[next.mod.only || shown]}`, () => { location.hash = (next.keys.some(k => done.has(lessonId(k))) || (read(PLACE) || '').startsWith(next.id + '/')) && resumeAt(next) || next.id; }, 'go') : '',
     list);
 }
 
@@ -156,8 +156,7 @@ async function render() {
   const i = missions.findIndex(m => m.id === `${folder}/${file}`);
   const m = missions[i];
   const only = m && m.mod.only;
-  // The map and chapter zero open in Portuguese, the missions in English.
-  const lang = only || chosen || (m ? 'en' : 'pt');
+  const lang = only || chosen || 'en';
   const t = TEXT[lang];
   const inLesson = m && n >= 1 && n <= m.keys.length;
   let text = null;

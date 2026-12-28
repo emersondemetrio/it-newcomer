@@ -1,11 +1,11 @@
 # Put something online
 
-A link is stronger than a description. Anyone can open it, even a recruiter on a phone.
+Make a personal page and put the link in your CV.
 
 ## Do this
 
-1. Learn the basics of **HTML** (content), **CSS** (look) and **JavaScript** (behavior). Use the message below.
-2. Build a personal page: who you are, 3 projects, contact.
+1. Learn **HTML** (content), **CSS** (look) and **JavaScript** (behavior) with the message below.
+2. Build a page with who you are, 3 projects and your contact.
 3. Publish it for free with **GitHub Pages**.
 
 ## Paste this

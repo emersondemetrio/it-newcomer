@@ -1,12 +1,12 @@
 # Fale, mesmo que mal
 
-Ler inglês resolve o trabalho. Falar resolve a entrevista. Você precisa ser clara ou claro, não perfeito.
+Entrevista internacional é em inglês falado.
 
 ## Faz isso
 
-1. Usa o modo de voz da sua IA por 10 minutos, 3 vezes por semana.
-2. Grava você explicando um projeto em 2 minutos. Escuta. Grava de novo.
-3. Quando der menos medo, conversa com gente de verdade: professor, intercâmbio de idiomas, comunidade de tecnologia.
+1. Treina com o modo de voz da sua IA: 10 minutos, 3 vezes por semana.
+2. Grava você explicando um projeto em 2 minutos. Escuta e grava de novo.
+3. Conversa com uma pessoa toda semana: professor, intercâmbio de idiomas, comunidade de tecnologia.
 
 ## Cola isso
 

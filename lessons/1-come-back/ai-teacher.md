@@ -1,15 +1,12 @@
 # Set up your AI teacher
 
-You will use AI in every step. But if it does the work for you, you learn nothing. So first, turn it into a teacher.
+You will use this chat in every mission.
 
 ## Do this
 
-1. Open Gemini, or the AI you like.
-2. Start a new chat and name it "My IT teacher".
-3. Paste the message below.
-4. Answer its questions honestly.
-
-Come back to this same chat every time you study.
+1. Open Gemini, or another AI.
+2. Start a chat and name it "My IT teacher".
+3. Paste the message below and answer the questions.
 
 ## Paste this
 
@@ -27,4 +24,4 @@ Start by asking me 5 questions, one at a time, to find my level.
 
 ## Done when
 
-It asked, you answered, and it told you where to start.
+It told you where to start.

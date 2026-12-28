@@ -1,15 +1,14 @@
 # Comece a se candidatar
 
-Não espera se sentir pronta ou pronto. Vaga descreve uma pessoa perfeita. Se você tem mais ou menos metade da lista, se candidata.
+Se candidata quando tiver mais ou menos metade do que a vaga pede.
 
 ## Faz isso
 
-1. Escreve um currículo de uma página. Seus projetos vêm primeiro, com links.
-2. Atualiza o LinkedIn com as palavras que as empresas procuram: SQL, APIs, Python, Git, suporte.
+1. Escreve um currículo de uma página. Projetos primeiro, com links. Só o que você fez.
+2. Coloca estas palavras no LinkedIn: SQL, APIs, Python, Git, suporte.
 3. Procura por: **analista de suporte júnior, sustentação de sistemas, analista de sistemas júnior, QA júnior, desenvolvedor Python júnior**.
-4. Manda **5 candidaturas por semana**. Mantém uma lista: empresa, data, resposta.
-
-Não inventa experiência. Projeto de treino é projeto de verdade, então chama ele pelo que é.
+4. Manda 5 candidaturas por semana. Anota empresa, data e resposta.
+5. Cola a mensagem abaixo antes de cada entrevista.
 
 ## Cola isso
 
@@ -23,4 +22,4 @@ diga o que ficou fraco e me deixe tentar de novo.
 
 ## Terminou quando
 
-Você mandou 20 candidaturas. Nenhuma entrevista? Melhora o currículo. Entrevista sem proposta? Treina a entrevista. Depois manda mais.
+Você mandou 20. Se ninguém chamou, arruma o currículo. Se teve entrevista e nenhuma proposta, treina entrevista. Depois manda mais 20.

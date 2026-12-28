@@ -1,17 +1,14 @@
 # Procure trabalho fora
 
-Esta etapa vem depois de alguns anos de trabalho de verdade. Empresas internacionais raramente treinam iniciantes de outro país, então a experiência é o seu passaporte.
-
-O caminho é longo, mas não é fechado. Dá pra trabalhar remoto do Brasil, ou se mudar com um visto.
+Começa depois de alguns anos de trabalho. A maioria das vagas internacionais pede experiência. Dá pra trabalhar remoto do Brasil ou se mudar com visto.
 
 ## Faz isso
 
-1. Reescreve seu currículo e o LinkedIn em inglês. Foca em resultados: o que melhorou por sua causa.
-2. Salva 10 vagas que você adoraria ter. Anota o que todas pedem.
-3. Compara essa lista com o que você faz hoje. Aprende o que falta no seu emprego atual, se der.
-4. Quando tiver a maior parte, se candidata. Rejeição faz parte, então pede feedback sempre.
-
-Antes de assinar um contrato de outro país, conversa com um contador sobre impostos.
+1. Reescreve seu currículo e o LinkedIn em inglês. Escreve resultados: o que melhorou por sua causa.
+2. Salva 10 vagas que você quer e cola a mensagem abaixo.
+3. Aprende as 2 habilidades que faltam, no seu emprego atual se der.
+4. Se candidata. Pede feedback depois de cada não.
+5. Fala com um contador sobre impostos antes de assinar.
 
 ## Cola isso
 
@@ -24,4 +21,4 @@ mais me ajudariam nos próximos 6 meses.
 
 ## Terminou quando
 
-Você sabe quais são as 2 habilidades que faltam e tem um plano pra aprender.
+Você aprendeu as 2 habilidades e mandou 20 candidaturas.

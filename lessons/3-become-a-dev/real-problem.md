@@ -1,15 +1,15 @@
 # Solve a real problem
 
-Course projects show that you studied. A project that someone uses shows that you can work.
+Automate a boring task for someone.
 
 ## Do this
 
-1. Find a person with a boring, repeated task. A family member, a small shop, someone at work.
-2. Watch them do it. Ask questions before you write code.
+1. Find a person with a repeated task: family, a small shop, someone at work.
+2. Watch them do it and ask questions.
 3. Build the smallest thing that helps. A script is enough.
-4. Let them use it for a week. Fix what goes wrong.
+4. Let them use it for a week. Fix what breaks.
 
-At work, ask for permission before you use company data.
+At work, ask permission before you use company data.
 
 ## Paste this
 
@@ -22,4 +22,4 @@ Tell me what could go wrong. I write the code.
 
 ## Done when
 
-Someone used it for a week. Write down what changed: time saved, mistakes avoided.
+They used it for a week, and you wrote down the time it saved.

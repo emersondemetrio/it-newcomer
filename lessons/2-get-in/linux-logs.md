@@ -1,12 +1,12 @@
 # Linux and logs
 
-Most servers run Linux, and there is no mouse there. When something breaks, the answer is usually in the **log**: a text file where the system writes what it did.
+Most servers run Linux. A **log** is the file where a system writes what it did and what failed.
 
 ## Do this
 
-1. Open a Linux terminal. On a Mac, use Terminal. On Windows, install WSL, which runs Linux inside Windows.
-2. Learn these commands: `ls`, `cd`, `cat`, `less`, `tail`, `grep`.
-3. Use them to solve the case below.
+1. Open a terminal. Mac: Terminal. Windows: install WSL, which runs Linux inside Windows.
+2. Learn `ls`, `cd`, `cat`, `less`, `tail` and `grep` with your AI teacher.
+3. Paste the message below and find the problem.
 
 ## Paste this
 
@@ -19,4 +19,4 @@ Give hints if I ask. At the end, check my conclusion.
 
 ## Done when
 
-You found the problem, and wrote down when it started, what failed and which command showed it.
+You wrote down when the problem started, what failed and which command showed it.

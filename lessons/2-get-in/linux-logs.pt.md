@@ -1,12 +1,12 @@
 # Linux e logs
 
-A maioria dos servidores roda Linux, e lá não tem mouse. Quando algo quebra, a resposta quase sempre está no **log**: um arquivo de texto onde o sistema escreve o que fez.
+A maioria dos servidores roda Linux. **Log** é o arquivo onde o sistema escreve o que fez e o que falhou.
 
 ## Faz isso
 
-1. Abre um terminal Linux. No Mac, usa o Terminal. No Windows, instala o WSL, que roda Linux dentro do Windows.
-2. Aprende estes comandos: `ls`, `cd`, `cat`, `less`, `tail`, `grep`.
-3. Usa eles pra resolver o caso abaixo.
+1. Abre um terminal. Mac: Terminal. Windows: instala o WSL, que roda Linux dentro do Windows.
+2. Aprende `ls`, `cd`, `cat`, `less`, `tail` e `grep` com seu professor de IA.
+3. Cola a mensagem abaixo e acha o problema.
 
 ## Cola isso
 
@@ -19,4 +19,4 @@ Dê dicas se eu pedir. No fim, confira minha conclusão.
 
 ## Terminou quando
 
-Você achou o problema e anotou quando começou, o que falhou e qual comando mostrou isso.
+Você anotou quando o problema começou, o que falhou e qual comando mostrou.

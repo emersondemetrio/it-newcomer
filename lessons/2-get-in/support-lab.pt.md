@@ -1,13 +1,13 @@
 # O laboratório de suporte
 
-Esta é a missão mais importante da etapa. Você vai fazer o trabalho antes de ter o emprego: ler um chamado, investigar, achar a causa e explicar.
+Você recebe um sistema quebrado e 8 chamados de clientes. Esse é o dia a dia de analista de suporte.
 
 ## Faz isso
 
-1. Cria o sistema quebrado com a mensagem abaixo.
-2. Resolve 8 chamados, um por vez. Usa SQL, logs e chamadas de API.
-3. Pra cada um, escreve um relatório curto: **problema, causa, solução, como evitar**.
-4. Coloca os 8 relatórios no GitHub. Deixa claro que é um laboratório de treino.
+1. Cola a mensagem abaixo e roda o sistema no seu computador.
+2. Resolve os 8 chamados com SQL, logs e chamadas de API.
+3. Pra cada um, escreve: **problema, causa, solução, como evitar**.
+4. Coloca os 8 relatórios no GitHub, com o título "Laboratório de treino".
 
 ## Cola isso
 
@@ -23,4 +23,4 @@ Só confirme a causa depois que eu explicar com evidências.
 
 ## Terminou quando
 
-Você tem 8 relatórios e consegue contar a história de um deles em 2 minutos.
+Os 8 relatórios estão no GitHub e você consegue contar um dos casos em 2 minutos.
