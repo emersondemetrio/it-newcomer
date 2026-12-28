@@ -1,5 +1,9 @@
 # How this works
 
+> **Goal:** Know the path and pick a time of day.
+>
+> **At work:** IT teams split big work into small tasks and finish one at a time. You will do the same here.
+
 There are four steps:
 
 1. **Come back:** Python, Git and SQL

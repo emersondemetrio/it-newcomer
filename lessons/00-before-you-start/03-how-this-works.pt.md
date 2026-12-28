@@ -1,5 +1,9 @@
 # Como isso aqui funciona
 
+> **Objetivo:** Conhecer o caminho e escolher um horário.
+>
+> **No trabalho:** Time de TI divide trabalho grande em tarefas pequenas e termina uma por vez. Aqui é igual.
+
 São quatro etapas:
 
 1. **Voltar:** Python, Git e SQL

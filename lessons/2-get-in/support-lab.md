@@ -1,6 +1,8 @@
 # The support lab
 
-You get a broken system and 8 customer tickets. This is the daily work of a support analyst.
+> **Goal:** Solve 8 customer tickets in a broken system.
+>
+> **At work:** This is the daily work of a support analyst: read the ticket, investigate, explain the cause and write it down, so the next person solves it faster.
 
 ## Do this
 

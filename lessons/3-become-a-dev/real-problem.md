@@ -1,6 +1,8 @@
 # Solve a real problem
 
-Automate a boring task for someone.
+> **Goal:** Automate a boring task for a real person.
+>
+> **At work:** Teams talk to the people who use the system, deliver a small version and improve it. You will have a true story about this for interviews.
 
 ## Do this
 

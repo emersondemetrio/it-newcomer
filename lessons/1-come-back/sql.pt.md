@@ -1,6 +1,8 @@
 # Dados e SQL
 
-SQL é como você pede dados pra um banco de dados. Vaga de suporte júnior costuma pedir.
+> **Objetivo:** Responder perguntas de negócio direto do banco de dados.
+>
+> **No trabalho:** O cliente pagou e o pedido sumiu. O suporte consulta o banco, acha o pagamento e vê onde o pedido parou.
 
 **Pula se** você consegue achar os 3 clientes que mais gastaram, usando duas tabelas.
 

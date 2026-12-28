@@ -1,6 +1,8 @@
 # Linux e logs
 
-A maioria dos servidores roda Linux. **Log** é o arquivo onde o sistema escreve o que fez e o que falhou.
+> **Objetivo:** Descobrir por que um sistema parou, usando o **log**: o arquivo onde ele escreve o que fez e o que falhou.
+>
+> **No trabalho:** A loja sai do ar às 14h. Alguém abre o log, acha o primeiro erro às 13h58 e chama o time certo.
 
 ## Faz isso
 

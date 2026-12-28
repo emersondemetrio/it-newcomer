@@ -1,6 +1,8 @@
 # Linux and logs
 
-Most servers run Linux. A **log** is the file where a system writes what it did and what failed.
+> **Goal:** Find out why a system stopped, using the **log**: the file where it writes what it did and what failed.
+>
+> **At work:** The store goes down at 2 pm. Someone opens the log, finds the first error at 1:58 pm and calls the right team.
 
 ## Do this
 

@@ -1,6 +1,8 @@
 # Data and SQL
 
-SQL is how you ask a database for data. Junior support jobs often ask for it.
+> **Goal:** Answer business questions straight from the database.
+>
+> **At work:** A customer paid and the order disappeared. Support queries the database, finds the payment and sees where the order stopped.
 
 **Skip it if** you can find the 3 customers who spent the most, using two tables.
 

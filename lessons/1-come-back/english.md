@@ -1,5 +1,9 @@
 # Ten minutes of English a day
 
+> **Goal:** Read, listen and write a little every day.
+>
+> **At work:** A tool stops working and the answer is on an English page. Whoever reads English solves it first.
+
 Ten minutes a day, during all the other missions.
 
 ## Do this

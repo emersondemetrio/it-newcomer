@@ -1,5 +1,9 @@
 # Look for work abroad
 
+> **Goal:** Compare your skills with international jobs and close the gap.
+>
+> **At work:** Companies hire people in other countries as remote contractors or help them move with a visa. They look for people who work well without someone next to them.
+
 Start this after a few years of work. Most international jobs ask for experience. You can work remotely from Brazil or move with a visa.
 
 ## Do this

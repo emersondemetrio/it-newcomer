@@ -1,6 +1,8 @@
 # Escreva código melhor
 
-Aprende a separar código em arquivos, tratar erros e escrever testes.
+> **Objetivo:** Separar código em arquivos, tratar erros e escrever testes.
+>
+> **No trabalho:** Uma mudança pequena no desconto quebra o pagamento. O teste falha antes de a versão nova sair, e o cliente nem vê.
 
 ## Faz isso
 

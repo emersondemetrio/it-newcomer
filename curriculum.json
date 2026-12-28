@@ -5,22 +5,10 @@
       "goal": { "en": "Four short reads.", "pt": "Quatro leituras curtas." },
       "path": "lessons/00-before-you-start",
       "lessons": [
-        {
-          "file": "01-another-course",
-          "title": { "en": "Do I need another course?", "pt": "Preciso fazer outro curso?" }
-        },
-        {
-          "file": "02-your-degree",
-          "title": { "en": "What your degree gives you", "pt": "O que seu diploma já te dá" }
-        },
-        {
-          "file": "03-how-this-works",
-          "title": { "en": "How this works", "pt": "Como isso aqui funciona" }
-        },
-        {
-          "file": "04-tech-english",
-          "title": { "en": "Tech English without panic", "pt": "Inglês de TI sem pânico" }
-        }
+        { "file": "01-another-course", "title": { "en": "Do I need another course?", "pt": "Preciso fazer outro curso?" } },
+        { "file": "02-your-degree", "title": { "en": "What your degree gives you", "pt": "O que seu diploma já te dá" } },
+        { "file": "03-how-this-works", "title": { "en": "How this works", "pt": "Como isso aqui funciona" } },
+        { "file": "04-tech-english", "title": { "en": "Tech English without panic", "pt": "Inglês de TI sem pânico" } }
       ]
     },
     {
@@ -28,10 +16,7 @@
       "goal": { "en": "Get the basics back: Python, Git and SQL.", "pt": "Relembrar a base: Python, Git e SQL." },
       "path": "lessons/1-come-back",
       "lessons": [
-        {
-          "file": "ai-teacher",
-          "title": { "en": "Set up your AI teacher", "pt": "Monte seu professor de IA" }
-        },
+        { "file": "ai-teacher", "title": { "en": "Set up your AI teacher", "pt": "Monte seu professor de IA" } },
         {
           "file": "python",
           "title": { "en": "Computer and Python basics", "pt": "Computador e o básico de Python" },
@@ -47,11 +32,9 @@
           "title": { "en": "Data and SQL", "pt": "Dados e SQL" },
           "course": ["06", "09"]
         },
-        {
-          "file": "english",
-          "title": { "en": "Ten minutes of English a day", "pt": "Dez minutos de inglês por dia" }
-        }
-      ]
+        { "file": "english", "title": { "en": "Ten minutes of English a day", "pt": "Dez minutos de inglês por dia" } }
+      ],
+      "jobs": { "en": "support, data, development", "pt": "suporte, dados, desenvolvimento" }
     },
     {
       "title": { "en": "Get in", "pt": "Entrar" },
@@ -63,23 +46,12 @@
           "title": { "en": "APIs: how systems talk", "pt": "APIs: como os sistemas conversam" },
           "course": ["10"]
         },
-        {
-          "file": "linux-logs",
-          "title": { "en": "Linux and logs", "pt": "Linux e logs" }
-        },
-        {
-          "file": "security",
-          "title": { "en": "Basic security", "pt": "Segurança básica" }
-        },
-        {
-          "file": "support-lab",
-          "title": { "en": "The support lab", "pt": "O laboratório de suporte" }
-        },
-        {
-          "file": "apply",
-          "title": { "en": "Start applying", "pt": "Comece a se candidatar" }
-        }
-      ]
+        { "file": "linux-logs", "title": { "en": "Linux and logs", "pt": "Linux e logs" } },
+        { "file": "security", "title": { "en": "Basic security", "pt": "Segurança básica" } },
+        { "file": "support-lab", "title": { "en": "The support lab", "pt": "O laboratório de suporte" } },
+        { "file": "apply", "title": { "en": "Start applying", "pt": "Comece a se candidatar" } }
+      ],
+      "jobs": { "en": "support analyst, systems analyst, QA", "pt": "analista de suporte, analista de sistemas, QA" }
     },
     {
       "title": { "en": "Become a dev", "pt": "Virar dev" },
@@ -96,29 +68,67 @@
           "title": { "en": "Build a complete system", "pt": "Construa um sistema completo" },
           "course": ["11", "12"]
         },
-        {
-          "file": "web",
-          "title": { "en": "Put something online", "pt": "Coloque algo no ar" }
-        },
-        {
-          "file": "real-problem",
-          "title": { "en": "Solve a real problem", "pt": "Resolva um problema real" }
-        }
-      ]
+        { "file": "web", "title": { "en": "Put something online", "pt": "Coloque algo no ar" } },
+        { "file": "real-problem", "title": { "en": "Solve a real problem", "pt": "Resolva um problema real" } }
+      ],
+      "jobs": { "en": "junior developer, Python developer", "pt": "dev júnior, dev Python" }
     },
     {
       "title": { "en": "Go global", "pt": "Ir pra fora" },
       "goal": { "en": "After some years of experience.", "pt": "Depois de alguns anos de experiência." },
       "path": "lessons/4-go-global",
       "lessons": [
-        {
-          "file": "speak",
-          "title": { "en": "Speak, even badly", "pt": "Fale, mesmo que mal" }
-        },
-        {
-          "file": "international",
-          "title": { "en": "Look for work abroad", "pt": "Procure trabalho fora" }
-        }
+        { "file": "speak", "title": { "en": "Speak, even badly", "pt": "Fale, mesmo que mal" } },
+        { "file": "international", "title": { "en": "Look for work abroad", "pt": "Procure trabalho fora" } }
+      ],
+      "jobs": { "en": "remote developer, support for international customers", "pt": "dev remoto, suporte pra clientes de fora" }
+    },
+    {
+      "title": { "en": "AI", "pt": "IA" },
+      "goal": { "en": "Use, build and test AI.", "pt": "Usar, construir e testar IA." },
+      "jobs": { "en": "AI analyst, automation analyst, developer", "pt": "analista de IA, analista de automação, dev" },
+      "path": "lessons/ai",
+      "extra": true,
+      "lessons": [
+        { "file": "prompts", "title": { "en": "Prompts that work", "pt": "Prompts que funcionam" } },
+        { "file": "check", "title": { "en": "Check what the AI says", "pt": "Confira o que a IA diz" } },
+        { "file": "code-with-ai", "title": { "en": "Code with AI", "pt": "Programe com IA" } },
+        { "file": "model-api", "title": { "en": "Call a model from your code", "pt": "Chame um modelo pelo seu código" } },
+        { "file": "json-output", "title": { "en": "Answers in a fixed format", "pt": "Respostas em formato fixo" } },
+        { "file": "rag", "title": { "en": "RAG: answers from your documents", "pt": "RAG: respostas dos seus documentos" } },
+        { "file": "agents", "title": { "en": "Agents: AI that uses tools", "pt": "Agentes: IA que usa ferramentas" } },
+        { "file": "evals", "title": { "en": "Measure the quality", "pt": "Meça a qualidade" } }
+      ]
+    },
+    {
+      "title": { "en": "Data", "pt": "Dados" },
+      "goal": { "en": "Turn tables into answers.", "pt": "Transformar tabelas em respostas." },
+      "jobs": { "en": "data analyst, BI analyst, support", "pt": "analista de dados, analista de BI, suporte" },
+      "path": "lessons/data",
+      "extra": true,
+      "lessons": [
+        { "file": "spreadsheets", "title": { "en": "Real spreadsheets", "pt": "Planilha de verdade" } },
+        { "file": "clean-data", "title": { "en": "Clean messy data", "pt": "Limpe dados bagunçados" } },
+        { "file": "advanced-sql", "title": { "en": "Advanced SQL", "pt": "SQL avançado" } },
+        { "file": "pandas", "title": { "en": "pandas: spreadsheets in Python", "pt": "pandas: planilhas em Python" } },
+        { "file": "charts", "title": { "en": "The right chart", "pt": "O gráfico certo" } },
+        { "file": "dashboard", "title": { "en": "A sales dashboard", "pt": "Um painel de vendas" } },
+        { "file": "story", "title": { "en": "Tell the story", "pt": "Conte a história" } }
+      ]
+    },
+    {
+      "title": { "en": "Automation", "pt": "Automação" },
+      "goal": { "en": "Connect systems and remove manual work.", "pt": "Ligar sistemas e tirar trabalho manual." },
+      "jobs": { "en": "automation analyst, process analyst, integration developer", "pt": "analista de automação, analista de processos, dev de integrações" },
+      "path": "lessons/automation",
+      "extra": true,
+      "lessons": [
+        { "file": "find", "title": { "en": "Find what to automate", "pt": "Ache o que automatizar" } },
+        { "file": "first-flow", "title": { "en": "Your first flow in n8n", "pt": "Seu primeiro fluxo no n8n" } },
+        { "file": "webhooks", "title": { "en": "Webhooks", "pt": "Webhooks" } },
+        { "file": "when-it-fails", "title": { "en": "When it fails", "pt": "Quando dá errado" } },
+        { "file": "with-ai", "title": { "en": "Automation with AI", "pt": "Automação com IA" } },
+        { "file": "final-project", "title": { "en": "Final project: orders on autopilot", "pt": "Projeto final: pedidos no automático" } }
       ]
     }
   ]

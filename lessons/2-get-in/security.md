@@ -1,6 +1,8 @@
 # Basic security
 
-Protect your accounts and learn the most famous database attack.
+> **Goal:** Protect your accounts and learn a classic database attack.
+>
+> **At work:** An employee gets a fake email asking for a password. With two-step login on, the stolen password alone does not open the account.
 
 ## Do this
 

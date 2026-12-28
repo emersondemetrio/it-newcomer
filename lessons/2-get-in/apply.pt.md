@@ -1,5 +1,9 @@
 # Comece a se candidatar
 
+> **Objetivo:** Mandar boas candidaturas toda semana.
+>
+> **No trabalho:** Uma vaga pode receber centenas de currículos. Quem recruta olha cada um por poucos segundos, então seus projetos ficam nas primeiras linhas.
+
 Se candidata quando tiver mais ou menos metade do que a vaga pede.
 
 ## Faz isso

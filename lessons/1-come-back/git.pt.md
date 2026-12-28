@@ -1,6 +1,8 @@
 # Git e GitHub
 
-O Git guarda o histórico do seu código. O GitHub publica. Empresa pode olhar seu GitHub antes de te chamar.
+> **Objetivo:** Guardar o histórico do seu código com o Git e publicar no GitHub.
+>
+> **No trabalho:** Cinco pessoas mudam o mesmo sistema no mesmo dia. O Git junta tudo. Se a versão nova quebra, o time volta pra anterior.
 
 **Pula se** você consegue criar uma branch e abrir um pull request.
 

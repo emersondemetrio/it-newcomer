@@ -69,3 +69,8 @@ input[type=checkbox]{width:20px;height:20px;vertical-align:-3px;accent-color:var
 .lessons li{margin:12px 0}
 .lessons .ok{color:var(--accent)}
 .path>li{scroll-margin-top:16px}
+main>blockquote.goal{border:0;border-left:4px solid var(--accent);border-radius:0;padding:2px 0 2px 16px;margin:0 0 24px}
+main>blockquote.goal p{margin:0 0 10px}
+main>blockquote.goal p:last-child{margin:0}
+h1.explore{margin:28px 0 12px;padding-top:40px;border-top:1.5px solid var(--line)}
+.path b{font-weight:600}

@@ -1,6 +1,8 @@
 # Fale, mesmo que mal
 
-Entrevista internacional é em inglês falado.
+> **Objetivo:** Explicar seu trabalho em voz alta, em inglês.
+>
+> **No trabalho:** O time tem gente em três países e uma chamada de 15 minutos por dia. Cada pessoa diz o que fez e onde travou.
 
 ## Faz isso
 

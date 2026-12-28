@@ -1,6 +1,8 @@
 # Resolva um problema real
 
-Automatiza uma tarefa chata de alguém.
+> **Objetivo:** Automatizar uma tarefa chata de uma pessoa de verdade.
+>
+> **No trabalho:** Os times conversam com quem usa o sistema, entregam uma versão pequena e melhoram. Você vai ter uma história real disso pra entrevista.
 
 ## Faz isso
 

@@ -1,5 +1,9 @@
 # Computador e o básico de Python
 
+> **Objetivo:** Escrever programas pequenos que leem, calculam e salvam.
+>
+> **No trabalho:** Toda segunda alguém copia dados de 12 planilhas pra uma só. Um script em Python faz em segundos, e a pessoa confere o resultado.
+
 18 aulas, umas 20 horas.
 
 **Pula se** você consegue escrever um programa que lê um arquivo de texto e mostra quantas linhas ele tem.

@@ -1,6 +1,8 @@
 # Coloque algo no ar
 
-Faz uma página pessoal e coloca o link no currículo.
+> **Objetivo:** Publicar uma página pessoal e colocar o link no currículo.
+>
+> **No trabalho:** O marketing precisa de uma página pra promoção de sexta. Alguém de dev monta, publica e confere no celular.
 
 ## Faz isso
 

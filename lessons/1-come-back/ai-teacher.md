@@ -1,6 +1,8 @@
 # Set up your AI teacher
 
-You will use this chat in every mission.
+> **Goal:** Have a teacher that knows your level.
+>
+> **At work:** Developers use AI chats every day to understand code, find errors and learn a new tool. Knowing how to ask saves them hours.
 
 ## Do this
 

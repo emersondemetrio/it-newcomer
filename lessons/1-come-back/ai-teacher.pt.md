@@ -1,6 +1,8 @@
 # Monte seu professor de IA
 
-Você vai usar essa conversa em todas as missões.
+> **Objetivo:** Ter um professor que conhece seu nível.
+>
+> **No trabalho:** Dev usa chat de IA todo dia pra entender código, achar erro e aprender ferramenta nova. Saber perguntar economiza horas.
 
 ## Faz isso
 

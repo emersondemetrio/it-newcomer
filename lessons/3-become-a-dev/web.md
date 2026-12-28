@@ -1,6 +1,8 @@
 # Put something online
 
-Make a personal page and put the link in your CV.
+> **Goal:** Publish a personal page and put the link in your CV.
+>
+> **At work:** Marketing needs a page for a sale on Friday. A developer builds it, publishes it and checks it on a phone.
 
 ## Do this
 

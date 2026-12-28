@@ -1,5 +1,9 @@
 # Inglês de TI sem pânico
 
+> **Objetivo:** Ler uma mensagem de erro simples em inglês.
+>
+> **No trabalho:** O cliente manda um print com um erro em inglês. O suporte lê, entende a causa e responde em português.
+
 O site abre em inglês. O botão **PT** traduz.
 
 Estas palavras aparecem todo dia:

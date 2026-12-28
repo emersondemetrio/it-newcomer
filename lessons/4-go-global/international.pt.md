@@ -1,5 +1,9 @@
 # Procure trabalho fora
 
+> **Objetivo:** Comparar o que você sabe com vagas internacionais e aprender o que falta.
+>
+> **No trabalho:** Empresas contratam gente de outros países como PJ remoto ou ajudam na mudança com visto. Elas procuram quem trabalha bem sem alguém do lado.
+
 Começa depois de alguns anos de trabalho. A maioria das vagas internacionais pede experiência. Dá pra trabalhar remoto do Brasil ou se mudar com visto.
 
 ## Faz isso

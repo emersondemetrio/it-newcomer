@@ -1,6 +1,8 @@
 # O laboratório de suporte
 
-Você recebe um sistema quebrado e 8 chamados de clientes. Esse é o dia a dia de analista de suporte.
+> **Objetivo:** Resolver 8 chamados de clientes em um sistema quebrado.
+>
+> **No trabalho:** É o dia a dia de analista de suporte: ler o chamado, investigar, explicar a causa e registrar, pra próxima pessoa resolver mais rápido.
 
 ## Faz isso
 

@@ -1,6 +1,8 @@
 # APIs: how systems talk
 
-Systems exchange data through APIs. In support, you find out which side failed.
+> **Goal:** Call an API and find out which side failed.
+>
+> **At work:** The store stopped calculating delivery prices. Support calls the delivery company's API, gets a 500 error and opens a ticket with the right company.
 
 ## Do this
 

@@ -11,8 +11,11 @@ A path back into IT, for people who studied it once and stopped.
 | 2. Get in | APIs, Linux, security, a support lab and job applications |
 | 3. Become a dev | Better code, a complete system, the web and a real user |
 | 4. Go global | Spoken English and international jobs |
+| Explore: AI | Prompts, code with AI, model API, RAG, agents, evals |
+| Explore: Data | Spreadsheets, cleaning, SQL, pandas, charts, dashboard |
+| Explore: Automation | n8n, webhooks, failures, AI in a flow, final project |
 
-Each mission has a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
+Each mission has a goal, an example from work, a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
 ## Run it locally
 
@@ -36,6 +39,8 @@ python3 tools/sync_course.py ../python-course
 
 1. Create `name.md` (English) and `name.pt.md` (Portuguese) in the step's folder under `lessons/`.
 2. Add it to `curriculum.json`, with a title in both languages. Use `course` to list the course modules it opens, such as `["05"]`.
+
+Set `"extra": true` in a module to show it under Explore, outside the main path.
 
 The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 

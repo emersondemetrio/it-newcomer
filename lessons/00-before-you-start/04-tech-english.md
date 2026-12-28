@@ -1,5 +1,9 @@
 # Tech English without panic
 
+> **Goal:** Read a simple error message in English.
+>
+> **At work:** A customer sends a screenshot with an error in English. Support reads it, understands the cause and answers in Portuguese.
+
 The site opens in English. The **PT** button translates it.
 
 You will see these words every day:

@@ -1,5 +1,9 @@
 # Construa um sistema completo
 
+> **Objetivo:** Construir um sistema com banco de dados, página web e IA.
+>
+> **No trabalho:** Sistema de empresa tem as mesmas partes: banco, regras, tela e API. Na entrevista, você explica como ligou tudo.
+
 Constrói um sistema pra um ateliê de cerâmica, com banco de dados, página web e IA. Umas 20 horas.
 
 ## Faz isso

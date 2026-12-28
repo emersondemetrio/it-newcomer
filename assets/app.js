@@ -5,7 +5,7 @@ const TEXT = {
     lead: 'Relembra a base, consegue o primeiro emprego, vira dev e trabalha pra fora.',
     start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões.',
     ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita',
-    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas',
+    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', jobs: 'Vagas', explore: 'Explorar', exploreLead: 'Três trilhas extras. Entra quando quiser.', first: 'Antes',
     lesson: (n, all) => `Aula ${n} de ${all}`,
     copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
@@ -16,7 +16,7 @@ const TEXT = {
     lead: 'Get the basics back, get your first job, become a dev and work abroad.',
     start: 'Start', resume: 'Continue', allDone: 'You did every mission.',
     ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done',
-    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons',
+    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', jobs: 'Jobs', explore: 'Explore', exploreLead: 'Three extra tracks. Open them when you want.', first: 'First',
     lesson: (n, all) => `Lesson ${n} of ${all}`,
     copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'
@@ -73,25 +73,31 @@ function lessonList(t, m) {
 }
 
 function showMap(t) {
-  const next = missions.find(m => !done.has(m.id));
+  // The big button follows the main path. The extra tracks come only after it.
+  const next = missions.find(m => !m.mod.extra && !done.has(m.id)) || missions.find(m => !done.has(m.id));
   const list = el('ol', { className: 'path' });
+  const extra = el('ol', { className: 'path' });
   modules.forEach((mod, n) => {
     const mine = missions.filter(m => m.mod === mod);
     const li = el('li', { className: mine.every(m => done.has(m.id)) ? 'full' : '' },
       el('h2', { textContent: mod.title[shown] }),
       el('p', { textContent: mod.goal[shown] }),
+      mod.jobs ? el('p', {}, el('b', { textContent: t.jobs + ': ' }), mod.jobs[shown]) : '',
       el('ul', {}, ...mine.map(m => el('li', {}, el('a', { href: '#' + m.id },
         el('span', { textContent: m.title[shown] }),
         done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
-    li.dataset.n = n;
+    li.dataset.n = mod.extra ? '+' : n;
     li.id = 'step-' + step(mod);
-    list.append(li);
+    (mod.extra ? extra : list).append(li);
   });
   $('main').replaceChildren(
     el('h1', { textContent: t.title }),
     el('p', { className: 'lead', textContent: next ? t.lead : t.allDone }),
     next ? button(`${done.size ? t.resume : t.start}: ${next.title[shown]}`, () => { location.hash = (next.keys.some(k => done.has(lessonId(k))) || (read(PLACE) || '').startsWith(next.id + '/')) && resumeAt(next) || next.id; }, 'go') : '',
-    list);
+    list,
+    el('h1', { className: 'explore', textContent: t.explore }),
+    el('p', { className: 'lead', textContent: t.exploreLead }),
+    extra);
 }
 
 // Each h2 opens a section: the first is the task, and one with a code block gets a copy button.
@@ -115,6 +121,16 @@ function showMarkdown(markdown, t) {
     }
   });
   main.querySelectorAll('a').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+  main.querySelector('h1 + blockquote')?.classList.add('goal');
+  // "First: mission A · mission B" becomes links to those missions.
+  const first = [...main.querySelectorAll(':scope > p')].find(p => p.firstChild?.textContent === t.first + ':');
+  if (first) {
+    const names = first.textContent.slice(t.first.length + 1).split(' · ').map(s => s.trim());
+    first.replaceChildren(el('strong', { textContent: t.first + ': ' }), ...names.flatMap((name, i) => {
+      const m = missions.find(x => x.title[shown] === name);
+      return [i ? ' · ' : '', m ? el('a', { href: '#' + m.id, textContent: name }) : name];
+    }));
+  }
 }
 
 // Cut a lesson into short screens, only at headings, and never inside code or a hidden answer.

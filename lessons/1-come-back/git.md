@@ -1,6 +1,8 @@
 # Git and GitHub
 
-Git saves the history of your code. GitHub publishes it. Companies may look at your GitHub before they call you.
+> **Goal:** Save the history of your code with Git and publish it on GitHub.
+>
+> **At work:** Five people change the same system on the same day. Git joins the changes. If a new version breaks, the team goes back to the previous one.
 
 **Skip it if** you can create a branch and open a pull request.
 

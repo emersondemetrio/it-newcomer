@@ -1,6 +1,8 @@
 # Segurança básica
 
-Protege suas contas e aprende o ataque a banco de dados mais famoso.
+> **Objetivo:** Proteger suas contas e aprender um ataque clássico a banco de dados.
+>
+> **No trabalho:** Um funcionário recebe um e-mail falso pedindo a senha. Com o login em duas etapas, só a senha roubada não abre a conta.
 
 ## Faz isso
 

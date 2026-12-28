@@ -1,6 +1,8 @@
 # Write better code
 
-Learn to split code into files, handle errors and write tests.
+> **Goal:** Split code into files, handle errors and write tests.
+>
+> **At work:** A small change in the discount breaks the checkout. The test fails before the new version goes out, and customers never see it.
 
 ## Do this
 

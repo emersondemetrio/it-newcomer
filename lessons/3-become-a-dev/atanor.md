@@ -1,5 +1,9 @@
 # Build a complete system
 
+> **Goal:** Build one system with a database, a web page and AI.
+>
+> **At work:** Company systems have the same parts: a database, rules, a screen and an API. In an interview, you explain how you connected them.
+
 Build a system for a pottery studio, with a database, a web page and AI. About 20 hours.
 
 ## Do this

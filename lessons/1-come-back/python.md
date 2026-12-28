@@ -1,5 +1,9 @@
 # Computer and Python basics
 
+> **Goal:** Write small programs that read, calculate and save.
+>
+> **At work:** Every Monday someone copies data from 12 spreadsheets into one. A Python script does it in seconds, and the person checks the result.
+
 18 lessons, about 20 hours.
 
 **Skip it if** you can write a program that reads a text file and prints how many lines it has.

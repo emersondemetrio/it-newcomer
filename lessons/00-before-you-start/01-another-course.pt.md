@@ -1,5 +1,9 @@
 # Preciso fazer outro curso?
 
+> **Objetivo:** Decidir onde colocar seu tempo e dinheiro.
+>
+> **No trabalho:** Na entrevista perguntam "o que você já fez?". Quem tem dois projetos pequenos tem resposta.
+
 Outra faculdade, não. Pra conseguir vaga, falta projeto pra mostrar, e projeto você faz praticando.
 
 - **Curso curto:** faz quando for usar na mesma semana.

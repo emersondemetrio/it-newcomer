@@ -1,6 +1,8 @@
 # Speak, even badly
 
-International interviews are in spoken English.
+> **Goal:** Explain your work out loud, in English.
+>
+> **At work:** The team has people in three countries and a 15-minute call every day. Each person says what they did and where they are stuck.
 
 ## Do this
 

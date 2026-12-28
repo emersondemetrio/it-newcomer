@@ -1,5 +1,9 @@
 # Dez minutos de inglês por dia
 
+> **Objetivo:** Ler, ouvir e escrever um pouco todo dia.
+>
+> **No trabalho:** Uma ferramenta para de funcionar e a resposta está numa página em inglês. Quem lê inglês resolve primeiro.
+
 Dez minutos por dia, durante todas as outras missões.
 
 ## Faz isso

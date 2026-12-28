@@ -1,6 +1,8 @@
 # APIs: como os sistemas conversam
 
-Sistemas trocam dados por APIs. No suporte, você descobre qual lado falhou.
+> **Objetivo:** Chamar uma API e descobrir qual lado falhou.
+>
+> **No trabalho:** A loja parou de calcular o frete. O suporte chama a API da transportadora, recebe erro 500 e abre chamado com a empresa certa.
 
 ## Faz isso
 

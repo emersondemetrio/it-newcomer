@@ -1,5 +1,9 @@
 # Start applying
 
+> **Goal:** Send good applications every week.
+>
+> **At work:** One opening can get hundreds of CVs. The recruiter reads each one for a few seconds, so the first lines need your projects.
+
 Apply when you have about half of what the ad asks for.
 
 ## Do this
