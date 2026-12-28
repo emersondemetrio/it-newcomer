@@ -12,6 +12,9 @@ const TEXT = {
     testApply: 'Ainda sem vaga? Manda 5 candidaturas nesta semana também.', testDid: 'Passei na prova',
     niceWeek: n => `Legal, semana ${n}`, niceMonth: n => `Legal, mês ${n}`,
     didIt: 'Fiz', mark: title => `Fiz: ${title}`,
+    support: 'Material de apoio', supportLead: 'Vídeos que ajudam em alguns dias. Assistir é opcional. Eles tocam aqui no site.',
+    play: title => `Assistir: ${title}`, minutes: n => `${n} min`, inLang: v => v.lang === 'pt' ? 'em português' : v.ptSubs ? 'em inglês, com legenda em português' : 'em inglês',
+    videos: 'Vídeos por dia', channels: 'Canais', channelsLead: 'Pra seguir no YouTube, quando quiser mais.',
     startLesson: 'Começar a aula', forward: 'Continuar', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', first: 'Antes',
     copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
@@ -29,6 +32,9 @@ const TEXT = {
     testApply: 'No job yet? Send 5 applications this week too.', testDid: 'I passed the test',
     niceWeek: n => `Nice, week ${n}`, niceMonth: n => `Nice, month ${n}`,
     didIt: 'I did it', mark: title => `Done: ${title}`,
+    support: 'Extra videos', supportLead: 'Videos that help on some days. They are optional, and they play here on the site.',
+    play: title => `Watch: ${title}`, minutes: n => `${n} min`, inLang: v => v.lang === 'pt' ? 'in Portuguese' : 'in English',
+    videos: 'Videos by day', channels: 'Channels', channelsLead: 'To follow on YouTube, when you want more.',
     startLesson: 'Start the lesson', forward: 'Continue', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', first: 'First',
     copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'
@@ -50,6 +56,8 @@ const done = new Set(read(DONE) || []);
 let missions = [];
 let months = [];
 let days = [];
+let videos = [];
+let channels = [];
 const dayOf = {}; // mission or lesson id -> its day
 let course = {};
 let chosen = read(LANG); // null until the reader picks a language
@@ -109,11 +117,50 @@ function milestone(t, d) {
   return box;
 }
 
+const channelOf = v => channels.find(c => c.handle === v.channel);
+const about = (t, v) => `${channelOf(v).name} · ${t.minutes(v.minutes)} · ${t.inLang(v)}`;
+// One video per task: in the page's language if there is one.
+const videoOf = id => videos.find(v => v.item === id && v.lang === shown) || videos.find(v => v.item === id);
+
+// The player loads from YouTube only after a click.
+function videoBox(t, v) {
+  const open = el('button', { type: 'button', className: 'play', ariaLabel: t.play(v.title) },
+    el('img', { src: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`, alt: '', loading: 'lazy' }), el('span', { textContent: '▶' }));
+  open.onclick = () => {
+    const subs = shown === 'pt' && v.ptSubs ? '&cc_load_policy=1&cc_lang_pref=pt' : '';
+    const player = el('iframe', { className: 'play', title: v.title, allow: 'autoplay; encrypted-media; picture-in-picture; fullscreen',
+      allowFullscreen: true, referrerPolicy: 'strict-origin-when-cross-origin',
+      src: `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1${subs}` });
+    open.replaceWith(player);
+    player.focus();
+  };
+  return el('section', { className: 'video' }, el('h2', { textContent: `🎬 ${t.support}` }), open,
+    el('p', {}, el('b', { textContent: v.title }), el('br'), about(t, v)));
+}
+
+function showSupport(t) {
+  const list = days.flatMap(d => d.items.map(x => [d, videoOf(x.id)])).filter(([, v]) => v);
+  const mine = [...channels].sort((a, b) => (b.lang === shown) - (a.lang === shown));
+  $('main').replaceChildren(
+    el('nav', { className: 'crumbs', ariaLabel: t.here }, el('ol', {},
+      el('li', {}, el('a', { href: '#', textContent: t.home })), el('li', {}, el('span', { textContent: t.support, ariaCurrent: 'page' })))),
+    el('h1', { textContent: t.support }), el('p', { className: 'lead', textContent: t.supportLead }),
+    el('h2', { textContent: t.videos }),
+    el('ul', { className: 'support' }, ...list.map(([d, v]) => el('li', {},
+      el('a', { href: '#' + d.items.find(x => x.id === v.item).hash }, el('b', { textContent: t.day(d.n) }), el('span', {}, v.title, el('small', { textContent: about(t, v) })))))),
+    el('h2', { textContent: t.channels }), el('p', { textContent: t.channelsLead }),
+    el('ul', { className: 'channels' }, ...mine.map(c => el('li', {},
+      el('a', { href: `https://www.youtube.com/@${c.handle}`, target: '_blank', rel: 'noopener', textContent: c.name }),
+      el('small', { textContent: `${c.about[shown]} · ${t.inLang(c)}` })))));
+}
+
 // The end of a day: the challenge, the checkbox and the way to the next one.
 function dayEnd(t, d, id) {
   const main = $('main');
   const nav = $('nav');
   const i = d.items.findIndex(x => x.id === id);
+  const video = videoOf(id);
+  if (video) main.append(videoBox(t, video));
   if (i === d.items.length - 1 && d.rocket) {
     main.append(el('section', { className: 'rocket' }, el('h2', { textContent: `🚀 ${t.rocket}` }),
       el('p', {}, inline(d.rocket[shown])), tick(d.rocketId, t.rocketDid)));
@@ -173,6 +220,7 @@ function showMap(t, open) {
       button(t.open(today.n), () => { location.hash = dayHash(today); }, 'go')) : '',
     el('progress', { max: days.length, value: count, ariaLabel: t.count(count, days.length) }),
     el('p', { className: 'count', textContent: `${t.count(count, days.length)} · 🚀 ${t.rockets(rockets)}` }),
+    el('p', { className: 'count' }, '🎬 ', el('a', { href: '#videos', textContent: t.support })),
     ...months.map((m, i) => el('section', { className: 'month', id: `month-${i + 1}` },
       el('h2', { textContent: `${t.month(i + 1)}: ${m.title[shown]}` }), el('p', { textContent: m.goal[shown] }),
       ...m.weeks.map((w, j) => {
@@ -295,6 +343,7 @@ async function render() {
   $('lang').setAttribute('aria-label', t.otherName);
   $('nav').replaceChildren();
   if (day) showTest(t, day);
+  else if (folder === 'videos') showSupport(t);
   else if (!m) showMap(t, folder === 'week' ? [`week-${file}`] : null);
   else if (inLesson) { await showLesson(m, +n, +page || 1, t, lang, mine); if (mine !== turn) return; }
   else {
@@ -310,7 +359,8 @@ async function render() {
 
 $('lang').onclick = () => { chosen = shown === 'pt' ? 'en' : 'pt'; write(LANG, chosen); render(); };
 
-Promise.all(['curriculum.json', 'course/index.json', 'plan.json'].map(f => fetch(f, { cache: 'no-cache' }).then(r => r.json()))).then(([c, index, plan]) => {
+Promise.all(['curriculum.json', 'course/index.json', 'plan.json', 'videos.json'].map(f => fetch(f, { cache: 'no-cache' }).then(r => r.json()))).then(([c, index, plan, extra]) => {
+  ({ videos, channels } = extra);
   course = index;
   missions = c.modules.flatMap(mod => mod.lessons.map(l => ({
     ...l, mod,

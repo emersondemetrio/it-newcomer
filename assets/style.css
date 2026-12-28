@@ -96,3 +96,16 @@ main>.crumbs+progress{margin:0 0 28px}
 .week li i{font-style:normal}
 .week li.test{border-top:1.5px solid var(--line);margin-top:4px;padding-top:4px}
 .week li:has(input:checked) a{color:var(--muted)}
+.play{position:relative;display:block;width:100%;aspect-ratio:16/9;min-height:0;padding:0;border:0;border-radius:14px;overflow:hidden;background:#000}
+.play img{display:block;width:100%;height:100%;object-fit:cover}
+.play span{position:absolute;inset:0;margin:auto;width:68px;height:68px;border-radius:50%;background:var(--accent);color:var(--on);font-size:26px;line-height:68px;padding-left:5px}
+.video p{margin:12px 0 0;font-size:16px;color:var(--muted)}
+.video b{color:var(--ink)}
+.support,.channels{list-style:none;padding:0}
+.support a{display:flex;gap:10px;padding:9px 0;color:var(--ink);text-decoration:none}
+.support a:hover span{text-decoration:underline}
+.support b{flex:none;width:66px}
+.support span{flex:1}
+.support li,.channels li{margin:0}
+.channels li{padding:9px 0}
+.support small,.channels small{display:block;color:var(--muted);font-size:15px}

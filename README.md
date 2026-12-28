@@ -47,6 +47,10 @@ The first `##` heading is shown as the highlighted task. A `##` section with a c
 
 The reader marks each day as done with a checkbox, on the home page or inside the day. Progress is saved in the reader's browser by folder and file name, so renaming a file resets it for that mission.
 
+## Add a video
+
+Add a line to `videos` in `videos.json`: the task (`item`), the YouTube `id`, `lang`, `minutes`, the `channel` handle and the title. One video per task and language. `ptSubs` means it has Portuguese subtitles. A new channel also needs a line in `channels`.
+
 ## Keep it current
 
 The AI tools, Money and 2027 tracks name products and plans. They were checked in December 2026. Review them every few months.
