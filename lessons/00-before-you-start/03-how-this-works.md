@@ -4,16 +4,15 @@
 >
 > **At work:** IT teams split big work into small tasks and finish one at a time. You will do the same here.
 
-There are four steps:
+There are 168 days, in 24 weeks and 6 months.
 
-1. **Come back:** Python, Git and SQL
-2. **Get in:** your first IT job
-3. **Become a dev:** bigger projects, while you work
-4. **Go global:** after a few years of experience
+- **Every day:** one task. Tick the box when you really did it.
+- **🚀 Challenge of the day:** harder, and optional. Do it when you want more.
+- **Every 7 days:** a test. You need it to go on.
 
-Each mission has a task and a message to paste into your AI. If you know it, skip it. Tick the box when you really did it.
+A day is one step, whatever the date. If you stop for two weeks on day 13, you come back on day 13. A heavy day can take two evenings: your place stays saved. When a task needs a week, start it and go on to the next day.
 
-If you get stuck:
+It gets hard. That is part of it. When you get stuck:
 
 1. Read it again.
 2. Ask your AI: "explain this as if I had never seen it".
@@ -21,4 +20,4 @@ If you get stuck:
 
 ## Do this now
 
-Set a daily alarm on your phone, at a time when you have 15 free minutes. Name it "one mission".
+Set a daily alarm on your phone, at a time when you have a free hour. Name it "one day". On a bad day, do 15 minutes.

@@ -4,13 +4,10 @@
 >
 > **No trabalho:** O cliente pagou e o pedido sumiu. O suporte consulta o banco, acha o pagamento e vê onde o pedido parou.
 
-**Pula se** você consegue achar os 3 clientes que mais gastaram, usando duas tabelas.
-
 ## Faz isso
 
-1. Toca em **Começar as aulas**.
-2. Pede pro seu professor de IA explicar **JOIN**, que liga tabelas, e **GROUP BY**, que agrupa linhas pra contar ou somar.
-3. Cola a mensagem abaixo e responde às 10 perguntas.
+1. Pede pro seu professor de IA explicar **JOIN**, que liga tabelas, e **GROUP BY**, que agrupa linhas pra contar ou somar.
+2. Cola a mensagem abaixo e responde às 10 perguntas.
 
 ## Cola isso
 

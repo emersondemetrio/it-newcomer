@@ -1,27 +1,19 @@
-# IT Newcomer
+# Back to IT
 
 **Open the site: https://emerson.run/it-newcomer/**
 
-A path back into IT, for people who studied it once and stopped.
+A path back into IT, for people who studied it once and stopped. 168 days, 24 weeks, 6 months, one path.
 
-| Step | Goal |
+| Month | What |
 | --- | --- |
-| 0. Before you start | Four short reads |
-| 1. Come back | Python, Git and SQL basics |
-| 2. Get in | APIs, Linux, security, a support lab and job applications |
-| 3. Become a dev | Better code, a complete system, the web and a real user |
-| 4. Go global | Spoken English and international jobs |
-| Explore: AI | Prompts, code with AI, model API, RAG, agents, evals |
-| Explore: Data | Spreadsheets, cleaning, SQL, pandas, charts, dashboard |
-| Explore: Automation | n8n, webhooks, failures, AI in a flow, final project |
-| Explore: AI tools | Chats, coding agents, app builders, design, media, local models, MCP |
-| Explore: Money in tech | Tokens, plans, AI cost, payments, Stripe, subscriptions, hosting, pay |
-| Explore: Front-end | CSS, JavaScript, TypeScript, React, accessibility, creative code |
-| Explore: Back-end | FastAPI, login, PostgreSQL, queues, real time, system design |
-| Explore: Infrastructure | Networks, CI/CD, cloud, monitoring, incidents |
-| Explore: QA and testing | Test plans, bug reports, Playwright, load tests |
-| Explore: Life at work | Scrum, asking for help, writing, interviews, freelance, open source |
-| Explore: 2027 | Agent fleets, context, specs, sandboxes, security, voice, home lab, radar |
+| 1 | Terminal, Python basics |
+| 2 | Files, Git, spreadsheets, SQL, charts |
+| 3 | APIs, Linux, support, automation, first applications |
+| 4 | Tests, back-end, front-end, cloud |
+| 5 | AI models, agents, one complete system |
+| 6 | 2027 topics, a real user, work abroad |
+
+Every day has a task and an optional challenge 🚀. Every 7 days there is a test. The next day comes when the reader ticks the current one, so nobody is ever late.
 
 Each mission has a goal, an example from work, a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
@@ -47,12 +39,13 @@ python3 tools/sync_course.py ../python-course
 
 1. Create `name.md` (English) and `name.pt.md` (Portuguese) in the step's folder under `lessons/`.
 2. Add it to `curriculum.json`, with a title in both languages. Use `course` to list the course modules it opens, such as `["05"]`.
+3. Put it on a day in `plan.json`, in the `do` list, with a challenge (`rocket`) in both languages.
 
-Set `"extra": true` in a module to show it under Explore, outside the main path.
+`plan.json` holds the months, weeks, days, tests and end-of-week messages. The site numbers the days by their order. Some texts mention day numbers (6, 20 and 164): check them if you move days.
 
 The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 
-The reader marks each mission as done with a checkbox, on the map or inside the mission. Progress is saved in the reader's browser by folder and file name, so renaming a file resets it for that mission.
+The reader marks each day as done with a checkbox, on the home page or inside the day. Progress is saved in the reader's browser by folder and file name, so renaming a file resets it for that mission.
 
 ## Keep it current
 

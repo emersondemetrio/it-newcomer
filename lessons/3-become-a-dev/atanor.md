@@ -4,13 +4,13 @@
 >
 > **At work:** Company systems have the same parts: a database, rules, a screen and an API. In an interview, you explain how you connected them.
 
-Build a system for a pottery studio, with a database, a web page and AI. About 20 hours.
+Build a system for a pottery studio, with a database, a web page and AI.
 
 ## Do this
 
-1. Tap **Start the lessons**. The first ones teach how to call an AI from a program.
-2. Build the project, step by step.
-3. Add one feature of your own.
+1. Run your pottery system from start to finish.
+2. Choose one feature of your own with the message below.
+3. Build it and update the README.
 
 ## Paste this
 

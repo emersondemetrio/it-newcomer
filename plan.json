@@ -1,0 +1,1783 @@
+{
+ "months": [
+  {
+   "title": {
+    "en": "Turn it on",
+    "pt": "Liga o motor"
+   },
+   "goal": {
+    "en": "From the terminal to your first functions.",
+    "pt": "Do terminal até as suas primeiras funções."
+   },
+   "done": {
+    "en": "You write programs. Badly, like everyone in the first month. Now they will have to remember things, and other people will read them.",
+    "pt": "Você escreve programas. Mal, como todo mundo no primeiro mês. Agora eles vão ter que lembrar das coisas, e outras pessoas vão ler."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "You opened the terminal and ran a program. Next week you make more mistakes, because it gets harder.",
+      "pt": "Você abriu o terminal e rodou um programa. Na próxima semana você erra mais, porque fica mais difícil."
+     },
+     "test": {
+      "title": {
+       "en": "Rebuild it with no help",
+       "pt": "Refaz sem ajuda"
+      },
+      "en": "Open an empty file. Write the program from Day 6 again, without looking at the lesson and without AI. Run it from the terminal.",
+      "pt": "Abre um arquivo vazio. Escreve de novo o programa do Dia 6, sem olhar a aula e sem IA. Roda pelo terminal."
+     },
+     "days": [
+      {
+       "do": [
+        "00-before-you-start/03-how-this-works",
+        "00-before-you-start/01-another-course"
+       ],
+       "rocket": {
+        "en": "Tell one person that you started. Say the time of day you chose.",
+        "pt": "Conta pra uma pessoa que você começou. Fala o horário que escolheu."
+       }
+      },
+      {
+       "do": [
+        "1-come-back/ai-teacher"
+       ],
+       "rocket": {
+        "en": "Ask your AI teacher for 5 questions about what you studied years ago. Answer without searching, even if you miss all 5.",
+        "pt": "Pede pro seu professor de IA 5 perguntas sobre o que você estudou anos atrás. Responde sem pesquisar, mesmo errando as 5."
+       }
+      },
+      {
+       "do": [
+        "course/00-01"
+       ],
+       "rocket": {
+        "en": "Find where your browser saves downloads. Organize that folder into 4 folders, using only the keyboard.",
+        "pt": "Acha onde seu navegador salva os downloads. Organiza essa pasta em 4, usando só o teclado."
+       }
+      },
+      {
+       "do": [
+        "course/00-02"
+       ],
+       "rocket": {
+        "en": "Create a folder, enter it, create 3 files and delete one. All in the terminal, without touching the mouse.",
+        "pt": "Cria uma pasta, entra nela, cria 3 arquivos e apaga um. Tudo no terminal, sem encostar no mouse."
+       }
+      },
+      {
+       "do": [
+        "course/00-03"
+       ],
+       "rocket": {
+        "en": "Close everything. Open the editor and run Python from the terminal in under 1 minute.",
+        "pt": "Fecha tudo. Abre o editor e roda o Python pelo terminal em menos de 1 minuto."
+       }
+      },
+      {
+       "do": [
+        "course/00-04"
+       ],
+       "rocket": {
+        "en": "Change the program so it asks for a name and a city and answers with both in one sentence.",
+        "pt": "Muda o programa pra ele perguntar nome e cidade e responder com os dois numa frase só."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You know what a variable is and you asked an AI for help the right way. Next week the program starts making decisions.",
+      "pt": "Você sabe o que é uma variável e pediu ajuda pra IA do jeito certo. Na próxima semana o programa começa a tomar decisões."
+     },
+     "test": {
+      "title": {
+       "en": "Fix what is broken",
+       "pt": "Conserta o que quebrou"
+      },
+      "en": "Ask your AI: \"Give me 5 Python programs of up to 6 lines, each with one mistake. Use only variables, text and print. Do not tell me the mistake.\" Fix all 5.",
+      "pt": "Pede pra sua IA: \"Me dê 5 programas em Python de até 6 linhas, cada um com um erro. Use só variáveis, textos e print. Não me conte o erro.\" Conserta os 5."
+     },
+     "days": [
+      {
+       "do": [
+        "00-before-you-start/02-your-degree",
+        "00-before-you-start/04-tech-english"
+       ],
+       "rocket": {
+        "en": "Read the first page of the Python tutorial, at docs.python.org, in English. Write down 5 words you did not know.",
+        "pt": "Lê a primeira página do tutorial do Python, em docs.python.org, em inglês. Anota 5 palavras que você não sabia."
+       }
+      },
+      {
+       "do": [
+        "course/00-05"
+       ],
+       "rocket": {
+        "en": "Go back to your Day 6 program. Improve the names and the comments until someone else understands it.",
+        "pt": "Volta no seu programa do Dia 6. Melhora os nomes e os comentários até outra pessoa entender."
+       }
+      },
+      {
+       "do": [
+        "course/00-06"
+       ],
+       "rocket": {
+        "en": "Write the 3 things you will do before asking for help. Stick the paper next to the screen.",
+        "pt": "Escreve as 3 coisas que você vai fazer antes de pedir ajuda. Cola o papel do lado da tela."
+       }
+      },
+      {
+       "do": [
+        "course/01-01"
+       ],
+       "rocket": {
+        "en": "Write a program that turns your age into days. Then into hours.",
+        "pt": "Faz um programa que transforma a sua idade em dias. Depois em horas."
+       }
+      },
+      {
+       "do": [
+        "course/01-02"
+       ],
+       "rocket": {
+        "en": "Write a program that shows a word backwards. Without AI.",
+        "pt": "Faz um programa que mostra uma palavra de trás pra frente. Sem IA."
+       }
+      },
+      {
+       "do": [
+        "ai/prompts"
+       ],
+       "rocket": {
+        "en": "Get a useful answer with a request of up to 15 words.",
+        "pt": "Consegue uma resposta útil com um pedido de no máximo 15 palavras."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "Your programs decide things now. Next week they repeat work, and that is where most people get stuck. Go slowly.",
+      "pt": "Seus programas agora decidem coisas. Na próxima semana eles repetem trabalho, e é aí que a maioria trava. Vai devagar."
+     },
+     "test": {
+      "title": {
+       "en": "The grade calculator",
+       "pt": "A calculadora de notas"
+      },
+      "en": "Without AI: a program that reads 3 grades, calculates the average and says \"passed\", \"exam\" or \"failed\". Test one case of each.",
+      "pt": "Sem IA: um programa que lê 3 notas, calcula a média e diz \"passou\", \"exame\" ou \"reprovou\". Testa um caso de cada."
+     },
+     "days": [
+      {
+       "do": [
+        "course/01-03"
+       ],
+       "rocket": {
+        "en": "Write a program that asks for 3 prices and shows the highest, the lowest and the total.",
+        "pt": "Faz um programa que pede 3 preços e mostra o maior, o menor e o total."
+       }
+      },
+      {
+       "do": [
+        "course/01-04"
+       ],
+       "rocket": {
+        "en": "Do the hardest exercise again tomorrow morning, from zero.",
+        "pt": "Refaz o exercício mais difícil amanhã de manhã, do zero."
+       }
+      },
+      {
+       "do": [
+        "course/02-01"
+       ],
+       "rocket": {
+        "en": "Write a program that calculates a ticket price: child, student, adult and senior. Test an age of -5.",
+        "pt": "Faz um programa que calcula o preço do ingresso: criança, estudante, adulto e idoso. Testa a idade -5."
+       }
+      },
+      {
+       "do": [
+        "course/02-02"
+       ],
+       "rocket": {
+        "en": "Make a list of 10 movies. Show the first 3, the last one and how many there are.",
+        "pt": "Faz uma lista com 10 filmes. Mostra os 3 primeiros, o último e quantos são."
+       }
+      },
+      {
+       "do": [
+        "ai/check"
+       ],
+       "rocket": {
+        "en": "Make an AI give you a wrong answer about your own city. Save the proof.",
+        "pt": "Faz uma IA errar uma resposta sobre a sua cidade. Guarda a prova."
+       }
+      },
+      {
+       "do": [
+        "1-come-back/english"
+       ],
+       "rocket": {
+        "en": "Record 1 minute in English about your week. Keep the file. You will listen to it on Day 164.",
+        "pt": "Grava 1 minuto em inglês sobre a sua semana. Guarda o arquivo. Você vai ouvir de novo no Dia 164."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You know variables, decisions, lists, loops and functions. Every program in the world uses these pieces.",
+      "pt": "Você conhece variáveis, decisões, listas, repetições e funções. Todo programa do mundo usa essas peças."
+     },
+     "test": {
+      "title": {
+       "en": "The guessing game",
+       "pt": "O jogo de adivinhar"
+      },
+      "en": "Without AI: the program picks a number from 1 to 100, and the player guesses. Start with `import random` and `random.randint(1, 100)`. It answers \"higher\" or \"lower\" and counts the tries. Use at least 2 functions. Then give it to someone to play.",
+      "pt": "Sem IA: o programa escolhe um número de 1 a 100, e a pessoa tenta adivinhar. Começa com `import random` e `random.randint(1, 100)`. Ele responde \"maior\" ou \"menor\" e conta as tentativas. Usa pelo menos 2 funções. Depois coloca alguém pra jogar."
+     },
+     "days": [
+      {
+       "do": [
+        "course/02-03"
+       ],
+       "rocket": {
+        "en": "Show the numbers from 1 to 100. In multiples of 3 write \"Fizz\", of 5 \"Buzz\", of both \"FizzBuzz\". Companies ask this in interviews.",
+        "pt": "Mostra os números de 1 a 100. Nos múltiplos de 3 escreve \"Fizz\", nos de 5 \"Buzz\", nos dois \"FizzBuzz\". Empresa pede isso em entrevista."
+       }
+      },
+      {
+       "do": [
+        "course/03-01"
+       ],
+       "rocket": {
+        "en": "Write a function that says if a word is the same backwards.",
+        "pt": "Escreve uma função que diz se uma palavra é igual de trás pra frente."
+       }
+      },
+      {
+       "do": [
+        "course/03-02"
+       ],
+       "rocket": {
+        "en": "Create a program with a scope error on purpose. Explain it to someone in 2 sentences.",
+        "pt": "Cria um programa com um erro de escopo de propósito. Explica pra alguém em 2 frases."
+       }
+      },
+      {
+       "do": [
+        "course/03-03"
+       ],
+       "rocket": {
+        "en": "Cause 5 different errors in Python. Write what each one means in your own words.",
+        "pt": "Provoca 5 erros diferentes no Python. Escreve com as suas palavras o que cada um quer dizer."
+       }
+      },
+      {
+       "do": [
+        "work/ask-for-help"
+       ],
+       "rocket": {
+        "en": "Answer someone else's beginner question in a forum or a Discord.",
+        "pt": "Responde a dúvida de outro iniciante num fórum ou num Discord."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/chats"
+       ],
+       "rocket": {
+        "en": "Ask both chats to criticize the same text of yours. Use the 2 best criticisms.",
+        "pt": "Pede pros dois chats criticarem o mesmo texto seu. Usa as 2 melhores críticas."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Data that stays",
+    "pt": "Dado que fica"
+   },
+   "goal": {
+    "en": "Files, Git, spreadsheets and databases.",
+    "pt": "Arquivos, Git, planilhas e bancos de dados."
+   },
+   "done": {
+    "en": "You answer questions with data, and your work is public on GitHub. Next month you learn how systems talk, and you start applying for jobs.",
+    "pt": "Você responde perguntas com dados, e seu trabalho está público no GitHub. No próximo mês você aprende como os sistemas conversam e começa a se candidatar."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "Your first project is public on the internet. Anyone who wants to hire you can read it.",
+      "pt": "Seu primeiro projeto está público na internet. Quem quiser te contratar pode ler."
+     },
+     "test": {
+      "title": {
+       "en": "Lose everything and get it back",
+       "pt": "Perde tudo e recupera"
+      },
+      "en": "Delete the notebook project from your computer. Get it back from GitHub, run it, change one line and send the change.",
+      "pt": "Apaga o projeto do caderno do seu computador. Recupera pelo GitHub, roda, muda uma linha e envia a mudança."
+     },
+     "days": [
+      {
+       "do": [
+        "course/04-01"
+       ],
+       "rocket": {
+        "en": "Write a program that counts how many times a word appears in a text file.",
+        "pt": "Faz um programa que conta quantas vezes uma palavra aparece num arquivo de texto."
+       }
+      },
+      {
+       "do": [
+        "course/04-02",
+        "1-come-back/python"
+       ],
+       "rocket": {
+        "en": "Add to the notebook: delete a note by number. Without AI.",
+        "pt": "Adiciona no caderno: apagar uma nota pelo número. Sem IA."
+       }
+      },
+      {
+       "do": [
+        "course/05-01"
+       ],
+       "rocket": {
+        "en": "Make 5 small commits today, each with a message that explains why.",
+        "pt": "Faz 5 commits pequenos hoje, cada um com uma mensagem que explica o motivo."
+       }
+      },
+      {
+       "do": [
+        "course/05-02"
+       ],
+       "rocket": {
+        "en": "Undo a commit you already sent, without deleting the history.",
+        "pt": "Desfaz um commit que você já enviou, sem apagar o histórico."
+       }
+      },
+      {
+       "do": [
+        "course/05-03"
+       ],
+       "rocket": {
+        "en": "Write the presentation page of your GitHub profile, with up to 8 lines.",
+        "pt": "Escreve a página de apresentação do seu perfil no GitHub, com no máximo 8 linhas."
+       }
+      },
+      {
+       "do": [
+        "1-come-back/git"
+       ],
+       "rocket": {
+        "en": "Change the same line in 2 branches. Join them and resolve the conflict.",
+        "pt": "Muda a mesma linha em 2 branches. Junta as duas e resolve o conflito."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You can clean a table and read JSON. A lot of IT work starts there.",
+      "pt": "Você sabe limpar uma tabela e ler JSON. Muito trabalho de TI começa aí."
+     },
+     "test": {
+      "title": {
+       "en": "The messy table",
+       "pt": "A tabela bagunçada"
+      },
+      "en": "Ask your AI for a sales file with 50 rows and 5 kinds of mistakes, without saying which. Find the 5, fix a copy and answer: which product sold most?",
+      "pt": "Pede pra sua IA um arquivo de vendas com 50 linhas e 5 tipos de erro, sem dizer quais. Acha os 5, conserta uma cópia e responde: qual produto vendeu mais?"
+     },
+     "days": [
+      {
+       "do": [
+        "ai-tools/study"
+       ],
+       "rocket": {
+        "en": "Close everything and explain the subject out loud for 3 minutes. Write down where you stopped.",
+        "pt": "Fecha tudo e explica o assunto em voz alta por 3 minutos. Anota onde você travou."
+       }
+      },
+      {
+       "do": [
+        "data/spreadsheets"
+       ],
+       "rocket": {
+        "en": "Answer one of the 8 questions in 2 different ways. The results must match.",
+        "pt": "Responde uma das 8 perguntas de 2 jeitos diferentes. O resultado tem que bater."
+       }
+      },
+      {
+       "do": [
+        "data/clean-data"
+       ],
+       "rocket": {
+        "en": "Give your cleaned file to someone and ask them to find a mistake.",
+        "pt": "Entrega seu arquivo limpo pra alguém e pede pra achar um erro."
+       }
+      },
+      {
+       "do": [
+        "course/06-01"
+       ],
+       "rocket": {
+        "en": "Write a program that counts how many times each word appears in a text and shows the top 5.",
+        "pt": "Faz um programa que conta quantas vezes cada palavra aparece num texto e mostra as 5 mais usadas."
+       }
+      },
+      {
+       "do": [
+        "course/06-02"
+       ],
+       "rocket": {
+        "en": "Take two lists of names. Show who is in both and who is in only one, using sets.",
+        "pt": "Pega duas listas de nomes. Mostra quem está nas duas e quem está em só uma, usando conjuntos."
+       }
+      },
+      {
+       "do": [
+        "course/06-03"
+       ],
+       "rocket": {
+        "en": "Make your notebook save the notes in JSON, with the date of each one.",
+        "pt": "Faz seu caderno salvar as notas em JSON, com a data de cada uma."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You talk to a database. Support and data jobs ask for this.",
+      "pt": "Você conversa com um banco de dados. Vaga de suporte e de dados pede isso."
+     },
+     "test": {
+      "title": {
+       "en": "Ten questions, no notes",
+       "pt": "Dez perguntas, sem cola"
+      },
+      "en": "Use the shop database. Ask your AI for 10 new questions, 5 with JOIN. Answer without looking at your old queries. You pass with 7.",
+      "pt": "Usa o banco da lojinha. Pede pra IA 10 perguntas novas, 5 com JOIN. Responde sem olhar suas consultas antigas. Passa com 7."
+     },
+     "days": [
+      {
+       "do": [
+        "course/06-04"
+       ],
+       "rocket": {
+        "en": "Rewrite one of your old loops in one line. Then decide which one is easier to read.",
+        "pt": "Reescreve uma repetição antiga sua numa linha só. Depois decide qual das duas é mais fácil de ler."
+       }
+      },
+      {
+       "do": [
+        "course/09-01"
+       ],
+       "rocket": {
+        "en": "Write a query that finds what does not exist: customers who never bought.",
+        "pt": "Escreve uma consulta que acha o que não existe: clientes que nunca compraram."
+       }
+      },
+      {
+       "do": [
+        "course/09-02"
+       ],
+       "rocket": {
+        "en": "Make your notebook save the notes in SQLite.",
+        "pt": "Faz seu caderno salvar as notas no SQLite."
+       }
+      },
+      {
+       "do": [
+        "1-come-back/sql"
+       ],
+       "rocket": {
+        "en": "Do the hardest of the 10 questions again on paper. Then test it.",
+        "pt": "Refaz no papel a mais difícil das 10 perguntas. Depois testa."
+       }
+      },
+      {
+       "do": [
+        "data/charts"
+       ],
+       "rocket": {
+        "en": "Find a chart that lies in the news or in an ad. Redraw it honestly.",
+        "pt": "Acha um gráfico que engana numa notícia ou propaganda. Redesenha do jeito honesto."
+       }
+      },
+      {
+       "do": [
+        "data/advanced-sql"
+       ],
+       "rocket": {
+        "en": "Find the best-selling product of each month, in one query.",
+        "pt": "Acha o produto mais vendido de cada mês, numa consulta só."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You take raw data and give back an answer that people understand.",
+      "pt": "Você pega dado cru e devolve uma resposta que as pessoas entendem."
+     },
+     "test": {
+      "title": {
+       "en": "The 5-minute presentation",
+       "pt": "A apresentação de 5 minutos"
+      },
+      "en": "Present your data page to someone, live, in 5 minutes. They ask 3 questions. Write down the one you could not answer, and find the answer.",
+      "pt": "Apresenta sua página de dados pra alguém, ao vivo, em 5 minutos. A pessoa faz 3 perguntas. Anota a que você não soube responder e acha a resposta."
+     },
+     "days": [
+      {
+       "do": [
+        "data/pandas"
+       ],
+       "rocket": {
+        "en": "Do the same analysis in SQL and in pandas. The numbers must match.",
+        "pt": "Faz a mesma análise em SQL e em pandas. Os números têm que bater."
+       }
+      },
+      {
+       "do": [
+        "data/dashboard"
+       ],
+       "rocket": {
+        "en": "Cut half of what is on your dashboard. Keep what changes a decision.",
+        "pt": "Corta metade do que está no seu painel. Deixa o que muda uma decisão."
+       }
+      },
+      {
+       "do": [
+        "data/story"
+       ],
+       "rocket": {
+        "en": "Publish your page and ask 2 people for criticism.",
+        "pt": "Publica sua página e pede crítica pra 2 pessoas."
+       }
+      },
+      {
+       "do": [
+        "work/writing"
+       ],
+       "rocket": {
+        "en": "Rewrite your last long message with half the words.",
+        "pt": "Reescreve sua última mensagem longa com metade das palavras."
+       }
+      },
+      {
+       "do": [
+        "work/agile"
+       ],
+       "rocket": {
+        "en": "Explain to someone the difference between Scrum and Kanban in 1 minute, without English words.",
+        "pt": "Explica pra alguém a diferença entre Scrum e Kanban em 1 minuto, sem jargão."
+       }
+      },
+      {
+       "do": [
+        "next/new-jobs"
+       ],
+       "rocket": {
+        "en": "Send a message to someone who has the job you chose. Ask one question about their day.",
+        "pt": "Manda mensagem pra alguém que tem o cargo que você escolheu. Faz uma pergunta sobre o dia a dia."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Look for work",
+    "pt": "Procurar vaga"
+   },
+   "goal": {
+    "en": "APIs, Linux, support, automation and your first applications.",
+    "pt": "APIs, Linux, suporte, automação e as primeiras candidaturas."
+   },
+   "done": {
+    "en": "You have projects, a CV and applications out there. A \"no\" will come, and so will silence. Send the next one the same day and keep studying.",
+    "pt": "Você tem projetos, currículo e candidatura enviada. Vai chegar \"não\", e vai ter silêncio. Manda a próxima no mesmo dia e segue estudando."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "You can tell which side of a system failed. That is a support analyst's daily work.",
+      "pt": "Você sabe dizer que lado do sistema falhou. É o dia a dia de quem trabalha com suporte."
+     },
+     "test": {
+      "title": {
+       "en": "Whose fault is it?",
+       "pt": "De quem é a culpa?"
+      },
+      "en": "Ask your AI for 8 cases mixing API, Linux logs and network. For each one, say the cause and the command that proves it. You pass with 6.",
+      "pt": "Pede pra sua IA 8 casos misturando API, logs do Linux e rede. Em cada um, diz a causa e o comando que prova. Passa com 6."
+     },
+     "days": [
+      {
+       "do": [
+        "course/10-01"
+       ],
+       "rocket": {
+        "en": "Open F12 on a site, go to the Network tab and find one API call. Say what it asked for.",
+        "pt": "Abre o F12 num site, vai na aba de rede e acha uma chamada de API. Diz o que ela pediu."
+       }
+      },
+      {
+       "do": [
+        "course/10-02"
+       ],
+       "rocket": {
+        "en": "Write a program that asks for a ZIP code and shows the city. Handle a code that does not exist.",
+        "pt": "Faz um programa que pede um CEP e mostra a cidade. Trata um CEP que não existe."
+       }
+      },
+      {
+       "do": [
+        "course/10-03"
+       ],
+       "rocket": {
+        "en": "Turn your notebook into an API: list and create notes.",
+        "pt": "Transforma seu caderno numa API: listar e criar notas."
+       }
+      },
+      {
+       "do": [
+        "2-get-in/apis"
+       ],
+       "rocket": {
+        "en": "Do the same call in 3 ways: Postman, `curl` and Python.",
+        "pt": "Faz a mesma chamada de 3 jeitos: Postman, `curl` e Python."
+       }
+      },
+      {
+       "do": [
+        "2-get-in/linux-logs"
+       ],
+       "rocket": {
+        "en": "Count how many errors happened per hour in the log, with one line in the terminal.",
+        "pt": "Conta quantos erros aconteceram por hora no log, com uma linha só no terminal."
+       }
+      },
+      {
+       "do": [
+        "infra/networks"
+       ],
+       "rocket": {
+        "en": "Turn off your Wi-Fi and run the 3 commands again. Explain each error.",
+        "pt": "Desliga o Wi-Fi e roda os 3 comandos de novo. Explica cada erro."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You solved tickets and you are applying. From here on, you study and look for work at the same time.",
+      "pt": "Você resolveu chamados e está se candidatando. Daqui pra frente, estudo e procura de vaga andam juntos."
+     },
+     "test": {
+      "title": {
+       "en": "The angry customer",
+       "pt": "O cliente bravo"
+      },
+      "en": "Ask your AI to play an angry customer whose system stopped. By voice, 10 minutes. You calm them down, ask questions and give a deadline you can keep. Ask it for a score and 2 things to improve.",
+      "pt": "Pede pra sua IA fazer o papel de um cliente bravo com o sistema parado. Por voz, 10 minutos. Você acalma, faz perguntas e dá um prazo que consegue cumprir. Pede uma nota e 2 coisas pra melhorar."
+     },
+     "days": [
+      {
+       "do": [
+        "2-get-in/security"
+       ],
+       "rocket": {
+        "en": "Check your emails on haveibeenpwned.com. Change every password that leaked.",
+        "pt": "Confere seus e-mails em haveibeenpwned.com. Troca toda senha que vazou."
+       }
+      },
+      {
+       "do": [
+        "2-get-in/support-lab"
+       ],
+       "rocket": {
+        "en": "Ask for a 9th ticket, harder than all the others. Solve it in 40 minutes.",
+        "pt": "Pede um 9º chamado, mais difícil que os outros. Resolve em 40 minutos."
+       }
+      },
+      {
+       "do": [
+        "qa/test-plan"
+       ],
+       "rocket": {
+        "en": "Find a real bug with your 15 tests. If you found none, write 5 more.",
+        "pt": "Acha um defeito real com os seus 15 testes. Se não achou, escreve mais 5."
+       }
+      },
+      {
+       "do": [
+        "qa/bug-report"
+       ],
+       "rocket": {
+        "en": "Reduce one bug to the fewest steps that still cause it.",
+        "pt": "Reduz um defeito pro menor número de passos que ainda causa ele."
+       }
+      },
+      {
+       "do": [
+        "money/get-paid"
+       ],
+       "rocket": {
+        "en": "Say your salary out loud, without apologizing, 5 times.",
+        "pt": "Fala sua pretensão salarial em voz alta, sem pedir desculpa, 5 vezes."
+       }
+      },
+      {
+       "do": [
+        "2-get-in/apply"
+       ],
+       "rocket": {
+        "en": "Send the first application today, with the CV you have.",
+        "pt": "Manda a primeira candidatura hoje, com o currículo que você tem."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You removed work from someone's week. Companies pay for that.",
+      "pt": "Você tirou trabalho da semana de alguém. Empresa paga por isso."
+     },
+     "test": {
+      "title": {
+       "en": "The robot that does not lose orders",
+       "pt": "O robô que não perde pedido"
+      },
+      "en": "Send 10 orders to your flow. Turn n8n off in the middle. Turn it on again and make the 10 reach the spreadsheet, with no repeats.",
+      "pt": "Manda 10 pedidos pro seu fluxo. Desliga o n8n no meio. Liga de novo e faz os 10 chegarem na planilha, sem repetir."
+     },
+     "days": [
+      {
+       "do": [
+        "automation/find"
+       ],
+       "rocket": {
+        "en": "Time the task with a clock. Compare it with what the person had told you.",
+        "pt": "Cronometra a tarefa. Compara com o tempo que a pessoa tinha te falado."
+       }
+      },
+      {
+       "do": [
+        "automation/first-flow"
+       ],
+       "rocket": {
+        "en": "Add a condition: orders above R$ 500 go to a different email.",
+        "pt": "Adiciona uma condição: pedido acima de R$ 500 vai pra outro e-mail."
+       }
+      },
+      {
+       "do": [
+        "automation/webhooks"
+       ],
+       "rocket": {
+        "en": "Make your Python script send an order whenever a file appears in a folder.",
+        "pt": "Faz seu script em Python enviar um pedido sempre que um arquivo aparecer numa pasta."
+       }
+      },
+      {
+       "do": [
+        "automation/when-it-fails"
+       ],
+       "rocket": {
+        "en": "Give the half-page guide to someone and ask them to restart the flow without your help.",
+        "pt": "Entrega o guia de meia página pra alguém e pede pra religar o fluxo sem a sua ajuda."
+       }
+      },
+      {
+       "do": [
+        "work/interview"
+       ],
+       "rocket": {
+        "en": "Do a simulation with a person instead of an AI.",
+        "pt": "Faz uma simulação com uma pessoa em vez da IA."
+       }
+      },
+      {
+       "do": [
+        "money/payments"
+       ],
+       "rocket": {
+        "en": "Explain why a refund takes days, in 1 minute, to someone who is angry about it.",
+        "pt": "Explica em 1 minuto por que um estorno demora dias, pra alguém que está bravo com isso."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "Your page is online, and your projects are on it. Put the link in every application.",
+      "pt": "Sua página está no ar, com os seus projetos. Coloca o link em toda candidatura."
+     },
+     "test": {
+      "title": {
+       "en": "Tell your story in 3 minutes",
+       "pt": "Sua história em 3 minutos"
+      },
+      "en": "Record a 3-minute video: who you are, one project, one thing that went wrong and how you solved it. Watch it. Record it again.",
+      "pt": "Grava um vídeo de 3 minutos: quem é você, um projeto, uma coisa que deu errado e como resolveu. Assiste. Grava de novo."
+     },
+     "days": [
+      {
+       "do": [
+        "money/tokens"
+       ],
+       "rocket": {
+        "en": "Cut a request of yours to half the tokens and get the same answer.",
+        "pt": "Corta um pedido seu pra metade dos tokens e consegue a mesma resposta."
+       }
+      },
+      {
+       "do": [
+        "money/plans"
+       ],
+       "rocket": {
+        "en": "Spend one week only on free plans. Write down when you hit a limit.",
+        "pt": "Passa uma semana só com planos grátis. Anota quando bater num limite."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/coding"
+       ],
+       "rocket": {
+        "en": "Turn Copilot off and write 20 lines alone.",
+        "pt": "Desliga o Copilot e escreve 20 linhas por conta própria."
+       }
+      },
+      {
+       "do": [
+        "ai/code-with-ai"
+       ],
+       "rocket": {
+        "en": "Explain every line of the app. Delete the lines you cannot explain and rewrite them.",
+        "pt": "Explica cada linha do app. Apaga as que não souber explicar e reescreve."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/app-builders"
+       ],
+       "rocket": {
+        "en": "Rebuild the main button of that app by hand, in an HTML file.",
+        "pt": "Refaz o botão principal desse app na mão, num arquivo HTML."
+       }
+      },
+      {
+       "do": [
+        "3-become-a-dev/web"
+       ],
+       "rocket": {
+        "en": "Write the page again from an empty file, looking only at the finished result.",
+        "pt": "Escreve a página de novo num arquivo vazio, olhando só o resultado pronto."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Real code",
+    "pt": "Código de verdade"
+   },
+   "goal": {
+    "en": "Tests, front-end, back-end and cloud.",
+    "pt": "Testes, front-end, back-end e nuvem."
+   },
+   "done": {
+    "en": "You built an API, a screen and the path to production. You can now tell which part you like most.",
+    "pt": "Você construiu uma API, uma tela e o caminho até a produção. Já dá pra saber de que parte você gosta mais."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "Your code has tests and parts with clear names. Other people can work on it.",
+      "pt": "Seu código tem testes e partes com nome claro. Outras pessoas conseguem mexer nele."
+     },
+     "test": {
+      "title": {
+       "en": "Someone else's code",
+       "pt": "O código dos outros"
+      },
+      "en": "Ask your AI for a 60-line messy program that works. Write tests first. Then clean it up without breaking any test.",
+      "pt": "Pede pra sua IA um programa bagunçado de 60 linhas que funciona. Escreve os testes primeiro. Depois arruma sem quebrar nenhum teste."
+     },
+     "days": [
+      {
+       "do": [
+        "course/07-01"
+       ],
+       "rocket": {
+        "en": "Split your guessing game into 3 files.",
+        "pt": "Separa seu jogo de adivinhar em 3 arquivos."
+       }
+      },
+      {
+       "do": [
+        "course/07-02"
+       ],
+       "rocket": {
+        "en": "Try to break your notebook with 10 strange inputs. None may close the program.",
+        "pt": "Tenta quebrar seu caderno com 10 entradas estranhas. Nenhuma pode fechar o programa."
+       }
+      },
+      {
+       "do": [
+        "course/07-03"
+       ],
+       "rocket": {
+        "en": "Run ruff on your oldest project. Fix everything it finds, reading why.",
+        "pt": "Roda o ruff no seu projeto mais antigo. Conserta tudo que ele achar, lendo o motivo."
+       }
+      },
+      {
+       "do": [
+        "course/07-04"
+       ],
+       "rocket": {
+        "en": "Write the test before the function, and watch it fail first.",
+        "pt": "Escreve o teste antes da função e vê ele falhar primeiro."
+       }
+      },
+      {
+       "do": [
+        "course/08-01"
+       ],
+       "rocket": {
+        "en": "Model a bank account: deposit, withdraw and a refusal when there is no balance.",
+        "pt": "Modela uma conta bancária: depositar, sacar e recusar quando não tem saldo."
+       }
+      },
+      {
+       "do": [
+        "course/08-02"
+       ],
+       "rocket": {
+        "en": "Take one of your classes that uses inheritance and rewrite it without inheritance. Say which one you prefer.",
+        "pt": "Pega uma classe sua que usa herança e reescreve sem herança. Diz qual você prefere."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You have an API with login, a database and automatic tests. That is a junior back-end project.",
+      "pt": "Você tem uma API com login, banco e testes automáticos. É um projeto de back-end júnior."
+     },
+     "test": {
+      "title": {
+       "en": "A new feature, start to finish",
+       "pt": "Uma função nova, do começo ao fim"
+      },
+      "en": "Add book reservations to your library API: route, database, permission and 3 tests. Open a pull request and let the automatic tests approve it. No AI until the tests pass.",
+      "pt": "Adiciona reserva de livro na sua API de biblioteca: rota, banco, permissão e 3 testes. Abre um pull request e deixa os testes automáticos aprovarem. Sem IA até os testes passarem."
+     },
+     "days": [
+      {
+       "do": [
+        "3-become-a-dev/better-code"
+       ],
+       "rocket": {
+        "en": "Break your code on purpose in 3 places. Your tests must catch all 3.",
+        "pt": "Quebra seu código de propósito em 3 lugares. Seus testes têm que pegar os 3."
+       }
+      },
+      {
+       "do": [
+        "backend/api"
+       ],
+       "rocket": {
+        "en": "Add pages to the list: 10 books at a time.",
+        "pt": "Adiciona páginas na lista: 10 livros por vez."
+       }
+      },
+      {
+       "do": [
+        "backend/postgres"
+       ],
+       "rocket": {
+        "en": "Make the slow query 10 times faster. Show the numbers.",
+        "pt": "Deixa a consulta lenta 10 vezes mais rápida. Mostra os números."
+       }
+      },
+      {
+       "do": [
+        "backend/login"
+       ],
+       "rocket": {
+        "en": "Ask someone to try to get into the other user's account.",
+        "pt": "Pede pra alguém tentar entrar na conta do outro usuário."
+       }
+      },
+      {
+       "do": [
+        "infra/ci"
+       ],
+       "rocket": {
+        "en": "Make the whole check run in under 1 minute.",
+        "pt": "Faz a checagem inteira rodar em menos de 1 minuto."
+       }
+      },
+      {
+       "do": [
+        "work/open-source"
+       ],
+       "rocket": {
+        "en": "Read a closed pull request with a lot of discussion. Write what you learned from it.",
+        "pt": "Lê um pull request fechado que teve bastante discussão. Escreve o que você aprendeu."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You made a screen that works on a phone and for people who do not use a mouse.",
+      "pt": "Você fez uma tela que funciona no celular e pra quem não usa mouse."
+     },
+     "test": {
+      "title": {
+       "en": "The screen in 3 hours",
+       "pt": "A tela em 3 horas"
+      },
+      "en": "In up to 3 hours: a page that searches a public API, shows cards, works on a phone, and has a message for \"loading\", \"nothing found\" and \"error\". Publish it.",
+      "pt": "Em até 3 horas: uma página que busca numa API pública, mostra cartões, funciona no celular e tem aviso de \"carregando\", \"nada encontrado\" e \"erro\". Publica."
+     },
+     "days": [
+      {
+       "do": [
+        "frontend/css"
+       ],
+       "rocket": {
+        "en": "Center a box in 3 different ways.",
+        "pt": "Centraliza uma caixa de 3 jeitos diferentes."
+       }
+      },
+      {
+       "do": [
+        "frontend/javascript"
+       ],
+       "rocket": {
+        "en": "Add \"undo\" to the list.",
+        "pt": "Adiciona \"desfazer\" na lista."
+       }
+      },
+      {
+       "do": [
+        "frontend/typescript"
+       ],
+       "rocket": {
+        "en": "Turn on `strict` and fix everything without using `any`.",
+        "pt": "Liga o `strict` e conserta tudo sem usar `any`."
+       }
+      },
+      {
+       "do": [
+        "frontend/react"
+       ],
+       "rocket": {
+        "en": "Make the cart survive a page reload.",
+        "pt": "Faz o carrinho continuar lá depois de recarregar a página."
+       }
+      },
+      {
+       "do": [
+        "frontend/accessibility"
+       ],
+       "rocket": {
+        "en": "Reach 100 in Lighthouse accessibility. Then find something it did not see.",
+        "pt": "Chega em 100 na acessibilidade do Lighthouse. Depois acha uma coisa que ele não viu."
+       }
+      },
+      {
+       "do": [
+        "frontend/creative"
+       ],
+       "rocket": {
+        "en": "Make it react to music.",
+        "pt": "Faz reagir a música."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "Your system is online, with alerts. You know when it falls before anyone complains.",
+      "pt": "Seu sistema está no ar, com alerta. Você sabe quando ele cai antes de alguém reclamar."
+     },
+     "test": {
+      "title": {
+       "en": "From zero to online",
+       "pt": "Do zero ao ar"
+      },
+      "en": "Put a new version of your API online in under 30 minutes, following only your own written guide. Then go back to the old version in under 5.",
+      "pt": "Coloca uma versão nova da sua API no ar em menos de 30 minutos, seguindo só o guia que você escreveu. Depois volta pra versão antiga em menos de 5."
+     },
+     "days": [
+      {
+       "do": [
+        "qa/playwright"
+       ],
+       "rocket": {
+        "en": "Make the same tests pass in 3 browsers.",
+        "pt": "Faz os mesmos testes passarem em 3 navegadores."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/design"
+       ],
+       "rocket": {
+        "en": "Redesign the screen for someone who is 70 years old.",
+        "pt": "Redesenha a tela pra uma pessoa de 70 anos."
+       }
+      },
+      {
+       "do": [
+        "money/hosting"
+       ],
+       "rocket": {
+        "en": "Write the cheapest plan that takes 1,000 visits a day. Defend it in 3 sentences.",
+        "pt": "Escreve o plano mais barato que aguenta 1.000 visitas por dia. Defende em 3 frases."
+       }
+      },
+      {
+       "do": [
+        "infra/cloud"
+       ],
+       "rocket": {
+        "en": "Do it all again tomorrow without looking at the instructions.",
+        "pt": "Faz tudo de novo amanhã sem olhar as instruções."
+       }
+      },
+      {
+       "do": [
+        "infra/monitoring"
+       ],
+       "rocket": {
+        "en": "Remove one alert that nobody would act on.",
+        "pt": "Tira um alerta que não faria ninguém agir."
+       }
+      },
+      {
+       "do": [
+        "backend/queues"
+       ],
+       "rocket": {
+        "en": "Make a task that fails try 3 times and then ask a person for help.",
+        "pt": "Faz uma tarefa que falha tentar 3 vezes e depois pedir ajuda pra uma pessoa."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Build with AI",
+    "pt": "Construir com IA"
+   },
+   "goal": {
+    "en": "Models, agents and one complete system.",
+    "pt": "Modelos, agentes e um sistema completo."
+   },
+   "done": {
+    "en": "You have a complete system to show, with a database, a page and AI. Open it in the interview.",
+    "pt": "Você tem um sistema completo pra mostrar, com banco, página e IA. Abre ele na entrevista."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "Your program calls a model and checks the answer. You went from using AI to building with it.",
+      "pt": "Seu programa chama um modelo e confere a resposta. Você passou de usar IA pra construir com ela."
+     },
+     "test": {
+      "title": {
+       "en": "The machine that sorts",
+       "pt": "A máquina que separa"
+      },
+      "en": "Write a program that receives 20 customer messages and sorts them: praise, complaint, question. Compare with your own sorting. You pass with 16 equal.",
+      "pt": "Faz um programa que recebe 20 mensagens de clientes e separa: elogio, reclamação, dúvida. Compara com a separação que você fez na mão. Passa com 16 iguais."
+     },
+     "days": [
+      {
+       "do": [
+        "qa/load"
+       ],
+       "rocket": {
+        "en": "Before each round, write how many people you think it takes. Compare.",
+        "pt": "Antes de cada rodada, escreve quanta gente você acha que aguenta. Compara."
+       }
+      },
+      {
+       "do": [
+        "course/11-01"
+       ],
+       "rocket": {
+        "en": "Explain to a child why AI makes things up.",
+        "pt": "Explica pra uma criança por que a IA inventa coisa."
+       }
+      },
+      {
+       "do": [
+        "course/11-02"
+       ],
+       "rocket": {
+        "en": "Make the program survive without internet, with a clear message.",
+        "pt": "Faz o programa continuar funcionando sem internet, com um aviso claro."
+       }
+      },
+      {
+       "do": [
+        "course/11-03"
+       ],
+       "rocket": {
+        "en": "Get the same result with a prompt half the size.",
+        "pt": "Consegue o mesmo resultado com um prompt da metade do tamanho."
+       }
+      },
+      {
+       "do": [
+        "ai/model-api"
+       ],
+       "rocket": {
+        "en": "Add a limit: the script stops after 20 calls.",
+        "pt": "Coloca um limite: o script para depois de 20 chamadas."
+       }
+      },
+      {
+       "do": [
+        "ai/json-output"
+       ],
+       "rocket": {
+        "en": "Write an email that breaks your script. Then fix the script.",
+        "pt": "Escreve um e-mail que quebra o seu script. Depois conserta o script."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You built an agent and measured it. Most people only have an opinion about it.",
+      "pt": "Você construiu um agente e mediu. A maioria só tem opinião sobre o assunto."
+     },
+     "test": {
+      "title": {
+       "en": "Prove that it works",
+       "pt": "Prova que funciona"
+      },
+      "en": "Take your RAG or your agent. Write 10 new questions, 3 with no answer in the documents. Run them, publish the score and the worst mistake.",
+      "pt": "Pega seu RAG ou seu agente. Escreve 10 perguntas novas, 3 sem resposta nos documentos. Roda, publica a nota e o pior erro."
+     },
+     "days": [
+      {
+       "do": [
+        "ai/rag"
+       ],
+       "rocket": {
+        "en": "Add a second PDF that contradicts the first. See what it answers.",
+        "pt": "Adiciona um segundo PDF que contradiz o primeiro. Vê o que ele responde."
+       }
+      },
+      {
+       "do": [
+        "ai/agents"
+       ],
+       "rocket": {
+        "en": "Take away one tool and see if it admits that it cannot answer.",
+        "pt": "Tira uma ferramenta e vê se ele admite que não consegue responder."
+       }
+      },
+      {
+       "do": [
+        "ai/evals"
+       ],
+       "rocket": {
+        "en": "Improve the score by 2 right answers without changing the questions.",
+        "pt": "Melhora a nota em 2 acertos sem mexer nas perguntas."
+       }
+      },
+      {
+       "do": [
+        "money/ai-cost"
+       ],
+       "rocket": {
+        "en": "Cut the cost in half and say what got worse.",
+        "pt": "Corta o custo pela metade e diz o que piorou."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/mcp"
+       ],
+       "rocket": {
+        "en": "Remove every permission you did not use today.",
+        "pt": "Tira toda permissão que você não usou hoje."
+       }
+      },
+      {
+       "do": [
+        "automation/with-ai"
+       ],
+       "rocket": {
+        "en": "Try to trick your flow with an email that gives orders to the AI.",
+        "pt": "Tenta enganar seu fluxo com um e-mail que dá ordens pra IA."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "Half of the big project is ready. The other half connects it to the world.",
+      "pt": "Metade do projeto grande está pronta. A outra metade liga ele ao mundo."
+     },
+     "test": {
+      "title": {
+       "en": "Explain your system",
+       "pt": "Explica seu sistema"
+      },
+      "en": "Draw the project on paper: files, classes, database. Explain it to someone in 5 minutes without opening the code.",
+      "pt": "Desenha o projeto no papel: arquivos, classes, banco. Explica pra alguém em 5 minutos sem abrir o código."
+     },
+     "days": [
+      {
+       "do": [
+        "course/12-01"
+       ],
+       "rocket": {
+        "en": "Before you start, write on paper how you would do it. Compare at the end.",
+        "pt": "Antes de começar, escreve no papel como você faria. Compara no fim."
+       }
+      },
+      {
+       "do": [
+        "course/12-02"
+       ],
+       "rocket": {
+        "en": "Ask someone to clone it and run it with only the README.",
+        "pt": "Pede pra alguém clonar e rodar só com o README."
+       }
+      },
+      {
+       "do": [
+        "course/12-03"
+       ],
+       "rocket": {
+        "en": "Add a field of your own to each piece without losing the old ones.",
+        "pt": "Adiciona um campo seu em cada peça sem perder as antigas."
+       }
+      },
+      {
+       "do": [
+        "course/12-04"
+       ],
+       "rocket": {
+        "en": "Write a test for the mistake you made most this week.",
+        "pt": "Escreve um teste pro erro que você mais cometeu nesta semana."
+       }
+      },
+      {
+       "do": [
+        "course/12-05"
+       ],
+       "rocket": {
+        "en": "Remove 10 lines and keep everything working.",
+        "pt": "Tira 10 linhas e mantém tudo funcionando."
+       }
+      },
+      {
+       "do": [
+        "course/12-06"
+       ],
+       "rocket": {
+        "en": "Write a report with SQL: how many pieces in each stage.",
+        "pt": "Faz um relatório com SQL: quantas peças em cada etapa."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You finished a complete system and put a feature of your own in it.",
+      "pt": "Você terminou um sistema completo e colocou nele uma função sua."
+     },
+     "test": {
+      "title": {
+       "en": "The live demo",
+       "pt": "A demonstração ao vivo"
+      },
+      "en": "Show the ceramics system to someone, live, in 10 minutes. No slides. Let them use it. Fix the first thing that breaks.",
+      "pt": "Mostra o sistema do ateliê pra alguém, ao vivo, em 10 minutos. Sem slides. Deixa a pessoa usar. Conserta a primeira coisa que quebrar."
+     },
+     "days": [
+      {
+       "do": [
+        "course/12-07"
+       ],
+       "rocket": {
+        "en": "Open it on your phone and fix what looks bad.",
+        "pt": "Abre no celular e conserta o que ficou feio."
+       }
+      },
+      {
+       "do": [
+        "course/12-08"
+       ],
+       "rocket": {
+        "en": "Make the system work normally when the AI is off.",
+        "pt": "Faz o sistema funcionar normalmente com a IA desligada."
+       }
+      },
+      {
+       "do": [
+        "3-become-a-dev/atanor"
+       ],
+       "rocket": {
+        "en": "Remove one feature nobody would miss.",
+        "pt": "Tira uma função que não faria falta pra ninguém."
+       }
+      },
+      {
+       "do": [
+        "automation/final-project"
+       ],
+       "rocket": {
+        "en": "Send 200 orders at once and write down what broke.",
+        "pt": "Manda 200 pedidos de uma vez e anota o que quebrou."
+       }
+      },
+      {
+       "do": [
+        "money/stripe"
+       ],
+       "rocket": {
+        "en": "Send the same webhook twice. The order may be paid only once.",
+        "pt": "Manda o mesmo webhook duas vezes. O pedido só pode ser pago uma vez."
+       }
+      },
+      {
+       "do": [
+        "money/subscriptions"
+       ],
+       "rocket": {
+        "en": "Write 3 ideas to reduce churn that cost nothing.",
+        "pt": "Escreve 3 ideias pra reduzir o churn que não custam nada."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Your place",
+    "pt": "O seu lugar"
+   },
+   "goal": {
+    "en": "What is new in 2027, a real user and work abroad.",
+    "pt": "O que há de novo em 2027, um usuário de verdade e trabalho fora."
+   },
+   "done": {
+    "en": "You are back in IT. Nobody is \"ready\" in this field: from here on, you write the next days.",
+    "pt": "Você voltou pra TI. Nessa área ninguém fica \"pronto\": daqui pra frente, quem escreve os dias é você."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "You give work to agents and review it like a senior would.",
+      "pt": "Você passa trabalho pra agentes e revisa com cuidado."
+     },
+     "test": {
+      "title": {
+       "en": "The reviewer",
+       "pt": "Quem revisa"
+      },
+      "en": "Ask an agent for a feature with a login and a payment. Find 3 problems in the code before running it. Write each one as a pull request comment.",
+      "pt": "Pede pra um agente uma função com login e pagamento. Acha 3 problemas no código antes de rodar. Escreve cada um como comentário de pull request."
+     },
+     "days": [
+      {
+       "do": [
+        "next/spec"
+       ],
+       "rocket": {
+        "en": "Cut the page in half without the agent getting it wrong.",
+        "pt": "Corta a página pela metade sem o agente errar."
+       }
+      },
+      {
+       "do": [
+        "next/review"
+       ],
+       "rocket": {
+        "en": "Find a problem that the AI itself did not see in its own code.",
+        "pt": "Acha um problema que a própria IA não viu no código dela."
+       }
+      },
+      {
+       "do": [
+        "next/context"
+       ],
+       "rocket": {
+        "en": "Delete half of the AGENTS.md. Put back only what was missed.",
+        "pt": "Apaga metade do AGENTS.md. Devolve só o que fez falta."
+       }
+      },
+      {
+       "do": [
+        "next/agent-fleet"
+       ],
+       "rocket": {
+        "en": "Give the same task to 2 agents and join the best of each.",
+        "pt": "Dá a mesma tarefa pra 2 agentes e junta o melhor de cada um."
+       }
+      },
+      {
+       "do": [
+        "next/sandbox"
+       ],
+       "rocket": {
+        "en": "Make the container run without internet.",
+        "pt": "Faz o container rodar sem internet."
+       }
+      },
+      {
+       "do": [
+        "next/observe"
+       ],
+       "rocket": {
+        "en": "Make the slowest answer twice as fast.",
+        "pt": "Deixa a resposta mais lenta duas vezes mais rápida."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You know what an agent can do alone and where a person has to decide.",
+      "pt": "Você sabe o que um agente pode fazer sem ninguém olhando e onde uma pessoa tem que decidir."
+     },
+     "test": {
+      "title": {
+       "en": "The debate",
+       "pt": "O debate"
+      },
+      "en": "Choose: \"an agent should approve refunds without a person\". Argue for it for 5 minutes with your AI, then against it for 5. Write your position in 5 lines.",
+      "pt": "Escolhe: \"um agente deveria aprovar estorno sem uma pessoa\". Defende por 5 minutos com a sua IA e ataca por mais 5. Escreve a sua posição em 5 linhas."
+     },
+     "days": [
+      {
+       "do": [
+        "next/attack"
+       ],
+       "rocket": {
+        "en": "Ask a friend to attack it for 15 minutes.",
+        "pt": "Pede pra alguém atacar por 15 minutos."
+       }
+      },
+      {
+       "do": [
+        "next/personal-agent"
+       ],
+       "rocket": {
+        "en": "Spend one day without it and note what you missed.",
+        "pt": "Passa um dia sem ele e anota do que sentiu falta."
+       }
+      },
+      {
+       "do": [
+        "next/voice"
+       ],
+       "rocket": {
+        "en": "Handle a customer who changes their mind 3 times.",
+        "pt": "Resolve o caso de um cliente que muda de ideia 3 vezes."
+       }
+      },
+      {
+       "do": [
+        "next/agents-that-buy"
+       ],
+       "rocket": {
+        "en": "Find a store page that would trick an agent. Explain how.",
+        "pt": "Acha uma página de loja que enganaria um agente. Explica como."
+       }
+      },
+      {
+       "do": [
+        "next/rules"
+       ],
+       "rocket": {
+        "en": "Explain the risk to someone outside IT in 3 sentences.",
+        "pt": "Explica o risco pra alguém de fora da TI em 3 frases."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/local"
+       ],
+       "rocket": {
+        "en": "Call the local model from a Python script of yours.",
+        "pt": "Chama o modelo local por um script seu em Python."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "Someone uses what you built. That is worth more than any certificate from this site.",
+      "pt": "Alguém usa o que você construiu. Isso vale mais que qualquer certificado."
+     },
+     "test": {
+      "title": {
+       "en": "The fire drill",
+       "pt": "O simulado de incêndio"
+      },
+      "en": "Ask someone to break your system without telling you how. You have 45 minutes to find it, fix it and write what happened.",
+      "pt": "Pede pra alguém quebrar seu sistema sem te contar como. Você tem 45 minutos pra achar, consertar e escrever o que aconteceu."
+     },
+     "days": [
+      {
+       "do": [
+        "3-become-a-dev/real-problem"
+       ],
+       "rocket": {
+        "en": "Ask the person what they hate about it. Fix that first.",
+        "pt": "Pergunta pra pessoa o que ela odeia no que você fez. Conserta isso primeiro."
+       }
+      },
+      {
+       "do": [
+        "ai-tools/media"
+       ],
+       "rocket": {
+        "en": "Get the same product from 3 angles without it changing.",
+        "pt": "Consegue o mesmo produto em 3 ângulos sem ele mudar."
+       }
+      },
+      {
+       "do": [
+        "next/tiny-apps"
+       ],
+       "rocket": {
+        "en": "Build it in up to 200 lines.",
+        "pt": "Faz com no máximo 200 linhas."
+       }
+      },
+      {
+       "do": [
+        "next/home-lab"
+       ],
+       "rocket": {
+        "en": "Delete the service and bring it back from a backup.",
+        "pt": "Apaga o serviço e recupera pelo backup."
+       }
+      },
+      {
+       "do": [
+        "backend/realtime"
+       ],
+       "rocket": {
+        "en": "Put 10 windows in the same room and find what gets slow.",
+        "pt": "Coloca 10 janelas na mesma sala e acha o que fica lento."
+       }
+      },
+      {
+       "do": [
+        "infra/incident"
+       ],
+       "rocket": {
+        "en": "Do it again at an hour when you are tired.",
+        "pt": "Faz de novo num horário em que você está com sono."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "168 days. Open your Day 6 program and look at it next to what you build today.",
+      "pt": "168 dias. Abre seu programa do Dia 6 e coloca do lado do que você constrói hoje."
+     },
+     "test": {
+      "title": {
+       "en": "The last test is yours",
+       "pt": "A última prova é sua"
+      },
+      "en": "Choose what scares you most in this plan and do it this week. Then write one page: what you can do today, what is still hard and what you will build next.",
+      "pt": "Escolhe o que mais te assusta neste plano e faz nesta semana. Depois escreve uma página: o que você já sabe fazer, o que ainda é difícil e o que vai construir agora."
+     },
+     "days": [
+      {
+       "do": [
+        "backend/system-design"
+       ],
+       "rocket": {
+        "en": "Draw the system of an app you use every day.",
+        "pt": "Desenha o sistema de um app que você usa todo dia."
+       }
+      },
+      {
+       "do": [
+        "work/freelance"
+       ],
+       "rocket": {
+        "en": "Charge a little more than feels comfortable.",
+        "pt": "Cobra um pouco mais do que parece confortável."
+       }
+      },
+      {
+       "do": [
+        "4-go-global/speak"
+       ],
+       "rocket": {
+        "en": "Listen to the recording from Day 20. Record the same minute again.",
+        "pt": "Ouve a gravação do Dia 20. Grava o mesmo minuto de novo."
+       }
+      },
+      {
+       "do": [
+        "4-go-global/international"
+       ],
+       "rocket": {
+        "en": "Do a full interview simulation in English, by voice, 30 minutes.",
+        "pt": "Faz uma simulação inteira de entrevista em inglês, por voz, 30 minutos."
+       }
+      },
+      {
+       "do": [
+        "next/radar"
+       ],
+       "rocket": {
+        "en": "Defend your \"ignore\" column to someone who disagrees.",
+        "pt": "Defende sua coluna \"ignorar\" pra alguém que discorda."
+       }
+      },
+      {
+       "do": [
+        "next/make-a-mission"
+       ],
+       "rocket": {
+        "en": "Get another person to do your mission.",
+        "pt": "Consegue que outra pessoa faça a sua missão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -4,13 +4,13 @@
 >
 > **No trabalho:** Sistema de empresa tem as mesmas partes: banco, regras, tela e API. Na entrevista, você explica como ligou tudo.
 
-Constrói um sistema pra um ateliê de cerâmica, com banco de dados, página web e IA. Umas 20 horas.
+Constrói um sistema pra um ateliê de cerâmica, com banco de dados, página web e IA.
 
 ## Faz isso
 
-1. Toca em **Começar as aulas**. As primeiras ensinam a chamar uma IA de dentro de um programa.
-2. Constrói o projeto, passo a passo.
-3. Adiciona uma função sua.
+1. Roda seu sistema do ateliê do começo ao fim.
+2. Escolhe uma função sua com a mensagem abaixo.
+3. Constrói e atualiza o README.
 
 ## Cola isso
 

@@ -6,10 +6,9 @@
 
 ## Faz isso
 
-1. Toca em **Começar as aulas**.
-2. Separa seu projeto do caderno em arquivos.
-3. Escreve 5 testes pra ele.
-4. Abre um pull request e cola a mensagem abaixo, com seu código.
+1. Separa seu projeto do caderno em arquivos.
+2. Escreve 5 testes pra ele.
+3. Abre um pull request e cola a mensagem abaixo, com seu código.
 
 ## Cola isso
 

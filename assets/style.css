@@ -36,17 +36,6 @@ nav.crumbs{display:block;position:sticky;top:0;z-index:2;margin:-16px 0 16px;pad
 .prompt button{width:100%;background:none;color:var(--accent);border:1.5px solid var(--accent)}
 .lead{font-size:20px;line-height:1.5}
 .go{width:100%;margin:6px 0 8px}
-.path{list-style:none;padding:0;margin:36px 0 0}
-.path>li{position:relative;margin:0;padding:0 0 32px 44px}
-.path>li:before{content:attr(data-n);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--line);font:700 15px/28px Bricolage,sans-serif;text-align:center}
-.path>li:after{content:"";position:absolute;left:13px;top:34px;bottom:6px;width:2px;background:var(--line)}
-.path>li:last-child:after{display:none}
-.path>li.full:before{background:var(--accent);color:var(--on)}
-.path h2{margin:0;font-size:25px}
-.path p{color:var(--muted);margin:2px 0 8px;font-size:16px}
-.path ul{list-style:none;padding:0;margin:0}
-.path ul li{margin:0}
-.path ul a:hover{text-decoration:underline}
 progress{appearance:none;display:block;width:100%;height:6px;margin:0 0 28px;border:0;border-radius:3px;background:var(--line);overflow:hidden}
 progress::-webkit-progress-bar{background:var(--line)}
 progress::-webkit-progress-value{background:var(--accent)}
@@ -63,14 +52,9 @@ summary{padding:12px 0;color:var(--accent);font-weight:600;cursor:pointer}
 table{border-collapse:collapse;font-size:16px}
 th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:normal}
 input[type=checkbox]{width:20px;height:20px;vertical-align:-3px;accent-color:var(--accent)}
-.path>li{scroll-margin-top:16px}
 main>blockquote.goal{border:0;border-left:4px solid var(--accent);border-radius:0;padding:2px 0 2px 16px;margin:0 0 24px}
 main>blockquote.goal p{margin:0 0 10px}
 main>blockquote.goal p:last-child{margin:0}
-h1.explore{margin:28px 0 12px;padding-top:40px;border-top:1.5px solid var(--line)}
-.path b{font-weight:600}
-.path ul li,.lessons li{display:flex;align-items:flex-start;gap:4px;margin:0}
-.path ul a{flex:1;padding:9px 0;color:var(--ink);text-decoration:none}
 .lessons{list-style:none;padding:0}
 .lessons a{flex:1;padding:9px 0}
 .tick{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:47px;margin-left:-10px;cursor:pointer}
@@ -79,4 +63,36 @@ h1.explore{margin:28px 0 12px;padding-top:40px;border-top:1.5px solid var(--line
 .tick input:checked:after{content:"";display:block;width:6px;height:12px;margin:1px auto 0;border:solid var(--on);border-width:0 3px 3px 0;transform:rotate(45deg)}
 .tick input:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .wide-tick{justify-content:flex-start;gap:14px;min-height:60px;margin:32px 0 0;padding:0 18px;border:1.5px solid var(--line);border-radius:12px;font-weight:600}
-.path li:has(input:checked)>a{color:var(--muted)}
+
+.day{font:750 22px/1.2 Bricolage,sans-serif;color:var(--accent);margin:0 0 6px}
+.today{margin-top:24px}
+.today p{margin:0 0 12px}
+.today .when{font-weight:600;font-size:16px;margin:0}
+.today .big{font:800 clamp(56px,18vw,84px)/1 Bricolage,sans-serif;margin:2px 0 6px}
+.today .go{margin:8px 0 0;background:var(--do-ink);color:#fff}
+.count{color:var(--muted);font-size:16px;margin:0}
+main>progress{margin:28px 0 8px}
+main>.crumbs+progress{margin:0 0 28px}
+.nice{border:2px solid var(--accent);border-radius:14px;padding:20px 22px}
+.nice p:not(:last-child){margin-bottom:20px}
+.rocket{border:1.5px solid var(--line);border-radius:14px;padding:20px 20px 8px}
+.rocket p{margin:0 0 4px}
+.rocket .wide-tick{border:0;padding:0;margin:0}
+.also{margin-top:20px}
+.month{margin-top:48px;scroll-margin-top:16px}
+.month h2{font-size:28px;margin:0 0 2px}
+.month>p{color:var(--muted);margin:0 0 14px;font-size:16px}
+.week{margin:0 0 10px;scroll-margin-top:16px}
+.week summary{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--ink);font-weight:400;padding:14px 0}
+.week summary b{font:700 20px Bricolage,sans-serif}
+.week summary span{color:var(--muted);font-size:15px}
+.week summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.week ul,.lessons{list-style:none;padding:0;margin:0 0 8px}
+.week li{display:flex;align-items:flex-start;gap:4px;margin:0}
+.week li a{flex:1;display:flex;gap:10px;padding:9px 0;color:var(--ink);text-decoration:none}
+.week li a:hover span{text-decoration:underline}
+.week li b{flex:none;width:66px;font-weight:700}
+.week li span{flex:1}
+.week li i{font-style:normal}
+.week li.test{border-top:1.5px solid var(--line);margin-top:4px;padding-top:4px}
+.week li:has(input:checked) a{color:var(--muted)}

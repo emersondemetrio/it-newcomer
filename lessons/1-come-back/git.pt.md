@@ -4,14 +4,11 @@
 >
 > **No trabalho:** Cinco pessoas mudam o mesmo sistema no mesmo dia. O Git junta tudo. Se a versão nova quebra, o time volta pra anterior.
 
-**Pula se** você consegue criar uma branch e abrir um pull request.
-
 ## Faz isso
 
-1. Toca em **Começar as aulas**.
-2. Coloca seu projeto do caderno no GitHub.
-3. Escreve um README: o que ele faz e como rodar.
-4. Muda alguma coisa numa **branch**, uma cópia paralela do projeto. Abre um **pull request** pra juntar a mudança na cópia principal.
+1. Coloca seu projeto do caderno no GitHub.
+2. Escreve um README: o que ele faz e como rodar.
+3. Muda alguma coisa numa **branch**, uma cópia paralela do projeto. Abre um **pull request** pra juntar a mudança na cópia principal.
 
 ## Cola isso
 

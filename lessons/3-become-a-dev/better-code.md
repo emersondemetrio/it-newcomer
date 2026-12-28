@@ -6,10 +6,9 @@
 
 ## Do this
 
-1. Tap **Start the lessons**.
-2. Split your notebook project into files.
-3. Write 5 tests for it.
-4. Open a pull request and paste the message below, with your code.
+1. Split your notebook project into files.
+2. Write 5 tests for it.
+3. Open a pull request and paste the message below, with your code.
 
 ## Paste this
 

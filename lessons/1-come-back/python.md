@@ -4,15 +4,11 @@
 >
 > **At work:** Every Monday someone copies data from 12 spreadsheets into one. A Python script does it in seconds, and the person checks the result.
 
-18 lessons, about 20 hours.
-
-**Skip it if** you can write a program that reads a text file and prints how many lines it has.
-
 ## Do this
 
-1. Tap **Start the lessons**.
-2. Type every example on your computer.
-3. Stop when you want. Your place is saved.
+1. Finish today's lesson, the notebook project.
+2. Close the lesson and explain each part of the program out loud.
+3. Stuck on a part? Use the message below.
 
 ## When you get stuck
 

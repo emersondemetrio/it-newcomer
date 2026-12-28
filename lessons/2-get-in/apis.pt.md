@@ -6,11 +6,10 @@
 
 ## Faz isso
 
-1. Toca em **Começar as aulas**.
-2. Instala o **Postman**. Ele chama APIs sem código.
-3. Chama `https://brasilapi.com.br/api/cep/v2/88010400`
-4. Muda o número. Depois muda o caminho. Anota o código de status de cada vez.
-5. Cola a mensagem abaixo e resolve os 5 casos.
+1. Instala o **Postman**. Ele chama APIs sem código.
+2. Chama `https://brasilapi.com.br/api/cep/v2/88010400`
+3. Muda o número. Depois muda o caminho. Anota o código de status de cada vez.
+4. Cola a mensagem abaixo e resolve os 5 casos.
 
 ## Cola isso
 

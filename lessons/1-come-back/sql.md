@@ -4,13 +4,10 @@
 >
 > **At work:** A customer paid and the order disappeared. Support queries the database, finds the payment and sees where the order stopped.
 
-**Skip it if** you can find the 3 customers who spent the most, using two tables.
-
 ## Do this
 
-1. Tap **Start the lessons**.
-2. Ask your AI teacher to explain **JOIN**, which connects tables, and **GROUP BY**, which groups rows to count or add them.
-3. Paste the message below and answer the 10 questions.
+1. Ask your AI teacher to explain **JOIN**, which connects tables, and **GROUP BY**, which groups rows to count or add them.
+2. Paste the message below and answer the 10 questions.
 
 ## Paste this
 

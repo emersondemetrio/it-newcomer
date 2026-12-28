@@ -4,15 +4,11 @@
 >
 > **No trabalho:** Toda segunda alguém copia dados de 12 planilhas pra uma só. Um script em Python faz em segundos, e a pessoa confere o resultado.
 
-18 aulas, umas 20 horas.
-
-**Pula se** você consegue escrever um programa que lê um arquivo de texto e mostra quantas linhas ele tem.
-
 ## Faz isso
 
-1. Toca em **Começar as aulas**.
-2. Digita cada exemplo no computador.
-3. Para quando quiser. Seu lugar fica salvo.
+1. Termina a aula de hoje, o projeto do caderno.
+2. Fecha a aula e explica cada parte do programa em voz alta.
+3. Travou numa parte? Usa a mensagem abaixo.
 
 ## Quando travar
 
