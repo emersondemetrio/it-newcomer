@@ -164,6 +164,31 @@
         { "file": "hosting", "title": { "en": "What it costs to keep a site online", "pt": "Quanto custa manter um site no ar" } },
         { "file": "get-paid", "title": { "en": "How you get paid in tech", "pt": "Como você recebe na área de TI" } }
       ]
+    },
+    {
+      "title": { "en": "2027", "pt": "2027" },
+      "goal": { "en": "What is growing, what is strange and what comes next.", "pt": "O que está crescendo, o que é estranho e o que vem depois." },
+      "jobs": { "en": "AI engineer, forward deployed engineer, agent operations", "pt": "engenharia de IA, forward deployed engineer, operação de agentes" },
+      "path": "lessons/next",
+      "extra": true,
+      "lessons": [
+        { "file": "agent-fleet", "title": { "en": "Run several agents at once", "pt": "Vários agentes ao mesmo tempo" } },
+        { "file": "context", "title": { "en": "Teach the agent your project", "pt": "Ensine seu projeto pro agente" } },
+        { "file": "spec", "title": { "en": "Write the spec before the code", "pt": "Escreva a especificação antes do código" } },
+        { "file": "review", "title": { "en": "Review code that AI wrote", "pt": "Revise código que a IA escreveu" } },
+        { "file": "sandbox", "title": { "en": "A closed room for the agent", "pt": "Uma sala fechada pro agente" } },
+        { "file": "observe", "title": { "en": "See what the agent did", "pt": "Veja o que o agente fez" } },
+        { "file": "attack", "title": { "en": "Attack your own agent", "pt": "Ataque o seu próprio agente" } },
+        { "file": "personal-agent", "title": { "en": "An assistant that acts for you", "pt": "Um assistente que age por você" } },
+        { "file": "voice", "title": { "en": "Agents that talk", "pt": "Agentes que falam" } },
+        { "file": "agents-that-buy", "title": { "en": "Agents that buy", "pt": "Agentes que compram" } },
+        { "file": "rules", "title": { "en": "The rules for AI", "pt": "As regras da IA" } },
+        { "file": "new-jobs", "title": { "en": "Jobs that are growing", "pt": "Vagas que estão crescendo" } },
+        { "file": "tiny-apps", "title": { "en": "An app for one person", "pt": "Um app pra uma pessoa só" } },
+        { "file": "home-lab", "title": { "en": "A lab at home", "pt": "Um laboratório em casa" } },
+        { "file": "radar", "title": { "en": "Your own radar", "pt": "Seu próprio radar" } },
+        { "file": "make-a-mission", "title": { "en": "Create your next mission", "pt": "Crie sua próxima missão" } }
+      ]
     }
   ]
 }

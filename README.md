@@ -16,6 +16,7 @@ A path back into IT, for people who studied it once and stopped.
 | Explore: Automation | n8n, webhooks, failures, AI in a flow, final project |
 | Explore: AI tools | Chats, coding agents, app builders, design, media, local models, MCP |
 | Explore: Money in tech | Tokens, plans, AI cost, payments, Stripe, subscriptions, hosting, pay |
+| Explore: 2027 | Agent fleets, context, specs, sandboxes, security, voice, home lab, radar |
 
 Each mission has a goal, an example from work, a task and a message to paste into an AI assistant. The programming lessons open inside the site, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
@@ -50,7 +51,7 @@ Progress is saved in the reader's browser by folder and file name, so renaming a
 
 ## Keep it current
 
-The AI tools and Money tracks name products and plans. They were checked in December 2026. Review them every few months.
+The AI tools, Money and 2027 tracks name products and plans. They were checked in December 2026. Review them every few months.
 
 ## Credits
 
