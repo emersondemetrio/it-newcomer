@@ -11,7 +11,7 @@ São quatro etapas:
 3. **Virar dev:** projetos maiores, já trabalhando
 4. **Ir pra fora:** depois de alguns anos de experiência
 
-Cada missão tem uma tarefa e uma mensagem pra colar na sua IA. Se já sabe, pula.
+Cada missão tem uma tarefa e uma mensagem pra colar na sua IA. Se já sabe, pula. Marca a caixa quando fizer de verdade.
 
 Se travar:
 

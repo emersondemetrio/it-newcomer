@@ -166,6 +166,78 @@
       ]
     },
     {
+      "title": { "en": "Front-end", "pt": "Front-end" },
+      "goal": { "en": "What people see and touch.", "pt": "O que as pessoas veem e tocam." },
+      "jobs": { "en": "front-end developer, web developer", "pt": "dev front-end, dev web" },
+      "path": "lessons/frontend",
+      "extra": true,
+      "lessons": [
+        { "file": "css", "title": { "en": "A page that fits any screen", "pt": "Uma página que cabe em qualquer tela" } },
+        { "file": "javascript", "title": { "en": "JavaScript: make the page react", "pt": "JavaScript: faça a página reagir" } },
+        { "file": "typescript", "title": { "en": "TypeScript: errors before the customer", "pt": "TypeScript: o erro antes do cliente" } },
+        { "file": "react", "title": { "en": "React: screens made of pieces", "pt": "React: telas feitas de peças" } },
+        { "file": "accessibility", "title": { "en": "A site that everyone can use", "pt": "Um site que todo mundo consegue usar" } },
+        { "file": "creative", "title": { "en": "Draw with code", "pt": "Desenhe com código" } }
+      ]
+    },
+    {
+      "title": { "en": "Back-end", "pt": "Back-end" },
+      "goal": { "en": "What works behind the screen.", "pt": "O que trabalha atrás da tela." },
+      "jobs": { "en": "back-end developer, Python developer", "pt": "dev back-end, dev Python" },
+      "path": "lessons/backend",
+      "extra": true,
+      "lessons": [
+        { "file": "api", "title": { "en": "Build an API that others use", "pt": "Construa uma API que outros usam" } },
+        { "file": "login", "title": { "en": "Login and permission", "pt": "Login e permissão" } },
+        { "file": "postgres", "title": { "en": "PostgreSQL: the database of real companies", "pt": "PostgreSQL: o banco das empresas de verdade" } },
+        { "file": "queues", "title": { "en": "Cache and queues", "pt": "Cache e filas" } },
+        { "file": "realtime", "title": { "en": "A chat in real time", "pt": "Um chat em tempo real" } },
+        { "file": "system-design", "title": { "en": "Draw a big system", "pt": "Desenhe um sistema grande" } }
+      ]
+    },
+    {
+      "title": { "en": "Infrastructure", "pt": "Infraestrutura" },
+      "goal": { "en": "Keep systems online.", "pt": "Manter os sistemas no ar." },
+      "jobs": { "en": "infrastructure analyst, DevOps, cloud support", "pt": "analista de infraestrutura, DevOps, suporte de nuvem" },
+      "path": "lessons/infra",
+      "extra": true,
+      "lessons": [
+        { "file": "networks", "title": { "en": "How the internet finds a site", "pt": "Como a internet acha um site" } },
+        { "file": "ci", "title": { "en": "Tests and deploy by themselves", "pt": "Testes e publicação no automático" } },
+        { "file": "cloud", "title": { "en": "Your API in the cloud", "pt": "Sua API na nuvem" } },
+        { "file": "monitoring", "title": { "en": "Know before the customer", "pt": "Saiba antes do cliente" } },
+        { "file": "incident", "title": { "en": "The day everything breaks", "pt": "O dia em que tudo quebra" } }
+      ]
+    },
+    {
+      "title": { "en": "QA and testing", "pt": "QA e testes" },
+      "goal": { "en": "Find the problem before the customer.", "pt": "Achar o problema antes do cliente." },
+      "jobs": { "en": "QA analyst, tester, test automation", "pt": "analista de QA, tester, automação de testes" },
+      "path": "lessons/qa",
+      "extra": true,
+      "lessons": [
+        { "file": "test-plan", "title": { "en": "Think like someone who breaks things", "pt": "Pense como quem quebra coisas" } },
+        { "file": "bug-report", "title": { "en": "A bug report that gets fixed", "pt": "Um relato de defeito que é consertado" } },
+        { "file": "playwright", "title": { "en": "A robot that tests your site", "pt": "Um robô que testa seu site" } },
+        { "file": "load", "title": { "en": "How many people can it take?", "pt": "Quanta gente aguenta?" } }
+      ]
+    },
+    {
+      "title": { "en": "Life at work", "pt": "Dia a dia no trabalho" },
+      "goal": { "en": "What the course does not teach.", "pt": "O que o curso não ensina." },
+      "jobs": { "en": "any job in IT", "pt": "qualquer vaga de TI" },
+      "path": "lessons/work",
+      "extra": true,
+      "lessons": [
+        { "file": "agile", "title": { "en": "Scrum, Kanban, Jira", "pt": "Scrum, Kanban, Jira" } },
+        { "file": "ask-for-help", "title": { "en": "Ask for help the right way", "pt": "Peça ajuda do jeito certo" } },
+        { "file": "writing", "title": { "en": "Write so that people read", "pt": "Escreva pra ser lido" } },
+        { "file": "interview", "title": { "en": "The technical interview", "pt": "A entrevista técnica" } },
+        { "file": "freelance", "title": { "en": "Your first freelance job", "pt": "Seu primeiro freela" } },
+        { "file": "open-source", "title": { "en": "Contribute to a real project", "pt": "Contribua com um projeto de verdade" } }
+      ]
+    },
+    {
       "title": { "en": "2027", "pt": "2027" },
       "goal": { "en": "What is growing, what is strange and what comes next.", "pt": "O que está crescendo, o que é estranho e o que vem depois." },
       "jobs": { "en": "AI engineer, forward deployed engineer, agent operations", "pt": "engenharia de IA, forward deployed engineer, operação de agentes" },

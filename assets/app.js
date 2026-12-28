@@ -4,8 +4,8 @@ const TEXT = {
     title: 'De volta pra TI, uma missão por vez',
     lead: 'Relembra a base, consegue o primeiro emprego, vira dev e trabalha pra fora.',
     start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões.',
-    ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita',
-    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', jobs: 'Vagas', explore: 'Explorar', exploreLead: 'Trilhas extras. Entra quando quiser.', first: 'Antes',
+    next: 'Próxima missão', didIt: 'Fiz esta missão', didLesson: 'Fiz esta aula', mark: title => `Fiz: ${title}`,
+    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', forward: 'Continuar', nextLesson: 'Próxima aula', toMission: 'Voltar pra missão', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas', jobs: 'Vagas', explore: 'Explorar', exploreLead: 'Trilhas extras. Entra quando quiser.', first: 'Antes',
     lesson: (n, all) => `Aula ${n} de ${all}`,
     copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
@@ -15,8 +15,8 @@ const TEXT = {
     title: 'Back into IT, one mission at a time',
     lead: 'Get the basics back, get your first job, become a dev and work abroad.',
     start: 'Start', resume: 'Continue', allDone: 'You did every mission.',
-    ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done',
-    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', jobs: 'Jobs', explore: 'Explore', exploreLead: 'Extra tracks. Open them when you want.', first: 'First',
+    next: 'Next mission', didIt: 'I did this mission', didLesson: 'I did this lesson', mark: title => `Done: ${title}`,
+    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', forward: 'Continue', nextLesson: 'Next lesson', toMission: 'Back to the mission', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons', jobs: 'Jobs', explore: 'Explore', exploreLead: 'Extra tracks. Open them when you want.', first: 'First',
     lesson: (n, all) => `Lesson ${n} of ${all}`,
     copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'
@@ -39,6 +39,15 @@ let shown = 'pt';
 
 const mark = (id, yes) => { yes ? done.add(id) : done.delete(id); write(DONE, [...done]); };
 const button = (label, onclick, className = '') => el('button', { type: 'button', textContent: label, onclick, className });
+
+// Only the reader marks something as done. Buttons just move around.
+function tick(id, text, onChange, hiddenLabel) {
+  const box = el('input', { type: 'checkbox', checked: done.has(id) });
+  box.dataset.id = id;
+  if (hiddenLabel) box.setAttribute('aria-label', hiddenLabel);
+  box.onchange = () => { mark(id, box.checked); if (onChange) onChange(); };
+  return el('label', { className: text ? 'tick wide-tick' : 'tick' }, box, text || '');
+}
 
 const lessonId = key => 'course/' + key;
 const lessonHash = (m, n, page = 1) => `${m.id}/${n}/${page}`;
@@ -68,8 +77,8 @@ function crumbs(t, m, lesson) {
 function lessonList(t, m) {
   return el('details', {}, el('summary', { textContent: `${t.lessons} (${m.keys.length})` }),
     el('ol', { className: 'lessons' }, ...m.keys.map((k, i) => el('li', {},
-      el('a', { href: '#' + lessonHash(m, i + 1), textContent: course[k][shown] }),
-      done.has(lessonId(k)) ? el('span', { className: 'ok', textContent: ' ✓' }) : ''))));
+      tick(lessonId(k), '', null, t.mark(course[k][shown])),
+      el('a', { href: '#' + lessonHash(m, i + 1), textContent: `${i + 1}. ${course[k][shown]}` })))));
 }
 
 function showMap(t) {
@@ -83,9 +92,12 @@ function showMap(t) {
       el('h2', { textContent: mod.title[shown] }),
       el('p', { textContent: mod.goal[shown] }),
       mod.jobs ? el('p', {}, el('b', { textContent: t.jobs + ': ' }), mod.jobs[shown]) : '',
-      el('ul', {}, ...mine.map(m => el('li', {}, el('a', { href: '#' + m.id },
-        el('span', { textContent: m.title[shown] }),
-        done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
+      el('ul', {}, ...mine.map(m => el('li', {},
+        tick(m.id, '', () => {
+          showMap(t); // the step number and the big button follow the marks
+          document.querySelector(`[data-id="${m.id}"]`).focus({ preventScroll: true });
+        }, t.mark(m.title[shown])),
+        el('a', { href: '#' + m.id, textContent: m.title[shown] })))));
     li.dataset.n = mod.extra ? '+' : n;
     li.id = 'step-' + step(mod);
     (mod.extra ? extra : list).append(li);
@@ -178,10 +190,10 @@ async function showLesson(m, n, page, t, lang, mine) {
   if (text !== null) {
     write(PLACE, lessonHash(m, n, page));
     const last = page === parts.length;
-    $('nav').append(button(last ? t.lessonDone : t.forward, () => {
-      if (!last) { location.hash = lessonHash(m, n, page + 1); return; }
-      mark(lessonId(key), true);
-      location.hash = n < m.keys.length ? lessonHash(m, n + 1) : m.id;
+    if (last) main.append(tick(lessonId(key), t.didLesson));
+    const label = !last ? t.forward : n < m.keys.length ? t.nextLesson : t.toMission;
+    $('nav').append(button(label, () => {
+      location.hash = !last ? lessonHash(m, n, page + 1) : n < m.keys.length ? lessonHash(m, n + 1) : m.id;
     }));
     if (page > 1) $('nav').append(button(t.back, () => { location.hash = lessonHash(m, n, page - 1); }, 'quiet'));
   }
@@ -215,17 +227,12 @@ async function render() {
     showMarkdown(text ?? t.fail, t);
     $('main').prepend(crumbs(t, m));
     if (m.keys.length) $('main').append(lessonList(t, m));
-    const after = missions[i + 1];
-    const go = () => { location.hash = after ? after.id : ''; };
     if (text !== null) {
-      if (done.has(m.id)) {
-        if (after) $('nav').append(button(t.next, go));
-        $('nav').append(button(t.undo, () => { mark(m.id, false); render(); }, 'quiet'));
-      } else if (m.keys.length && resumeAt(m)) {
-        const at = resumeAt(m);
-        $('nav').append(button(at === lessonHash(m, 1) ? t.startLessons : t.resumeLessons, () => { location.hash = at; }));
-        $('nav').append(button(t.skip, () => { mark(m.id, true); go(); }, 'quiet'));
-      } else $('nav').append(button(after ? t.done : t.last, () => { mark(m.id, true); go(); }));
+      $('main').append(tick(m.id, t.didIt));
+      const at = m.keys.length ? resumeAt(m) : null;
+      const after = missions[i + 1];
+      if (at) $('nav').append(button(at === lessonHash(m, 1) ? t.startLessons : t.resumeLessons, () => { location.hash = at; }));
+      if (after) $('nav').append(button(t.next, () => { location.hash = after.id; }, at ? 'quiet' : ''));
     }
   }
   scrollTo(0, 0);

@@ -11,7 +11,7 @@ There are four steps:
 3. **Become a dev:** bigger projects, while you work
 4. **Go global:** after a few years of experience
 
-Each mission has a task and a message to paste into your AI. If you know it, skip it.
+Each mission has a task and a message to paste into your AI. If you know it, skip it. Tick the box when you really did it.
 
 If you get stuck:
 
