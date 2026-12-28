@@ -27,7 +27,11 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4p
 .do a,.do code{color:inherit}
 .do li{margin:9px 0}
 code{font-size:.88em}
-.where{color:var(--muted);font-size:16px;margin:0 0 8px}
+nav.crumbs{display:block;position:sticky;top:0;z-index:2;margin:-16px 0 16px;padding:6px 0;background:var(--bg)}
+.crumbs ol{display:flex;flex-wrap:wrap;list-style:none;padding:0;margin:0;font-size:15px;line-height:1.3;color:var(--muted)}
+.crumbs li{margin:0}
+.crumbs li:not(:last-child):after{content:"/";margin:0 7px}
+.crumbs a,.crumbs span{display:inline-block;padding:5px 0}
 .prompt pre{margin:0 0 12px;padding:16px;border:1.5px solid var(--line);border-radius:12px;white-space:pre-wrap;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace}
 .prompt button{width:100%;background:none;color:var(--accent);border:1.5px solid var(--accent)}
 .lead{font-size:20px;line-height:1.5}
@@ -54,9 +58,14 @@ main>h2{margin-top:32px}
 progress+h2,progress+h3{margin-top:0;font-size:28px}
 main>pre,details pre,li pre{padding:14px;border:1.5px solid var(--line);border-radius:10px;overflow-x:auto;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace}
 main>blockquote{background:none;border:1.5px solid var(--line);font-weight:400}
+main>section~details{margin-top:32px}
 details{margin:0 0 18px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px}
 summary{padding:12px 0;color:var(--accent);font-weight:600;cursor:pointer}
 .wide{overflow-x:auto;margin:0 0 18px}
 table{border-collapse:collapse;font-size:16px}
 th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:normal}
 input[type=checkbox]{width:20px;height:20px;vertical-align:-3px;accent-color:var(--accent)}
+.lessons{padding-left:30px}
+.lessons li{margin:12px 0}
+.lessons .ok{color:var(--accent)}
+.path>li{scroll-margin-top:16px}

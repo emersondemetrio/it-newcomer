@@ -4,9 +4,9 @@ const TEXT = {
     title: 'De volta pra TI, uma missão por vez',
     lead: 'Relembra a base, consegue o primeiro emprego, vira dev e trabalha pra fora.',
     start: 'Começar', resume: 'Continuar', allDone: 'Você fez todas as missões.',
-    ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita', map: 'Voltar pro mapa',
-    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', leave: 'Sair, meu lugar fica salvo',
-    lesson: (n, all, title) => `Aula ${n} de ${all}: ${title}`,
+    ok: 'feito', done: 'Terminei, próxima', last: 'Terminei', next: 'Próxima missão', undo: 'Marcar como não feita',
+    startLessons: 'Começar as aulas', resumeLessons: 'Continuar as aulas', skip: 'Já sei, pular esta missão', forward: 'Continuar', lessonDone: 'Terminei esta aula', back: 'Tela anterior', home: 'Início', here: 'Você está em', lessons: 'Todas as aulas',
+    lesson: (n, all) => `Aula ${n} de ${all}`,
     copy: 'Copiar mensagem', copied: 'Copiado', noCopy: 'Seleciona o texto e copia',
     fail: '# Não carregou\n\nConfere sua internet e recarrega a página.'
   },
@@ -15,9 +15,9 @@ const TEXT = {
     title: 'Back into IT, one mission at a time',
     lead: 'Get the basics back, get your first job, become a dev and work abroad.',
     start: 'Start', resume: 'Continue', allDone: 'You did every mission.',
-    ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done', map: 'Back to the map',
-    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', leave: 'Leave, my place is saved',
-    lesson: (n, all, title) => `Lesson ${n} of ${all}: ${title}`,
+    ok: 'done', done: 'Finished, next one', last: 'Finished', next: 'Next mission', undo: 'Mark as not done',
+    startLessons: 'Start the lessons', resumeLessons: 'Continue the lessons', skip: 'I know this, skip it', forward: 'Continue', lessonDone: 'I finished this lesson', back: 'Previous screen', home: 'Home', here: 'You are here', lessons: 'All lessons',
+    lesson: (n, all) => `Lesson ${n} of ${all}`,
     copy: 'Copy message', copied: 'Copied', noCopy: 'Select the text and copy it',
     fail: '# This did not load\n\nCheck your connection and reload the page.'
   }
@@ -50,6 +50,28 @@ function resumeAt(m) {
   return n < 0 ? null : lessonHash(m, n + 1);
 }
 
+const step = mod => mod.path.split('/').pop();
+
+// Home / step / mission / lesson. Every part but the last is a link.
+function crumbs(t, m, lesson) {
+  const parts = [[t.home, ''], [m.mod.title[shown], step(m.mod)], [m.title[shown], m.id]];
+  if (lesson) parts.push([lesson]);
+  const list = el('ol', {}, ...parts.map(([text, to], i) => {
+    const last = i === parts.length - 1;
+    const x = last ? el('span', { textContent: text }) : el('a', { href: '#' + to, textContent: text });
+    if (last) x.setAttribute('aria-current', 'page');
+    return el('li', {}, x);
+  }));
+  return el('nav', { className: 'crumbs', ariaLabel: t.here }, list);
+}
+
+function lessonList(t, m) {
+  return el('details', {}, el('summary', { textContent: `${t.lessons} (${m.keys.length})` }),
+    el('ol', { className: 'lessons' }, ...m.keys.map((k, i) => el('li', {},
+      el('a', { href: '#' + lessonHash(m, i + 1), textContent: course[k][shown] }),
+      done.has(lessonId(k)) ? el('span', { className: 'ok', textContent: ' ✓' }) : ''))));
+}
+
 function showMap(t) {
   const next = missions.find(m => !done.has(m.id));
   const list = el('ol', { className: 'path' });
@@ -62,6 +84,7 @@ function showMap(t) {
         el('span', { textContent: m.title[shown] }),
         done.has(m.id) ? el('span', { className: 'ok', textContent: '✓ ' + t.ok }) : '')))));
     li.dataset.n = n;
+    li.id = 'step-' + step(mod);
     list.append(li);
   });
   $('main').replaceChildren(
@@ -134,7 +157,7 @@ async function showLesson(m, n, page, t, lang, mine) {
   main.querySelectorAll('input[type=checkbox]').forEach(c => { c.disabled = false; });
   main.querySelectorAll('table').forEach(x => { const w = el('div', { className: 'wide' }); x.before(w); w.append(x); });
   main.querySelectorAll('a').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
-  main.prepend(el('p', { className: 'where', textContent: t.lesson(n, m.keys.length, course[key][lang]) }),
+  main.prepend(crumbs(t, m, t.lesson(n, m.keys.length)),
     el('progress', { max: parts.length, value: page, ariaLabel: `${page} / ${parts.length}` }));
   if (text !== null) {
     write(PLACE, lessonHash(m, n, page));
@@ -146,7 +169,6 @@ async function showLesson(m, n, page, t, lang, mine) {
     }));
     if (page > 1) $('nav').append(button(t.back, () => { location.hash = lessonHash(m, n, page - 1); }, 'quiet'));
   }
-  $('nav').append(button(t.leave, () => { location.hash = ''; }, 'quiet'));
 }
 
 let turn = 0;
@@ -175,7 +197,8 @@ async function render() {
   else if (inLesson) { await showLesson(m, +n, +page || 1, t, lang, mine); if (mine !== turn) return; }
   else {
     showMarkdown(text ?? t.fail, t);
-    $('main').prepend(el('p', { className: 'where', textContent: m.mod.title[lang] }));
+    $('main').prepend(crumbs(t, m));
+    if (m.keys.length) $('main').append(lessonList(t, m));
     const after = missions[i + 1];
     const go = () => { location.hash = after ? after.id : ''; };
     if (text !== null) {
@@ -188,9 +211,9 @@ async function render() {
         $('nav').append(button(t.skip, () => { mark(m.id, true); go(); }, 'quiet'));
       } else $('nav').append(button(after ? t.done : t.last, () => { mark(m.id, true); go(); }));
     }
-    $('nav').append(button(t.map, () => { location.hash = ''; }, 'quiet'));
   }
   scrollTo(0, 0);
+  if (!m && folder) document.getElementById('step-' + folder)?.scrollIntoView();
   $('main').focus({ preventScroll: true });
 }
 
@@ -202,7 +225,7 @@ Promise.all(['curriculum.json', 'course/index.json'].map(f => fetch(f, { cache: 
   missions = modules.flatMap(mod => mod.lessons.map(l => ({
     ...l, mod,
     keys: Object.keys(index).filter(k => (l.course || []).includes(k.slice(0, 2))).sort(),
-    id: `${mod.path.split('/').pop()}/${l.file}`
+    id: `${step(mod)}/${l.file}`
   })));
   addEventListener('hashchange', render);
   return render();
