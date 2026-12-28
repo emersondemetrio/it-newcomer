@@ -45,3 +45,18 @@ code{font-size:.88em}
 .path ul a{display:flex;justify-content:space-between;gap:12px;padding:9px 0;color:var(--ink);text-decoration:none}
 .path ul a:hover{text-decoration:underline}
 .path .ok{color:var(--accent);font-size:15px;white-space:nowrap}
+progress{appearance:none;display:block;width:100%;height:6px;margin:0 0 28px;border:0;border-radius:3px;background:var(--line);overflow:hidden}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--accent)}
+progress::-moz-progress-bar{background:var(--accent)}
+h3{font:700 21px/1.2 Bricolage,sans-serif;margin:28px 0 10px}
+main>h2{margin-top:32px}
+progress+h2,progress+h3{margin-top:0;font-size:28px}
+main>pre,details pre,li pre{padding:14px;border:1.5px solid var(--line);border-radius:10px;overflow-x:auto;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace}
+main>blockquote{background:none;border:1.5px solid var(--line);font-weight:400}
+details{margin:0 0 18px;border:1.5px solid var(--line);border-radius:10px;padding:0 14px}
+summary{padding:12px 0;color:var(--accent);font-weight:600;cursor:pointer}
+.wide{overflow-x:auto;margin:0 0 18px}
+table{border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:normal}
+input[type=checkbox]{width:20px;height:20px;vertical-align:-3px;accent-color:var(--accent)}

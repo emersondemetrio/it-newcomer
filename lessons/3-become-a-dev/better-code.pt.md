@@ -4,7 +4,7 @@ Código que funciona é o começo. Em um time, outras pessoas precisam entender 
 
 ## Faz isso
 
-1. Segue os módulos [07](https://emerson.run/python-course/pt-br/07-organizando-o-codigo/) e [08](https://emerson.run/python-course/pt-br/08-objetos/) do curso.
+1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
 2. Volta no seu primeiro projeto. Separa em arquivos e adiciona 5 testes.
 3. Abre um pull request com as mudanças.
 

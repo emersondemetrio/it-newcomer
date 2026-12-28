@@ -1,0 +1,190 @@
+{
+ "00-01": {
+  "pt": "Arquivos e pastas",
+  "en": "Files and folders"
+ },
+ "00-02": {
+  "pt": "O terminal",
+  "en": "The terminal"
+ },
+ "00-03": {
+  "pt": "Instalando o Python e um editor",
+  "en": "Installing Python and an editor"
+ },
+ "00-04": {
+  "pt": "Seu primeiro programa",
+  "en": "Your first program"
+ },
+ "00-05": {
+  "pt": "Bons hábitos",
+  "en": "Good habits"
+ },
+ "00-06": {
+  "pt": "Quando você travar",
+  "en": "When you get stuck"
+ },
+ "01-01": {
+  "pt": "Tipos de dados e variáveis",
+  "en": "Data types and variables"
+ },
+ "01-02": {
+  "pt": "Textos: trabalhando com strings",
+  "en": "Strings: working with text"
+ },
+ "01-03": {
+  "pt": "Funções prontas do Python",
+  "en": "Built-in functions"
+ },
+ "01-04": {
+  "pt": "Prática",
+  "en": "Practice set"
+ },
+ "02-01": {
+  "pt": "Condições: tomando decisões",
+  "en": "Conditionals: making decisions"
+ },
+ "02-02": {
+  "pt": "Listas: muitos valores num lugar só",
+  "en": "Lists: many values in one place"
+ },
+ "02-03": {
+  "pt": "Repetições: fazendo de novo e de novo",
+  "en": "Loops: doing things again and again"
+ },
+ "03-01": {
+  "pt": "Funções: dando nome a um trabalho",
+  "en": "Functions: naming a piece of work"
+ },
+ "03-02": {
+  "pt": "Escopo: onde as variáveis moram",
+  "en": "Scope: where variables live"
+ },
+ "03-03": {
+  "pt": "Lendo erros: o Python está tentando ajudar",
+  "en": "Reading errors: Python is trying to help"
+ },
+ "04-01": {
+  "pt": "Arquivos",
+  "en": "Files"
+ },
+ "04-02": {
+  "pt": "Projeto: Notas Rápidas",
+  "en": "Project: Quick Notes"
+ },
+ "05-01": {
+  "pt": "Git básico",
+  "en": "Git basics"
+ },
+ "05-02": {
+  "pt": "GitHub",
+  "en": "GitHub"
+ },
+ "05-03": {
+  "pt": "Markdown",
+  "en": "Markdown"
+ },
+ "06-01": {
+  "pt": "Dicionários",
+  "en": "Dictionaries"
+ },
+ "06-02": {
+  "pt": "Tuplas e conjuntos",
+  "en": "Tuples and sets"
+ },
+ "06-03": {
+  "pt": "JSON",
+  "en": "JSON"
+ },
+ "06-04": {
+  "pt": "Compreensões",
+  "en": "Comprehensions"
+ },
+ "07-01": {
+  "pt": "Módulos",
+  "en": "Modules"
+ },
+ "07-02": {
+  "pt": "Exceções",
+  "en": "Exceptions"
+ },
+ "07-03": {
+  "pt": "uv e ruff",
+  "en": "uv and ruff"
+ },
+ "07-04": {
+  "pt": "Testes",
+  "en": "Testing"
+ },
+ "08-01": {
+  "pt": "Classes e objetos",
+  "en": "Classes and objects"
+ },
+ "08-02": {
+  "pt": "Herança",
+  "en": "Inheritance"
+ },
+ "09-01": {
+  "pt": "SQL básico",
+  "en": "SQL basics"
+ },
+ "09-02": {
+  "pt": "SQLite com Python",
+  "en": "SQLite from Python"
+ },
+ "10-01": {
+  "pt": "Como a web funciona",
+  "en": "How the web works"
+ },
+ "10-02": {
+  "pt": "Chamando APIs",
+  "en": "Calling APIs"
+ },
+ "10-03": {
+  "pt": "Criando uma API",
+  "en": "Building an API"
+ },
+ "11-01": {
+  "pt": "O que é um LLM",
+  "en": "What is an LLM"
+ },
+ "11-02": {
+  "pt": "Chamando um LLM",
+  "en": "Calling an LLM"
+ },
+ "11-03": {
+  "pt": "Prompts",
+  "en": "Prompts"
+ },
+ "12-01": {
+  "pt": "Marco 1: Um arquivo de texto",
+  "en": "Milestone 1: A text file"
+ },
+ "12-02": {
+  "pt": "Marco 2: Um repositório",
+  "en": "Milestone 2: A repository"
+ },
+ "12-03": {
+  "pt": "Marco 3: Registros em JSON",
+  "en": "Milestone 3: JSON records"
+ },
+ "12-04": {
+  "pt": "Marco 4: Módulos e testes",
+  "en": "Milestone 4: Modules and tests"
+ },
+ "12-05": {
+  "pt": "Marco 5: A classe Peca",
+  "en": "Milestone 5: The Piece class"
+ },
+ "12-06": {
+  "pt": "Marco 6: SQLite",
+  "en": "Milestone 6: SQLite"
+ },
+ "12-07": {
+  "pt": "Marco 7: Uma API web",
+  "en": "Milestone 7: A web API"
+ },
+ "12-08": {
+  "pt": "Marco 8: Sugestões",
+  "en": "Milestone 8: Suggestions"
+ }
+}

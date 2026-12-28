@@ -4,9 +4,9 @@ Now everything comes together in one program: files, database, web and AI.
 
 ## Do this
 
-1. Follow [module 11](https://emerson.run/python-course/en-us/11-ai/) of the course, about using AI inside a program.
-2. Build the [final project](https://emerson.run/python-course/en-us/12-final-project/), step by step. It takes about 20 hours.
-3. At the end, add **one feature that is not in the course**. Your idea, your code.
+1. Do the lessons: tap **Start the lessons** below. First, how to use AI inside a program.
+2. Then, in the same lessons, build the final project, step by step. It takes about 20 hours.
+3. At the end, add **one feature that is not in the lessons**. Your idea, your code.
 
 ## Paste this
 

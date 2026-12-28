@@ -4,9 +4,9 @@ Agora tudo se junta em um programa só: arquivos, banco de dados, web e IA.
 
 ## Faz isso
 
-1. Segue o [módulo 11](https://emerson.run/python-course/pt-br/11-ia/) do curso, sobre usar IA dentro de um programa.
-2. Constrói o [projeto final](https://emerson.run/python-course/pt-br/12-projeto-final/), passo a passo. São umas 20 horas.
-3. No fim, adiciona **uma função que não está no curso**. Ideia sua, código seu.
+1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo. Primeiro, como usar IA dentro de um programa.
+2. Depois, nas mesmas aulas, constrói o projeto final, passo a passo. São umas 20 horas.
+3. No fim, adiciona **uma função que não está nas aulas**. Ideia sua, código seu.
 
 ## Cola isso
 

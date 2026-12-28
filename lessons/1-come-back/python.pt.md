@@ -6,9 +6,9 @@ Python é uma boa primeira linguagem: é simples de ler e muita empresa usa.
 
 ## Faz isso
 
-Segue os módulos **00 a 04** deste [curso gratuito de Python](https://emerson.run/python-course/pt-br/). Também existe a [versão em inglês](https://emerson.run/python-course/en-us/).
+Toca em **Começar as aulas**, aqui embaixo. Está tudo aqui, em telas curtas. O lugar onde você parou fica salvo, então pode parar quando quiser.
 
-Digita os exemplos. Não copia e cola. São umas 20 horas, então vai com calma.
+Digita os exemplos no computador. Não copia e cola. São umas 20 horas no total, então vai com calma.
 
 ## Quando travar
 
@@ -24,4 +24,4 @@ O que aconteceu:
 
 ## Terminou quando
 
-Você fez o projeto do caderno, no módulo 04, e consegue explicar cada linha dele.
+Você fez o projeto do caderno, na última aula, e consegue explicar cada linha dele.

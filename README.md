@@ -12,7 +12,7 @@ A path back into IT, for people who studied it once and stopped.
 | 3. Become a dev | Better code, a complete system, the web and a real user |
 | 4. Go global | Spoken English and international jobs |
 
-Every mission says what to do, gives a message to paste into an AI assistant, and says when it is done. Everything is open, and nothing is locked. The programming lessons come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
+Every mission says what to do, gives a message to paste into an AI assistant, and says when it is done. Everything is open, and nothing is locked. The programming lessons are read here, in short screens. They come from the [Python course](https://emerson.run/python-course/) ([source](https://github.com/emersondemetrio/python-course)).
 
 ## Run it locally
 
@@ -22,10 +22,18 @@ python3 -m http.server 8000
 
 Open http://localhost:8000. There is no build step.
 
+## Update the lessons
+
+The files in `course/` are a copy. Edit the lessons in the Python course, then run:
+
+```sh
+python3 tools/sync_course.py ../python-course
+```
+
 ## Add a mission
 
 1. Create `name.md` (English) and `name.pt.md` (Portuguese) in the step's folder under `lessons/`.
-2. Add it to `curriculum.json`, with a title in both languages.
+2. Add it to `curriculum.json`, with a title in both languages. Use `course` to list the course modules it opens, such as `["05"]`.
 
 The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 

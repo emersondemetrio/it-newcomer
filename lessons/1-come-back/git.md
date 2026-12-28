@@ -6,7 +6,7 @@ Git saves the history of your work. GitHub shows it to other people. Your GitHub
 
 ## Do this
 
-1. Follow [module 05](https://emerson.run/python-course/en-us/05-git-and-github/) of the course.
+1. Do the lessons: tap **Start the lessons** below.
 2. Put your notebook project on GitHub.
 3. Write a short README: what it does and how to run it.
 4. Make one improvement in a **branch** and open a **pull request**. A pull request asks to add your change to the main project.

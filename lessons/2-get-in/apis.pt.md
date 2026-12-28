@@ -4,7 +4,7 @@ Uma API é uma porta que um sistema abre pra outro. Quando um app mostra a previ
 
 ## Faz isso
 
-1. Segue o [módulo 10](https://emerson.run/python-course/pt-br/10-web/) do curso.
+1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
 2. Instala o **Postman**, uma ferramenta gratuita pra chamar APIs sem escrever código.
 3. Chama este endereço nele: `https://brasilapi.com.br/api/cep/v2/88010400`
 4. Agora quebra. Muda o número, depois muda o caminho. Anota o código de status de cada vez.

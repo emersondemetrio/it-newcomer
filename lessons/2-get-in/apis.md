@@ -4,7 +4,7 @@ An API is a door that one system opens for another. When an app shows the weathe
 
 ## Do this
 
-1. Follow [module 10](https://emerson.run/python-course/en-us/10-web/) of the course.
+1. Do the lessons: tap **Start the lessons** below.
 2. Install **Postman**, a free tool to call APIs without writing code.
 3. Call this address in it: `https://brasilapi.com.br/api/cep/v2/88010400`
 4. Now break it. Change the number, then change the path. Write down the status code each time.

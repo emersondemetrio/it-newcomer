@@ -6,10 +6,22 @@
       "path": "lessons/00-before-you-start",
       "only": "pt",
       "lessons": [
-        { "file": "01-another-course", "title": { "en": "Do I need another course?", "pt": "Preciso fazer outro curso?" } },
-        { "file": "02-your-degree", "title": { "en": "What your degree gives you", "pt": "O que seu diploma já te dá" } },
-        { "file": "03-how-this-works", "title": { "en": "How this works", "pt": "Como isso aqui funciona" } },
-        { "file": "04-tech-english", "title": { "en": "Tech English without panic", "pt": "Inglês de TI sem pânico" } }
+        {
+          "file": "01-another-course",
+          "title": { "en": "Do I need another course?", "pt": "Preciso fazer outro curso?" }
+        },
+        {
+          "file": "02-your-degree",
+          "title": { "en": "What your degree gives you", "pt": "O que seu diploma já te dá" }
+        },
+        {
+          "file": "03-how-this-works",
+          "title": { "en": "How this works", "pt": "Como isso aqui funciona" }
+        },
+        {
+          "file": "04-tech-english",
+          "title": { "en": "Tech English without panic", "pt": "Inglês de TI sem pânico" }
+        }
       ]
     },
     {
@@ -17,11 +29,29 @@
       "goal": { "en": "Get the basics back: Python, Git and SQL.", "pt": "Relembrar a base: Python, Git e SQL." },
       "path": "lessons/1-come-back",
       "lessons": [
-        { "file": "ai-teacher", "title": { "en": "Set up your AI teacher", "pt": "Monte seu professor de IA" } },
-        { "file": "python", "title": { "en": "Computer and Python basics", "pt": "Computador e o básico de Python" } },
-        { "file": "git", "title": { "en": "Git and GitHub", "pt": "Git e GitHub" } },
-        { "file": "sql", "title": { "en": "Data and SQL", "pt": "Dados e SQL" } },
-        { "file": "english", "title": { "en": "Ten minutes of English a day", "pt": "Dez minutos de inglês por dia" } }
+        {
+          "file": "ai-teacher",
+          "title": { "en": "Set up your AI teacher", "pt": "Monte seu professor de IA" }
+        },
+        {
+          "file": "python",
+          "title": { "en": "Computer and Python basics", "pt": "Computador e o básico de Python" },
+          "course": ["00", "01", "02", "03", "04"]
+        },
+        {
+          "file": "git",
+          "title": { "en": "Git and GitHub", "pt": "Git e GitHub" },
+          "course": ["05"]
+        },
+        {
+          "file": "sql",
+          "title": { "en": "Data and SQL", "pt": "Dados e SQL" },
+          "course": ["06", "09"]
+        },
+        {
+          "file": "english",
+          "title": { "en": "Ten minutes of English a day", "pt": "Dez minutos de inglês por dia" }
+        }
       ]
     },
     {
@@ -29,11 +59,27 @@
       "goal": { "en": "Get your first IT job.", "pt": "Conseguir o primeiro emprego em TI." },
       "path": "lessons/2-get-in",
       "lessons": [
-        { "file": "apis", "title": { "en": "APIs: how systems talk", "pt": "APIs: como os sistemas conversam" } },
-        { "file": "linux-logs", "title": { "en": "Linux and logs", "pt": "Linux e logs" } },
-        { "file": "security", "title": { "en": "Basic security", "pt": "Segurança básica" } },
-        { "file": "support-lab", "title": { "en": "The support lab", "pt": "O laboratório de suporte" } },
-        { "file": "apply", "title": { "en": "Start applying", "pt": "Comece a se candidatar" } }
+        {
+          "file": "apis",
+          "title": { "en": "APIs: how systems talk", "pt": "APIs: como os sistemas conversam" },
+          "course": ["10"]
+        },
+        {
+          "file": "linux-logs",
+          "title": { "en": "Linux and logs", "pt": "Linux e logs" }
+        },
+        {
+          "file": "security",
+          "title": { "en": "Basic security", "pt": "Segurança básica" }
+        },
+        {
+          "file": "support-lab",
+          "title": { "en": "The support lab", "pt": "O laboratório de suporte" }
+        },
+        {
+          "file": "apply",
+          "title": { "en": "Start applying", "pt": "Comece a se candidatar" }
+        }
       ]
     },
     {
@@ -41,10 +87,24 @@
       "goal": { "en": "Build real software, while you work.", "pt": "Construir software de verdade, já trabalhando." },
       "path": "lessons/3-become-a-dev",
       "lessons": [
-        { "file": "better-code", "title": { "en": "Write better code", "pt": "Escreva código melhor" } },
-        { "file": "atanor", "title": { "en": "Build a complete system", "pt": "Construa um sistema completo" } },
-        { "file": "web", "title": { "en": "Put something online", "pt": "Coloque algo no ar" } },
-        { "file": "real-problem", "title": { "en": "Solve a real problem", "pt": "Resolva um problema real" } }
+        {
+          "file": "better-code",
+          "title": { "en": "Write better code", "pt": "Escreva código melhor" },
+          "course": ["07", "08"]
+        },
+        {
+          "file": "atanor",
+          "title": { "en": "Build a complete system", "pt": "Construa um sistema completo" },
+          "course": ["11", "12"]
+        },
+        {
+          "file": "web",
+          "title": { "en": "Put something online", "pt": "Coloque algo no ar" }
+        },
+        {
+          "file": "real-problem",
+          "title": { "en": "Solve a real problem", "pt": "Resolva um problema real" }
+        }
       ]
     },
     {
@@ -52,8 +112,14 @@
       "goal": { "en": "After some years of experience.", "pt": "Depois de alguns anos de experiência." },
       "path": "lessons/4-go-global",
       "lessons": [
-        { "file": "speak", "title": { "en": "Speak, even badly", "pt": "Fale, mesmo que mal" } },
-        { "file": "international", "title": { "en": "Look for work abroad", "pt": "Procure trabalho fora" } }
+        {
+          "file": "speak",
+          "title": { "en": "Speak, even badly", "pt": "Fale, mesmo que mal" }
+        },
+        {
+          "file": "international",
+          "title": { "en": "Look for work abroad", "pt": "Procure trabalho fora" }
+        }
       ]
     }
   ]

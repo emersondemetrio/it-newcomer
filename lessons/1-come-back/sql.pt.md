@@ -6,7 +6,7 @@ Quase todo sistema guarda seus dados em um banco de dados. SQL é o jeito de faz
 
 ## Faz isso
 
-1. Segue os módulos [06](https://emerson.run/python-course/pt-br/06-estruturas-de-dados/) e [09](https://emerson.run/python-course/pt-br/09-bancos-de-dados/) do curso.
+1. Faz as aulas: toca em **Começar as aulas**, aqui embaixo.
 2. Aprende mais duas coisas com seu professor de IA: **JOIN**, que liga tabelas, e **GROUP BY**, que agrupa linhas pra contar ou somar.
 3. Responde 10 perguntas sobre uma lojinha, usando a mensagem abaixo.
 

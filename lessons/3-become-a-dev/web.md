@@ -4,13 +4,17 @@ A link is stronger than a description. Anyone can open it, even a recruiter on a
 
 ## Do this
 
-1. Learn the basics of **HTML** (content), **CSS** (look) and **JavaScript** (behavior). Use the free guides on [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development).
+1. Learn the basics of **HTML** (content), **CSS** (look) and **JavaScript** (behavior). Use the message below.
 2. Build a personal page: who you are, 3 projects, contact.
 3. Publish it for free with **GitHub Pages**.
 
 ## Paste this
 
 ```
+Teach me the basics of HTML, then CSS, then JavaScript.
+One small idea at a time, with an exercise after each one.
+When I am ready, we move to my project:
+
 Help me build a personal page with plain HTML, CSS and JavaScript.
 No frameworks. I write it first, you review it.
 Then ask me to change 3 things without your help, to check that

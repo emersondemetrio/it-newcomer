@@ -6,9 +6,9 @@ Python is a good first language: it is close to plain English, and many companie
 
 ## Do this
 
-Follow modules **00 to 04** of this [free Python course](https://emerson.run/python-course/en-us/). There is a [Portuguese version](https://emerson.run/python-course/pt-br/) too.
+Tap **Start the lessons** below. They are all here, in small screens. Your place is saved, so you can stop at any time.
 
-Type the examples. Do not copy and paste. This takes about 20 hours, so go slowly.
+Type the examples on your computer. Do not copy and paste. All the lessons take about 20 hours, so go slowly.
 
 ## When you get stuck
 
@@ -24,4 +24,4 @@ What happened:
 
 ## Done when
 
-You finished the small notebook project in module 04, and you can explain each line of it.
+You finished the small notebook project in the last lesson, and you can explain each line of it.

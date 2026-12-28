@@ -6,7 +6,7 @@ Almost every system keeps its data in a database. SQL is how you ask it question
 
 ## Do this
 
-1. Follow modules [06](https://emerson.run/python-course/en-us/06-data-structures/) and [09](https://emerson.run/python-course/en-us/09-databases/) of the course.
+1. Do the lessons: tap **Start the lessons** below.
 2. Learn two more things with your AI teacher: **JOIN**, which connects tables, and **GROUP BY**, which groups rows to count or add them.
 3. Answer 10 questions about a small shop, using the message below.
 
