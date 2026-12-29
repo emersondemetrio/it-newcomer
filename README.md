@@ -2,7 +2,7 @@
 
 **Open the site: https://emerson.run/it-newcomer/**
 
-A path back into IT, for people who studied it once and stopped. 168 days, 24 weeks, 6 months, one path.
+A path back into IT, for people who studied it once and stopped. 196 days, 28 weeks, 7 months, one path.
 
 | Month | What |
 | --- | --- |
@@ -11,7 +11,8 @@ A path back into IT, for people who studied it once and stopped. 168 days, 24 we
 | 3 | APIs, Linux, support, automation, first applications |
 | 4 | Tests, back-end, front-end, cloud |
 | 5 | AI models, agents, one complete system |
-| 6 | 2027 topics, a real user, work abroad |
+| 6 | Security: concepts, cryptography, attacks, defense |
+| 7 | 2027 topics, a real user, work abroad |
 
 Every day has a task and an optional challenge 🚀. Every 7 days there is a test. The next day comes when the reader ticks the current one, so nobody is ever late.
 
@@ -41,7 +42,7 @@ python3 tools/sync_course.py ../python-course
 2. Add it to `curriculum.json`, with a title in both languages. Use `course` to list the course modules it opens, such as `["05"]`.
 3. Put it on a day in `plan.json`, in the `do` list, with a challenge (`rocket`) in both languages.
 
-`plan.json` holds the months, weeks, days, tests and end-of-week messages. The site numbers the days by their order. Some texts mention day numbers (6, 20 and 164): check them if you move days.
+`plan.json` holds the months, weeks, days, tests and end-of-week messages. The site numbers the days by their order. Some texts mention day numbers (6, 20 and 192): check them if you move days.
 
 The first `##` heading is shown as the highlighted task. A `##` section with a code block gets a copy button.
 
@@ -53,7 +54,7 @@ Add a line to `videos` in `videos.json`: the task (`item`), the YouTube `id`, `l
 
 ## Keep it current
 
-The AI tools, Money and 2027 tracks name products and plans. They were checked in December 2026. Review them every few months.
+The AI tools, Money and 2027 topics, and four Security pages (what is allowed, cryptography is changing, a leak, jobs), name products and plans. They were checked in December 2026. Review them every few months.
 
 ## Credits
 

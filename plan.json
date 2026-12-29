@@ -20,6 +20,7 @@
       "pt": "Você abriu o terminal e rodou um programa. Na próxima semana você erra mais, porque fica mais difícil."
      },
      "test": {
+      "id": "test/1",
       "title": {
        "en": "Rebuild it with no help",
        "pt": "Refaz sem ajuda"
@@ -91,6 +92,7 @@
       "pt": "Você sabe o que é uma variável e pediu ajuda pra IA do jeito certo. Na próxima semana o programa começa a tomar decisões."
      },
      "test": {
+      "id": "test/2",
       "title": {
        "en": "Fix what is broken",
        "pt": "Conserta o que quebrou"
@@ -162,6 +164,7 @@
       "pt": "Seus programas agora decidem coisas. Na próxima semana eles repetem trabalho, e é aí que a maioria trava. Vai devagar."
      },
      "test": {
+      "id": "test/3",
       "title": {
        "en": "The grade calculator",
        "pt": "A calculadora de notas"
@@ -220,8 +223,8 @@
         "1-come-back/english"
        ],
        "rocket": {
-        "en": "Record 1 minute in English about your week. Keep the file. You will listen to it on Day 164.",
-        "pt": "Grava 1 minuto em inglês sobre a sua semana. Guarda o arquivo. Você vai ouvir de novo no Dia 164."
+        "en": "Record 1 minute in English about your week. Keep the file. You will listen to it on Day 192.",
+        "pt": "Grava 1 minuto em inglês sobre a sua semana. Guarda o arquivo. Você vai ouvir de novo no Dia 192."
        }
       }
      ]
@@ -232,6 +235,7 @@
       "pt": "Você conhece variáveis, decisões, listas, repetições e funções. Todo programa do mundo usa essas peças."
      },
      "test": {
+      "id": "test/4",
       "title": {
        "en": "The guessing game",
        "pt": "O jogo de adivinhar"
@@ -318,6 +322,7 @@
       "pt": "Seu primeiro projeto está público na internet. Quem quiser te contratar pode ler."
      },
      "test": {
+      "id": "test/5",
       "title": {
        "en": "Lose everything and get it back",
        "pt": "Perde tudo e recupera"
@@ -389,6 +394,7 @@
       "pt": "Você sabe limpar uma tabela e ler JSON. Muito trabalho de TI começa aí."
      },
      "test": {
+      "id": "test/6",
       "title": {
        "en": "The messy table",
        "pt": "A tabela bagunçada"
@@ -459,6 +465,7 @@
       "pt": "Você conversa com um banco de dados. Vaga de suporte e de dados pede isso."
      },
      "test": {
+      "id": "test/7",
       "title": {
        "en": "Ten questions, no notes",
        "pt": "Dez perguntas, sem cola"
@@ -529,6 +536,7 @@
       "pt": "Você pega dado cru e devolve uma resposta que as pessoas entendem."
      },
      "test": {
+      "id": "test/8",
       "title": {
        "en": "The 5-minute presentation",
        "pt": "A apresentação de 5 minutos"
@@ -615,6 +623,7 @@
       "pt": "Você sabe dizer que lado do sistema falhou. É o dia a dia de quem trabalha com suporte."
      },
      "test": {
+      "id": "test/9",
       "title": {
        "en": "Whose fault is it?",
        "pt": "De quem é a culpa?"
@@ -685,6 +694,7 @@
       "pt": "Você resolveu chamados e está se candidatando. Daqui pra frente, estudo e procura de vaga andam juntos."
      },
      "test": {
+      "id": "test/10",
       "title": {
        "en": "The angry customer",
        "pt": "O cliente bravo"
@@ -755,6 +765,7 @@
       "pt": "Você tirou trabalho da semana de alguém. Empresa paga por isso."
      },
      "test": {
+      "id": "test/11",
       "title": {
        "en": "The robot that does not lose orders",
        "pt": "O robô que não perde pedido"
@@ -825,6 +836,7 @@
       "pt": "Sua página está no ar, com os seus projetos. Coloca o link em toda candidatura."
      },
      "test": {
+      "id": "test/12",
       "title": {
        "en": "Tell your story in 3 minutes",
        "pt": "Sua história em 3 minutos"
@@ -911,6 +923,7 @@
       "pt": "Seu código tem testes e partes com nome claro. Outras pessoas conseguem mexer nele."
      },
      "test": {
+      "id": "test/13",
       "title": {
        "en": "Someone else's code",
        "pt": "O código dos outros"
@@ -981,6 +994,7 @@
       "pt": "Você tem uma API com login, banco e testes automáticos. É um projeto de back-end júnior."
      },
      "test": {
+      "id": "test/14",
       "title": {
        "en": "A new feature, start to finish",
        "pt": "Uma função nova, do começo ao fim"
@@ -1051,6 +1065,7 @@
       "pt": "Você fez uma tela que funciona no celular e pra quem não usa mouse."
      },
      "test": {
+      "id": "test/15",
       "title": {
        "en": "The screen in 3 hours",
        "pt": "A tela em 3 horas"
@@ -1121,6 +1136,7 @@
       "pt": "Seu sistema está no ar, com alerta. Você sabe quando ele cai antes de alguém reclamar."
      },
      "test": {
+      "id": "test/16",
       "title": {
        "en": "From zero to online",
        "pt": "Do zero ao ar"
@@ -1207,6 +1223,7 @@
       "pt": "Seu programa chama um modelo e confere a resposta. Você passou de usar IA pra construir com ela."
      },
      "test": {
+      "id": "test/17",
       "title": {
        "en": "The machine that sorts",
        "pt": "A máquina que separa"
@@ -1277,6 +1294,7 @@
       "pt": "Você construiu um agente e mediu. A maioria só tem opinião sobre o assunto."
      },
      "test": {
+      "id": "test/18",
       "title": {
        "en": "Prove that it works",
        "pt": "Prova que funciona"
@@ -1347,6 +1365,7 @@
       "pt": "Metade do projeto grande está pronta. A outra metade liga ele ao mundo."
      },
      "test": {
+      "id": "test/19",
       "title": {
        "en": "Explain your system",
        "pt": "Explica seu sistema"
@@ -1417,6 +1436,7 @@
       "pt": "Você terminou um sistema completo e colocou nele uma função sua."
      },
      "test": {
+      "id": "test/20",
       "title": {
        "en": "The live demo",
        "pt": "A demonstração ao vivo"
@@ -1485,6 +1505,306 @@
   },
   {
    "title": {
+    "en": "Security",
+    "pt": "Segurança"
+   },
+   "goal": {
+    "en": "Concepts, cryptography, attacks and defense.",
+    "pt": "Conceitos, criptografia, ataques e defesa."
+   },
+   "done": {
+    "en": "You can protect a system, explain why, and react when it fails. Every IT job needs this, even the ones without \"security\" in the name.",
+    "pt": "Você sabe proteger um sistema, explicar o motivo e reagir quando falha. Toda vaga de TI precisa disso, até as que não têm \"segurança\" no nome."
+   },
+   "weeks": [
+    {
+     "done": {
+      "en": "You have the words. Next week you open the box that holds all of security: cryptography.",
+      "pt": "Você tem as palavras. Na próxima semana você abre a caixa que segura tudo: a criptografia."
+     },
+     "test": {
+      "id": "test/security-1",
+      "title": {
+       "en": "Read the news like an analyst",
+       "pt": "Leia a notícia como analista"
+      },
+      "en": "Take 5 recent security headlines. For each one, write: the asset, the threat, the vulnerability, which of the 3 pillars broke, and one protection that prevents, one that detects and one that recovers. Explain one of them to someone outside IT.",
+      "pt": "Pega 5 manchetes recentes de segurança. Em cada uma, escreve: o ativo, a ameaça, a vulnerabilidade, qual dos 3 pilares quebrou, e uma proteção que previne, uma que detecta e uma que recupera. Explica uma delas pra alguém de fora da TI."
+     },
+     "days": [
+      {
+       "do": [
+        "security/pillars"
+       ],
+       "rocket": {
+        "en": "Find a real case where protecting one pillar broke another.",
+        "pt": "Acha um caso real em que proteger um pilar quebrou outro."
+       }
+      },
+      {
+       "do": [
+        "security/risk"
+       ],
+       "rocket": {
+        "en": "Do the same table for a small business you know. Show it to the owner.",
+        "pt": "Faz a mesma tabela pra um negócio pequeno que você conhece. Mostra pra quem é dono."
+       }
+      },
+      {
+       "do": [
+        "security/access"
+       ],
+       "rocket": {
+        "en": "Give yourself the smallest access possible on your own computer for a day: use an account that is not admin.",
+        "pt": "Fica um dia com o menor acesso possível no seu próprio computador: usa uma conta que não é de administrador."
+       }
+      },
+      {
+       "do": [
+        "security/layers"
+       ],
+       "rocket": {
+        "en": "Explain zero trust to someone using a building, without the word \"network\".",
+        "pt": "Explica zero trust pra alguém usando um prédio, sem a palavra \"rede\"."
+       }
+      },
+      {
+       "do": [
+        "security/attack-map"
+       ],
+       "rocket": {
+        "en": "Find the 5 steps of one case on the MITRE ATT&CK site, with the code of each technique.",
+        "pt": "Acha os 5 passos de um caso no site do MITRE ATT&CK, com o código de cada técnica."
+       }
+      },
+      {
+       "do": [
+        "security/law"
+       ],
+       "rocket": {
+        "en": "Explain to a friend why \"I only looked\" can still get you in trouble.",
+        "pt": "Explica pra alguém por que \"eu só olhei\" pode dar problema."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You know what locks, what checks and what signs. Most developers mix these up.",
+      "pt": "Você sabe o que tranca, o que confere e o que assina. Muito dev mistura isso."
+     },
+     "test": {
+      "id": "test/security-2",
+      "title": {
+       "en": "The locked notebook",
+       "pt": "O caderno trancado"
+      },
+      "en": "Make your notebook project save the notes encrypted. The program asks for a password, builds the key from it with a slow function, and refuses a wrong password or a changed file. Write in the README what it protects and what it does not.",
+      "pt": "Faz seu projeto do caderno salvar as notas criptografadas. O programa pede uma senha, gera a chave a partir dela com uma função lenta, e recusa senha errada ou arquivo mudado. Escreve no README o que ele protege e o que não protege."
+     },
+     "days": [
+      {
+       "do": [
+        "security/three-things"
+       ],
+       "rocket": {
+        "en": "Find a text in base64 inside a real page or email and read it.",
+        "pt": "Acha um texto em base64 dentro de uma página ou e-mail de verdade e lê."
+       }
+      },
+      {
+       "do": [
+        "security/one-key"
+       ],
+       "rocket": {
+        "en": "Write a Caesar cipher and break it with code, trying the 25 keys.",
+        "pt": "Escreve uma cifra de César e quebra com código, testando as 25 chaves."
+       }
+      },
+      {
+       "do": [
+        "security/two-keys"
+       ],
+       "rocket": {
+        "en": "Explain the pair of keys to a child, using a real padlock.",
+        "pt": "Explica o par de chaves pra uma criança, usando um cadeado de verdade."
+       }
+      },
+      {
+       "do": [
+        "security/signatures"
+       ],
+       "rocket": {
+        "en": "Download a program and check its hash or signature before opening it.",
+        "pt": "Baixa um programa e confere o hash ou a assinatura dele antes de abrir."
+       }
+      },
+      {
+       "do": [
+        "security/https"
+       ],
+       "rocket": {
+        "en": "Find a site with a certificate that expires in less than 30 days.",
+        "pt": "Acha um site com certificado que vence em menos de 30 dias."
+       }
+      },
+      {
+       "do": [
+        "security/crypto-today"
+       ],
+       "rocket": {
+        "en": "Solve the first 5 challenges on CryptoHack.",
+        "pt": "Resolve os 5 primeiros desafios do CryptoHack."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You broke a store made to be broken and then protected your own. In that order, it makes sense.",
+      "pt": "Você quebrou uma loja feita pra ser quebrada e depois protegeu a sua. Nessa ordem, faz sentido."
+     },
+     "test": {
+      "id": "test/security-3",
+      "title": {
+       "en": "The audit",
+       "pt": "A auditoria"
+      },
+      "en": "Audit your library API with the OWASP Top 10. For each of the 10 items: does it apply, how did you test it, what did you find. Fix the 2 worst. Write a 2-page report that a manager understands.",
+      "pt": "Faz uma auditoria na sua API de biblioteca com o OWASP Top 10. Em cada um dos 10 itens: se aplica, como você testou, o que achou. Conserta os 2 piores. Escreve um relatório de 2 páginas que um gerente entende."
+     },
+     "days": [
+      {
+       "do": [
+        "security/phishing"
+       ],
+       "rocket": {
+        "en": "Teach the 4 checks to the person in your family who is most at risk.",
+        "pt": "Ensina as 4 conferências pra pessoa da sua família que corre mais risco."
+       }
+      },
+      {
+       "do": [
+        "security/passwords"
+       ],
+       "rocket": {
+        "en": "Spend one day without typing any password.",
+        "pt": "Passa um dia sem digitar nenhuma senha."
+       }
+      },
+      {
+       "do": [
+        "security/owasp"
+       ],
+       "rocket": {
+        "en": "Solve a two-star challenge without any hint.",
+        "pt": "Resolve um desafio de duas estrelas sem nenhuma dica."
+       }
+      },
+      {
+       "do": [
+        "security/xss"
+       ],
+       "rocket": {
+        "en": "Add a CSP to your own site without breaking anything.",
+        "pt": "Coloca uma CSP no seu site sem quebrar nada."
+       }
+      },
+      {
+       "do": [
+        "security/sessions"
+       ],
+       "rocket": {
+        "en": "Make \"log out of all devices\" work in your API.",
+        "pt": "Faz funcionar \"sair de todos os aparelhos\" na sua API."
+       }
+      },
+      {
+       "do": [
+        "security/supply-chain"
+       ],
+       "rocket": {
+        "en": "Rewrite in up to 20 lines something you were using a package for.",
+        "pt": "Reescreve em até 20 linhas algo que você usava um pacote pra fazer."
+       }
+      }
+     ]
+    },
+    {
+     "done": {
+      "en": "You attacked, protected and reacted. Now you see problems that you did not see before.",
+      "pt": "Você atacou, protegeu e reagiu. Agora você vê problema onde antes não via."
+     },
+     "test": {
+      "id": "test/security-4",
+      "title": {
+       "en": "The bad Monday",
+       "pt": "A segunda-feira ruim"
+      },
+      "en": "Ask your AI to simulate a full attack on an invented company, for 1 hour: an alert, logs, an angry director, a journalist. You lead. At the end, deliver a timeline, the notice to customers and 3 changes with deadlines.",
+      "pt": "Pede pra sua IA simular um ataque completo numa empresa inventada, por 1 hora: um alerta, logs, uma diretora irritada, um jornalista. Você conduz. No fim, entrega a linha do tempo, o aviso pros clientes e 3 mudanças com prazo."
+     },
+     "days": [
+      {
+       "do": [
+        "security/open-doors"
+       ],
+       "rocket": {
+        "en": "Pass the first 10 levels of Bandit, the terminal game at overthewire.org.",
+        "pt": "Passa os 10 primeiros níveis do Bandit, o jogo de terminal em overthewire.org."
+       }
+      },
+      {
+       "do": [
+        "security/secrets"
+       ],
+       "rocket": {
+        "en": "Make GitHub refuse a push that has a fake key in it.",
+        "pt": "Faz o GitHub recusar um push que tem uma chave falsa."
+       }
+      },
+      {
+       "do": [
+        "security/attack-logs"
+       ],
+       "rocket": {
+        "en": "Find the attack in under 10 minutes in a new log.",
+        "pt": "Acha o ataque em menos de 10 minutos num log novo."
+       }
+      },
+      {
+       "do": [
+        "security/ransomware"
+       ],
+       "rocket": {
+        "en": "Disconnect everything and work for 1 hour only with what is in the backup.",
+        "pt": "Desconecta tudo e trabalha 1 hora só com o que está no backup."
+       }
+      },
+      {
+       "do": [
+        "security/data-leak"
+       ],
+       "rocket": {
+        "en": "Ask a real company which data it has about you. The LGPD gives you this right.",
+        "pt": "Pede pra uma empresa de verdade quais dados ela tem sobre você. A LGPD te dá esse direito."
+       }
+      },
+      {
+       "do": [
+        "security/security-jobs"
+       ],
+       "rocket": {
+        "en": "Talk for 15 minutes with someone who works in security.",
+        "pt": "Conversa 15 minutos com alguém que trabalha com segurança."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": {
     "en": "Your place",
     "pt": "O seu lugar"
    },
@@ -1503,6 +1823,7 @@
       "pt": "Você passa trabalho pra agentes e revisa com cuidado."
      },
      "test": {
+      "id": "test/21",
       "title": {
        "en": "The reviewer",
        "pt": "Quem revisa"
@@ -1573,6 +1894,7 @@
       "pt": "Você sabe o que um agente pode fazer sem ninguém olhando e onde uma pessoa tem que decidir."
      },
      "test": {
+      "id": "test/22",
       "title": {
        "en": "The debate",
        "pt": "O debate"
@@ -1643,6 +1965,7 @@
       "pt": "Alguém usa o que você construiu. Isso vale mais que qualquer certificado."
      },
      "test": {
+      "id": "test/23",
       "title": {
        "en": "The fire drill",
        "pt": "O simulado de incêndio"
@@ -1709,10 +2032,11 @@
     },
     {
      "done": {
-      "en": "168 days. Open your Day 6 program and look at it next to what you build today.",
-      "pt": "168 dias. Abre seu programa do Dia 6 e coloca do lado do que você constrói hoje."
+      "en": "196 days. Open your Day 6 program and look at it next to what you build today.",
+      "pt": "196 dias. Abre seu programa do Dia 6 e coloca do lado do que você constrói hoje."
      },
      "test": {
+      "id": "test/24",
       "title": {
        "en": "The last test is yours",
        "pt": "A última prova é sua"

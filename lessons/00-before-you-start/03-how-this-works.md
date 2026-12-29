@@ -4,7 +4,7 @@
 >
 > **At work:** IT teams split big work into small tasks and finish one at a time. You will do the same here.
 
-There are 168 days, in 24 weeks and 6 months.
+There are 196 days, in 28 weeks and 7 months.
 
 - **Every day:** one task. Tick the box when you really did it.
 - **🚀 Challenge of the day:** harder, and optional. Do it when you want more.

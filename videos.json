@@ -80,7 +80,26 @@
   {"item": "next/home-lab", "id": "y1GCIwLm3is", "lang": "en", "minutes": 23, "channel": "JeffGeerling", "title": "Project MINI RACK: a Homelab Revolution!"},
   {"item": "next/radar", "id": "sPGzM3ktJVE", "lang": "en", "minutes": 12, "channel": "Fireship", "title": "The wild world of tech in 2027"},
   {"item": "4-go-global/speak", "id": "kBKOkQoTfWc", "lang": "pt", "minutes": 50, "channel": "MatheusWernerJerke", "title": "49 minutos de inglês para conversação iniciante"},
-  {"item": "4-go-global/international", "id": "vw_yCGiOUMY", "lang": "pt", "minutes": 10, "channel": "LucasMontano", "title": "Tudo para quem quer trabalhar remoto para o exterior"}
+  {"item": "4-go-global/international", "id": "vw_yCGiOUMY", "lang": "pt", "minutes": 10, "channel": "LucasMontano", "title": "Tudo para quem quer trabalhar remoto para o exterior"},
+  {"item": "security/attack-map", "id": "tGXV-ZRwcUM", "lang": "en", "minutes": 10, "channel": "kevinfaang", "title": "How Not To Secure Your Company (Target Data Breach)"},
+  {"item": "security/three-things", "id": "CcU5Kc_FN_4", "lang": "pt", "minutes": 41, "channel": "Akitando", "title": "Entendendo conceitos básicos de criptografia"},
+  {"item": "security/three-things", "id": "NuyzuNBFWxQ", "lang": "en", "minutes": 12, "channel": "Fireship", "title": "7 Cryptography Concepts Every Developer Should Know"},
+  {"item": "security/one-key", "id": "E0YX8BC4RLo", "lang": "pt", "minutes": 8, "channel": "CienciaTodoDia", "title": "Como a criptografia mais segura do mundo foi quebrada"},
+  {"item": "security/one-key", "id": "S9JGmA5_unY", "lang": "en", "minutes": 5, "channel": "3blue1brown", "title": "How secure is 256 bit security?", "ptSubs": true},
+  {"item": "security/https", "id": "UIcCwuYzxcE", "lang": "en", "minutes": 16, "channel": "LearnThatStack", "title": "How HTTPS Works - It's Not Just Encryption"},
+  {"item": "security/crypto-today", "id": "_uakNjlJ718", "lang": "en", "minutes": 5, "channel": "Fireship", "title": "Did AI just crack the 49 year old math that secures the internet?"},
+  {"item": "security/phishing", "id": "QRN3t1_paTY", "lang": "en", "minutes": 21, "channel": "_JohnHammond", "title": "The worst phishing email I've ever seen"},
+  {"item": "security/passwords", "id": "s7ldn31OEFc", "lang": "pt", "minutes": 41, "channel": "Akitando", "title": "Sua segurança é uma droga: gerenciadores de senhas, 2FA, encriptação"},
+  {"item": "security/owasp", "id": "83OJBMyteWk", "lang": "en", "minutes": 31, "channel": "WebDevSimplified", "title": "Your App Is Less Secure Than You Think"},
+  {"item": "security/xss", "id": "EoaDgUgS6QA", "lang": "en", "minutes": 11, "channel": "PwnFunction", "title": "Cross-Site Scripting (XSS) Explained"},
+  {"item": "security/sessions", "id": "qZAu2FJhDZA", "lang": "pt", "minutes": 30, "channel": "bernardo.lobato", "title": "Ataquei meu próprio JWT (e veja no que deu)"},
+  {"item": "security/sessions", "id": "80S8h5hEwTY", "lang": "en", "minutes": 10, "channel": "WebDevSimplified", "title": "Your App Is NOT Secure If You Don't Use CSRF Tokens"},
+  {"item": "security/supply-chain", "id": "QVqIx-Y8s-s", "lang": "en", "minutes": 4, "channel": "Fireship", "title": "The largest supply-chain attack ever"},
+  {"item": "security/open-doors", "id": "F2PXe_o7KqM", "lang": "en", "minutes": 44, "channel": "davidbombal", "title": "How Nmap really works, and how to catch it"},
+  {"item": "security/secrets", "id": "OOvvQRBcrhI", "lang": "en", "minutes": 6, "channel": "ArjanCodes", "title": "5 Tips to Safely Use Credentials in Your Python Project", "ptSubs": true},
+  {"item": "security/attack-logs", "id": "G8XjSO_eshc", "lang": "en", "minutes": 10, "channel": "_JohnHammond", "title": "Quick Forensics of Windows Event Logs"},
+  {"item": "security/data-leak", "id": "r7HV4s-4ksQ", "lang": "en", "minutes": 11, "channel": "kevinfaang", "title": "Capital One's $200M Cloud Data Breach"},
+  {"item": "security/security-jobs", "id": "5h3ltCfj7ZE", "lang": "en", "minutes": 60, "channel": "davidbombal", "title": "2026 Cybersecurity Roadmap with a Master Hacker"}
  ],
  "channels": [
   {"handle": "AsimovAcademy", "name": "Asimov Academy", "lang": "pt", "about": {"en": "Python, data and AI", "pt": "Python, dados e IA"}},
@@ -113,6 +132,8 @@
   {"handle": "JeffGeerling", "name": "Jeff Geerling", "lang": "en", "about": {"en": "Hardware and home labs", "pt": "Hardware e laboratório em casa"}},
   {"handle": "3blue1brown", "name": "3Blue1Brown", "lang": "en", "about": {"en": "Math and AI, with animation", "pt": "Matemática e IA, com animação"}},
   {"handle": "TED", "name": "TED", "lang": "en", "about": {"en": "Short talks", "pt": "Palestras curtas"}},
-  {"handle": "abettermind", "name": "A Better Mind", "lang": "en", "about": {"en": "Focus and study", "pt": "Foco e estudo"}}
+  {"handle": "abettermind", "name": "A Better Mind", "lang": "en", "about": {"en": "Focus and study", "pt": "Foco e estudo"}},
+  {"handle": "PwnFunction", "name": "PwnFunction", "lang": "en", "about": {"en": "Web security, with animation", "pt": "Segurança web, com animação"}},
+  {"handle": "davidbombal", "name": "David Bombal", "lang": "en", "about": {"en": "Networks and security", "pt": "Redes e segurança"}}
  ]
 }

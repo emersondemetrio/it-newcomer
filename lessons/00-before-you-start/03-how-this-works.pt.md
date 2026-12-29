@@ -4,7 +4,7 @@
 >
 > **No trabalho:** Time de TI divide trabalho grande em tarefas pequenas e termina uma por vez. Aqui é igual.
 
-São 168 dias, em 24 semanas e 6 meses.
+São 196 dias, em 28 semanas e 7 meses.
 
 - **Todo dia:** uma tarefa. Marca a caixa quando fizer de verdade.
 - **🚀 Desafio do dia:** mais difícil, e opcional. Faz quando quiser mais.

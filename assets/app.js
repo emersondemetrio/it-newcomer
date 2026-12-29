@@ -2,8 +2,8 @@ const TEXT = {
   pt: {
     other: 'EN', otherName: 'Read in English',
     title: 'Voltando pra TI',
-    lead: '168 dias, um de cada vez. O dia seguinte só chega quando você marca este.',
-    allDone: 'Você fez os 168 dias.', welcome: 'Que bom que você voltou. Continua daqui.',
+    lead: '196 dias, um de cada vez. O dia seguinte só chega quando você marca este.',
+    allDone: 'Você fez os 196 dias.', welcome: 'Que bom que você voltou. Continua daqui.',
     day: n => `Dia ${n}`, week: n => `Semana ${n}`, month: n => `Mês ${n}`, days: (a, b) => `Dias ${a} a ${b}`,
     open: n => `Abrir o dia ${n}`, nextDay: n => `Ir pro dia ${n}`, nextToday: title => `Ainda hoje: ${title}`,
     count: (a, b) => `${a} de ${b} dias`, rockets: n => `${n} ${n === 1 ? 'desafio' : 'desafios'}`,
@@ -22,8 +22,8 @@ const TEXT = {
   en: {
     other: 'PT', otherName: 'Ler em português',
     title: 'Back to IT',
-    lead: '168 days, one at a time. The next day only comes when you tick this one.',
-    allDone: 'You did all 168 days.', welcome: 'Good to see you back. Continue from here.',
+    lead: '196 days, one at a time. The next day only comes when you tick this one.',
+    allDone: 'You did all 196 days.', welcome: 'Good to see you back. Continue from here.',
     day: n => `Day ${n}`, week: n => `Week ${n}`, month: n => `Month ${n}`, days: (a, b) => `Days ${a} to ${b}`,
     open: n => `Open day ${n}`, nextDay: n => `Go to day ${n}`, nextToday: title => `Still today: ${title}`,
     count: (a, b) => `${a} of ${b} days`, rockets: n => `${n} ${n === 1 ? 'challenge' : 'challenges'}`,
@@ -373,7 +373,7 @@ Promise.all(['curriculum.json', 'course/index.json', 'plan.json', 'videos.json']
     week += 1;
     const add = d => days.push({ n: days.length + 1, week, month: i + 1, ...d });
     w.days.forEach(d => add({ items: d.do.map(itemOf), rocket: d.rocket, rocketId: 'rocket/' + d.do[0] }));
-    add({ items: [{ id: `test/${week}`, title: w.test.title, hash: `day/${days.length + 1}` }], test: w.test,
+    add({ items: [{ id: w.test.id, title: w.test.title, hash: `day/${days.length + 1}` }], test: w.test,
       weekDone: w.done, monthDone: j === mo.weeks.length - 1 ? mo.done : null });
   }));
   days.forEach(d => d.items.forEach(x => { dayOf[x.id] = d; }));

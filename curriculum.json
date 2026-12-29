@@ -175,6 +175,36 @@
       ]
     },
     {
+      "path": "lessons/security",
+      "title": {"en": "Security", "pt": "Segurança"},
+      "lessons": [
+        {"file": "pillars", "title": {"en": "What security protects", "pt": "O que a segurança protege"}},
+        {"file": "risk", "title": {"en": "Threat, vulnerability, risk", "pt": "Ameaça, vulnerabilidade, risco"}},
+        {"file": "access", "title": {"en": "Who are you, and what can you do?", "pt": "Quem é você e o que você pode fazer?"}},
+        {"file": "layers", "title": {"en": "Protection in layers", "pt": "Proteção em camadas"}},
+        {"file": "attack-map", "title": {"en": "The map of attacks", "pt": "O mapa dos ataques"}},
+        {"file": "law", "title": {"en": "What is allowed", "pt": "O que pode e o que é crime"}},
+        {"file": "three-things", "title": {"en": "Encode, hash, encrypt", "pt": "Codificar, gerar hash, criptografar"}},
+        {"file": "one-key", "title": {"en": "One key", "pt": "Uma chave"}},
+        {"file": "two-keys", "title": {"en": "Two keys", "pt": "Duas chaves"}},
+        {"file": "signatures", "title": {"en": "The digital signature", "pt": "A assinatura digital"}},
+        {"file": "https", "title": {"en": "The padlock in the browser", "pt": "O cadeado do navegador"}},
+        {"file": "crypto-today", "title": {"en": "Cryptography is changing", "pt": "A criptografia está mudando"}},
+        {"file": "phishing", "title": {"en": "The message that tricks people", "pt": "A mensagem que engana"}},
+        {"file": "passwords", "title": {"en": "Passwords and passkeys", "pt": "Senhas e passkeys"}},
+        {"file": "owasp", "title": {"en": "The 10 most common web risks", "pt": "Os 10 riscos mais comuns da web"}},
+        {"file": "xss", "title": {"en": "The comment that runs code", "pt": "O comentário que roda código"}},
+        {"file": "sessions", "title": {"en": "Cookies and sessions", "pt": "Cookies e sessões"}},
+        {"file": "supply-chain", "title": {"en": "Code from other people", "pt": "Código dos outros"}},
+        {"file": "open-doors", "title": {"en": "Open doors", "pt": "Portas abertas"}},
+        {"file": "secrets", "title": {"en": "Keys that leak", "pt": "Chaves que vazam"}},
+        {"file": "attack-logs", "title": {"en": "Find the attack in the logs", "pt": "Ache o ataque nos logs"}},
+        {"file": "ransomware", "title": {"en": "The day the files are locked", "pt": "O dia em que trancam os arquivos"}},
+        {"file": "data-leak", "title": {"en": "A leak: the first 3 days", "pt": "Vazou: os 3 primeiros dias"}},
+        {"file": "security-jobs", "title": {"en": "Jobs in security", "pt": "Vagas em segurança"}}
+      ]
+    },
+    {
       "path": "lessons/next",
       "title": {"en": "2027", "pt": "2027"},
       "lessons": [
